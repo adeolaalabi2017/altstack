@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f5;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --foreground: #181816;
+  --secondary-foreground: #46443e;
+  --muted: #f1efe8;
+  --muted-foreground: #5c5a52;
+  --accent: #ece9e0;
+  --border: #dfdcd2;
+  --ring: #c4bfb2;
+  --primary: #c24124;
+  --primary-foreground: #ffffff;
+  --success-text: #15803d;
+  --hero-line: rgba(24, 24, 22, 0.045);
+}
+
+.dark {
+  --background: #111110;
+  --card: #181816;
+  --popover: #181816;
+  --foreground: #f4f3ee;
+  --secondary-foreground: #cbc9bf;
+  --muted: #22221f;
+  --muted-foreground: #9c9a90;
+  --accent: #262622;
+  --border: #2e2e29;
+  --ring: #47463f;
+  --primary: #f27449;
+  --primary-foreground: #111110;
+  --success-text: #4ade80;
+  --hero-line: rgba(244, 243, 238, 0.045);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-card: var(--card);
+  --color-popover: var(--popover);
+  --color-foreground: var(--foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-success-text: var(--success-text);
+
+  --font-sans: var(--font-ibm-plex-sans), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-display: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-system: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans",
+    Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    caret-color: var(--primary);
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+  }
+
+  h3 {
+    font-family: var(--font-sans);
+  }
+
+  kbd {
+    font-family: var(--font-mono);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+}
+
+.oa-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .oa-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Crisp single-border editorial blueprint card */
+.oa-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.875rem;
+  width: 100%;
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  transition: border-color 150ms ease, background-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.oa-card:hover {
+  border-color: color-mix(in srgb, var(--primary) 50%, var(--border));
+  box-shadow: 0 10px 24px -18px rgba(0, 0, 0, 0.35);
+}
+
+.oa-card:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 35%, transparent);
+}
+
+/* Subtle architectural blueprint rules behind the split hero */
+.hero-grid-bg {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-grid-bg::before {
+  content: "";
+  position: absolute;
+  inset: -1rem -1.5rem 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--hero-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hero-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.9) 15%,
+    rgba(0, 0, 0, 0.35) 75%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.9) 15%,
+    rgba(0, 0, 0, 0.35) 75%,
+    transparent 100%
+  );
+}

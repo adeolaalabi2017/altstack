@@ -1,0 +1,296 @@
+import type { ProprietaryTool } from "./types";
+
+export const PROPRIETARY_TOOLS: ProprietaryTool[] = [
+  {
+    slug: "claude",
+    name: "Claude",
+    tagline: "Frontier AI chat & reasoning assistant by Anthropic",
+    description:
+      "A next-generation AI assistant built for writing, analysis, coding, and document reasoning with artifacts.",
+    editorialIntro: [
+      "Claude is widely used for long-context analysis, technical writing, and interactive artifact generation, but teams handling sensitive codebases or regulated documents often prefer self-hosted chat workspaces where prompts never leave their VPC.",
+      "Open-source alternatives let you pair frontier or local open-weight models (DeepSeek, Qwen, Llama, Mistral) with artifact previews, team RBAC, web search, and MCP tool integrations.",
+    ],
+    websiteUrl: "https://claude.ai",
+    accentColor: "#d97757",
+    iconKey: "claude",
+    featured: true,
+    updatedAt: "December 10, 2026",
+  },
+  {
+    slug: "claude-code",
+    name: "Claude Code",
+    tagline: "Agentic coding CLI that edits codebases from your terminal",
+    description:
+      "An agentic coding tool that lives in your terminal, reads your codebase, runs commands, and ships multi-file edits.",
+    editorialIntro: [
+      "Terminal coding agents have transformed how engineers refactor repositories, debug test failures, and open pull requests without leaving the shell.",
+      "Open-source coding agents give you full control over which model provider or local inference server executes each step, zero telemetry, and transparent tool-calling loops you can customize.",
+    ],
+    websiteUrl: "https://www.anthropic.com/claude-code",
+    accentColor: "#d97757",
+    iconKey: "claude-code",
+    featured: true,
+    updatedAt: "December 12, 2026",
+  },
+  {
+    slug: "chatgpt",
+    name: "ChatGPT",
+    tagline: "Consumer & team conversational AI workspace by OpenAI",
+    description:
+      "The flagship conversational AI platform with memory, file uploads, voice mode, and custom GPT workspaces.",
+    editorialIntro: [
+      "While ChatGPT popularized multi-modal chat, relying on a single vendor limits model choice and locks conversation history inside a closed SaaS.",
+      "Modern open-source chat UIs match ChatGPT's polish—supporting multi-provider APIs, local Ollama models, RAG over local files, and shared team presets.",
+    ],
+    websiteUrl: "https://chatgpt.com",
+    accentColor: "#10a37f",
+    iconKey: "chatgpt",
+    featured: true,
+    updatedAt: "December 9, 2026",
+  },
+  {
+    slug: "cursor",
+    name: "Cursor",
+    tagline: "Proprietary AI-first code editor forked from VS Code",
+    description:
+      "An AI code editor featuring tab autocomplete, multi-file composer edits, and codebase indexing.",
+    editorialIntro: [
+      "Cursor showed how deeply integrated codebase indexing and inline diffing speed up daily engineering, but its closed extension ecosystem and subscription caps push many developers toward open alternatives.",
+      "Open-source IDE extensions and editors offer BYOK (bring your own key) pricing, local autocomplete models via Ollama, and inspectable context retrieval.",
+    ],
+    websiteUrl: "https://cursor.com",
+    accentColor: "#7c8cff",
+    iconKey: "cursor",
+    featured: true,
+    updatedAt: "December 11, 2026",
+  },
+  {
+    slug: "perplexity",
+    name: "Perplexity",
+    tagline: "AI answer engine with real-time web citations",
+    description:
+      "An AI-powered research and search engine that synthesizes web sources into cited answers.",
+    editorialIntro: [
+      "Perplexity replaces multi-tab search sessions with direct synthesized answers and inline citations.",
+      "Self-hosted open-source search engines combine SearXNG, local embeddings, and any LLM so you can research private intranets or the live web without search tracking.",
+    ],
+    websiteUrl: "https://www.perplexity.ai",
+    accentColor: "#20b8cd",
+    iconKey: "perplexity",
+    featured: true,
+    updatedAt: "December 6, 2026",
+  },
+  {
+    slug: "n8n",
+    name: "n8n",
+    tagline: "Fair-code workflow automation platform with AI agent nodes",
+    description:
+      "A visual workflow automation platform connecting APIs, webhooks, and AI agents across 400+ integrations.",
+    editorialIntro: [
+      "Teams building AI-powered automations often outgrow proprietary triggers or hit fair-code licensing restrictions when embedding workflows into commercial SaaS products.",
+      "Permissively licensed open-source workflow builders and visual AI canvases offer full MIT/Apache-2.0 freedom, TypeScript extensibility, and native LLM chaining.",
+    ],
+    websiteUrl: "https://n8n.io",
+    accentColor: "#ea4b71",
+    iconKey: "n8n",
+    featured: true,
+    updatedAt: "December 8, 2026",
+  },
+  {
+    slug: "apify",
+    name: "Apify",
+    tagline: "Cloud web scraping and browser actor platform",
+    description:
+      "A managed platform for running web scrapers, crawlers, and data extraction actors at scale.",
+    editorialIntro: [
+      "AI agents and RAG pipelines depend on clean, structured web data rather than raw HTML boilerplate.",
+      "Open-source AI crawlers turn URLs directly into LLM-ready Markdown, JSON schemas, and sitemaps—deployable on your own Kubernetes or Docker cluster.",
+    ],
+    websiteUrl: "https://apify.com",
+    accentColor: "#ff9013",
+    iconKey: "apify",
+    featured: false,
+    updatedAt: "December 4, 2026",
+  },
+  {
+    slug: "browserbase",
+    name: "Browserbase",
+    tagline: "Managed headless browser infrastructure for AI agents",
+    description:
+      "Serverless Chromium sessions, session replay, and stealth scraping APIs designed for autonomous web agents.",
+    editorialIntro: [
+      "Agents that click, fill forms, and inspect dynamic SPAs require reliable headless browser automation with anti-bot resilience and Markdown extraction.",
+      "Open-source browser automation and crawling stacks run locally or inside private containers with zero per-session markup.",
+    ],
+    websiteUrl: "https://www.browserbase.com",
+    accentColor: "#f03e3e",
+    iconKey: "browserbase",
+    featured: false,
+    updatedAt: "December 2, 2026",
+  },
+  {
+    slug: "pinecone",
+    name: "Pinecone",
+    tagline: "Managed serverless vector database for semantic search",
+    description:
+      "A cloud-native vector database for storing, indexing, and querying high-dimensional embeddings.",
+    editorialIntro: [
+      "Hosted vector databases add network latency and lock-in once your embedding index scales into tens of millions of vectors.",
+      "Open-source vector engines written in Rust, Go, and C++ deliver sub-10ms HNSW search, rich metadata filtering, hybrid sparse+dense retrieval, and easy Docker or Kubernetes hosting.",
+    ],
+    websiteUrl: "https://www.pinecone.io",
+    accentColor: "#14b8a6",
+    iconKey: "pinecone",
+    featured: false,
+    updatedAt: "December 5, 2026",
+  },
+  {
+    slug: "langsmith",
+    name: "LangSmith",
+    tagline: "Proprietary LLM tracing, prompt hub, and evaluation SaaS",
+    description:
+      "An observability and testing platform for debugging LLM chains, tracking token spend, and running evals.",
+    editorialIntro: [
+      "Production AI apps fail silently through hallucinations, prompt drift, and runaway agent loops—making full trace visibility mandatory.",
+      "Open-source LLM observability platforms provide OpenTelemetry ingestion, prompt management, and LLM-as-a-judge evaluations you can host next to your database.",
+    ],
+    websiteUrl: "https://www.langchain.com/langsmith",
+    accentColor: "#1c3c3c",
+    iconKey: "langsmith",
+    featured: false,
+    updatedAt: "December 7, 2026",
+  },
+  {
+    slug: "openai-api",
+    name: "OpenAI API",
+    tagline: "Proprietary hosted LLM inference & model routing API",
+    description:
+      "Managed REST endpoints for chat completions, embeddings, structured outputs, and speech models.",
+    editorialIntro: [
+      "Standardizing on the OpenAI Chat Completions format makes swapping backends trivial.",
+      "Open-source inference servers and LLM gateways expose identical OpenAI-compatible endpoints backed by local GPUs, vLLM clusters, or multi-provider fallback routing.",
+    ],
+    websiteUrl: "https://platform.openai.com",
+    accentColor: "#10a37f",
+    iconKey: "openai-api",
+    featured: false,
+    updatedAt: "December 3, 2026",
+  },
+  {
+    slug: "v0",
+    name: "v0",
+    tagline: "AI-powered UI and full-stack Next.js app generator",
+    description:
+      "A generative UI workspace that turns natural language prompts and screenshots into React & Tailwind apps.",
+    editorialIntro: [
+      "Prompt-to-UI generators accelerate prototyping, yet proprietary credit limits and closed model routing restrict how far engineers can push them.",
+      "Open-source AI app builders run directly in your browser with WebContainers, letting you plug in any coding model and export clean Git repositories.",
+    ],
+    websiteUrl: "https://v0.dev",
+    accentColor: "#e5e5e5",
+    iconKey: "v0",
+    featured: false,
+    updatedAt: "November 29, 2026",
+  },
+  {
+    slug: "lovable",
+    name: "Lovable",
+    tagline: "Prompt-to-production full-stack web application builder",
+    description:
+      "An AI software engineer in the browser that scaffolds frontends, auth, and databases from chat prompts.",
+    editorialIntro: [
+      "Full-stack AI builders empower solo founders and product teams to go from spec to live preview in minutes.",
+      "Open-source alternatives give you local file ownership, unlimited iterations using your own API keys, and zero platform lock-in.",
+    ],
+    websiteUrl: "https://lovable.dev",
+    accentColor: "#ff5c8a",
+    iconKey: "lovable",
+    featured: false,
+    updatedAt: "November 27, 2026",
+  },
+  {
+    slug: "github-copilot",
+    name: "GitHub Copilot",
+    tagline: "Cloud AI pair programmer inside your IDE and GitHub PRs",
+    description:
+      "Inline code completion, chat, and automated agent pull requests integrated into GitHub and major IDEs.",
+    editorialIntro: [
+      "Code completion and inline chat are now table stakes across engineering teams, though sending proprietary source code to third-party clouds isn't always allowed.",
+      "Open-source IDE copilots let you run local FIM autocomplete models on your laptop or route chat requests through enterprise gateways.",
+    ],
+    websiteUrl: "https://github.com/features/copilot",
+    accentColor: "#8b5cf6",
+    iconKey: "github-copilot",
+    featured: false,
+    updatedAt: "December 1, 2026",
+  },
+  {
+    slug: "midjourney",
+    name: "Midjourney",
+    tagline: "Closed Discord & web image generation model",
+    description:
+      "A proprietary generative image platform prized for artistic coherence and stylistic control.",
+    editorialIntro: [
+      "Closed image APIs restrict LoRA training, custom ControlNet conditioning, and deterministic pipeline automation.",
+      "Open-source node-based diffusion studios powered by Flux and SDXL give artists and pipelines pixel-level reproducibility on local GPUs.",
+    ],
+    websiteUrl: "https://www.midjourney.com",
+    accentColor: "#6366f1",
+    iconKey: "midjourney",
+    featured: false,
+    updatedAt: "November 25, 2026",
+  },
+  {
+    slug: "elevenlabs",
+    name: "ElevenLabs",
+    tagline: "Commercial neural text-to-speech and voice cloning API",
+    description:
+      "High-realism cloud voice synthesis, dubbing, and conversational audio APIs.",
+    editorialIntro: [
+      "Voice agents, audiobooks, and accessibility tools often suffer from steep per-character cloud TTS bills.",
+      "Compact open-weight neural TTS models now deliver expressive, low-latency speech synthesis locally on consumer hardware.",
+    ],
+    websiteUrl: "https://elevenlabs.io",
+    accentColor: "#f59e0b",
+    iconKey: "elevenlabs",
+    featured: false,
+    updatedAt: "November 24, 2026",
+  },
+  {
+    slug: "wispr-flow",
+    name: "Wispr Flow",
+    tagline: "AI voice-to-text dictation app across macOS and Windows",
+    description:
+      "System-wide speech dictation that cleans up filler words and formats text inside any app.",
+    editorialIntro: [
+      "Speaking prompts to coding agents or drafting notes by voice can triple input speed—if your audio stays private.",
+      "Open-source offline dictation apps built on Whisper and local LLMs run 100% on-device with push-to-talk shortcuts and zero cloud subscriptions.",
+    ],
+    websiteUrl: "https://wisprflow.ai",
+    accentColor: "#a855f7",
+    iconKey: "wispr-flow",
+    featured: false,
+    updatedAt: "December 5, 2026",
+  },
+  {
+    slug: "notebooklm",
+    name: "NotebookLM",
+    tagline: "Google's AI-grounded research notebook and source synthesizer",
+    description:
+      "Upload PDFs, web links, and notes to ask cited questions and generate structured summaries.",
+    editorialIntro: [
+      "Source-grounded AI notebooks keep answers anchored to your documents instead of generic pretraining data.",
+      "Open-source personal knowledge workspaces combine local OCR, hybrid vector search, and citation linking so sensitive research remains on your own machine.",
+    ],
+    websiteUrl: "https://notebooklm.google",
+    accentColor: "#3b82f6",
+    iconKey: "notebooklm",
+    featured: false,
+    updatedAt: "November 30, 2026",
+  },
+];
+
+export function getProprietaryBySlug(slug: string): ProprietaryTool | undefined {
+  return PROPRIETARY_TOOLS.find((p) => p.slug === slug);
+}

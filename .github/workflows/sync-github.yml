@@ -1,0 +1,55 @@
+name: Sync GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Sync GitHub repository stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bun run sync:github
+
+      - name: Open PR with updated stats if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet src/data/github-stats.json; then
+            echo "No stats changes to commit."
+            exit 0
+          fi
+          BRANCH="sync/github-stats"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Reuse the existing PR branch when one is already open, so the
+          # daily run updates it instead of stacking new branches.
+          if git fetch origin "$BRANCH" 2>/dev/null; then
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+          else
+            git checkout -B "$BRANCH"
+          fi
+          git add src/data/github-stats.json
+          git commit -m "chore: sync live GitHub stats"
+          git push -u origin "$BRANCH" --force-with-lease=refs/heads/"$BRANCH"
+          if ! gh pr list --head "$BRANCH" --state open --json number -q 'length' | grep -q '^1$'; then
+            gh pr create \
+              --head "$BRANCH" \
+              --title "chore: sync live GitHub stats" \
+              --body "Automated daily refresh of \`src/data/github-stats.json\`."
+          else
+            echo "PR already open for $BRANCH."
+          fi
