@@ -35,16 +35,13 @@ jobs:
           BRANCH="sync/github-stats"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Reuse the existing PR branch when one is already open, so the
-          # daily run updates it instead of stacking new branches.
-          if git fetch origin "$BRANCH" 2>/dev/null; then
-            git checkout -B "$BRANCH" "origin/$BRANCH"
-          else
-            git checkout -B "$BRANCH"
-          fi
+          # Always rebuild the branch from current main and force-push, so an
+          # open PR keeps showing a single clean diff and a re-run never hits
+          # an "empty commit" failure on a branch that already has the stats.
+          git checkout -B "$BRANCH"
           git add src/data/github-stats.json
           git commit -m "chore: sync live GitHub stats"
-          git push -u origin "$BRANCH" --force-with-lease=refs/heads/"$BRANCH"
+          git push -u origin "$BRANCH" --force
           if ! gh pr list --head "$BRANCH" --state open --json number -q 'length' | grep -q '^1$'; then
             gh pr create \
               --head "$BRANCH" \
