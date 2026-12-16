@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const SITE_NAME = "AltStack";
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://altstack.dev"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://altstack.cc"
 ).replace(/\/$/, "");
 export const DEFAULT_OG_IMAGE = "/og-image.png";
 
