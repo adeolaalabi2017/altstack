@@ -24,7 +24,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bun run sync:github
 
-      - name: Open PR with updated stats if changed
+      - name: Push stats PR and squash-merge it
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -35,18 +35,24 @@ jobs:
           BRANCH="sync/github-stats"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Always rebuild the branch from current main and force-push, so an
-          # open PR keeps showing a single clean diff and a re-run never hits
-          # an "empty commit" failure on a branch that already has the stats.
+          # Always rebuild the branch from current main and force-push, so a
+          # re-run never hits an "empty commit" failure on a branch that
+          # already has the stats.
           git checkout -B "$BRANCH"
           git add src/data/github-stats.json
           git commit -m "chore: sync live GitHub stats"
           git push -u origin "$BRANCH" --force
-          if ! gh pr list --head "$BRANCH" --state open --json number -q 'length' | grep -q '^1$'; then
-            gh pr create \
+          # Reuse an open stats PR if one exists, else create it, then merge
+          # immediately (squash). The user approved auto-merging these PRs.
+          PR=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number // empty')
+          if [ -z "$PR" ]; then
+            PR=$(gh pr create \
               --head "$BRANCH" \
               --title "chore: sync live GitHub stats" \
-              --body "Automated daily refresh of \`src/data/github-stats.json\`."
-          else
-            echo "PR already open for $BRANCH."
+              --body "Automated daily refresh of \`src/data/github-stats.json\`." \
+              | sed -n 's|.*/pull/\([0-9]*\).*|\1|p')
           fi
+          echo "Merging PR #$PR"
+          gh pr merge "$PR" --squash --delete-branch \
+            --subject "chore: sync live GitHub stats (automated)" \
+            --body "Automated daily refresh from GitHub Actions."
