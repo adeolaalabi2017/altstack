@@ -126,6 +126,8 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  const transitionTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
   const setTheme = useCallback((mode: ThemeMode) => {
     setThemeState(mode);
     try {
@@ -133,8 +135,40 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     } catch {
       // Ignore storage errors
     }
+
+    const nextResolved = mode === "system" ? getSystemTheme() : mode;
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (
+      typeof document === "undefined" ||
+      prefersReduced ||
+      nextResolved === resolvedTheme
+    ) {
+      setResolvedTheme(applyThemeClass(mode));
+      return;
+    }
+
+    const doc = document as Document & {
+      startViewTransition?: (cb: () => void) => void;
+    };
+
+    if (typeof doc.startViewTransition === "function") {
+      doc.startViewTransition(() => {
+        setResolvedTheme(applyThemeClass(mode));
+      });
+      return;
+    }
+
+    // Fallback for browsers without View Transitions API
+    if (transitionTimerRef.current) clearTimeout(transitionTimerRef.current);
+    document.documentElement.classList.add("theme-transitioning");
     setResolvedTheme(applyThemeClass(mode));
-  }, []);
+    transitionTimerRef.current = setTimeout(() => {
+      document.documentElement.classList.remove("theme-transitioning");
+    }, 320);
+  }, [resolvedTheme]);
 
   const persistCompare = useCallback((next: string[]) => {
     try {

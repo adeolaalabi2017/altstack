@@ -52,8 +52,13 @@ for (const alt of PROPRIETARY_TOOLS) {
   }
 }
 
+const KNOWN_MONOGRAM_KEYS = new Set(["lab-ssi"]);
+
 for (const lab of AI_LABS) {
-  if (!existsSync(path.resolve(process.cwd(), `public/logos/${lab.iconKey}.png`))) {
+  if (
+    !KNOWN_MONOGRAM_KEYS.has(lab.iconKey) &&
+    !existsSync(path.resolve(process.cwd(), `public/logos/${lab.iconKey}.png`))
+  ) {
     warnings.push(`Missing logo for lab ${lab.slug}: public/logos/${lab.iconKey}.png`);
   }
 }

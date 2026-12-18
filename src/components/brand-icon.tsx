@@ -2,61 +2,28 @@
 
 import React, { useState } from "react";
 
-// Isometric Cantilever Plinths: two foundation slabs and a vermilion top slab.
-// Fills follow the theme tokens so the base slabs stay visible in light and dark mode.
-const SLAB_FILLS = {
-  base: {
-    top: "color-mix(in srgb, var(--foreground) 72%, white)",
-    left: "color-mix(in srgb, var(--foreground) 78%, black)",
-    right: "color-mix(in srgb, var(--foreground) 60%, black)",
-  },
-  accent: {
-    top: "var(--primary)",
-    left: "color-mix(in srgb, var(--primary) 78%, black)",
-    right: "color-mix(in srgb, var(--primary) 60%, black)",
-  },
-};
-
-function Slab({
-  top,
-  left,
-  right,
-  fills,
-}: {
-  top: string;
-  left: string;
-  right: string;
-  fills: { top: string; left: string; right: string };
-}) {
-  return (
-    <>
-      <polygon points={top} style={{ fill: fills.top }} />
-      <polygon points={left} style={{ fill: fills.left }} />
-      <polygon points={right} style={{ fill: fills.right }} />
-    </>
-  );
-}
-
+// Centered 3-layer diamond mark matching the Three.js AnimatedAltStackLogo.
 export function AltStackLogo({ className = "h-4 w-4" }: { className?: string }) {
   return (
-    <svg viewBox="3 4 18 20" fill="none" aria-hidden="true" className={className}>
-      <Slab
-        fills={SLAB_FILLS.base}
-        top="10,14 18,18 12,21 4,17"
-        left="4,17 12,21 12,23 4,19"
-        right="12,21 18,18 18,20 12,23"
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className={className}>
+      <path
+        d="M12 3.2L3.5 7.5L12 11.8L20.5 7.5L12 3.2Z"
+        style={{ fill: "var(--primary)" }}
       />
-      <Slab
-        fills={SLAB_FILLS.base}
-        top="11,9.5 19,13.5 13,16.5 5,12.5"
-        left="5,12.5 13,16.5 13,18.5 5,14.5"
-        right="13,16.5 19,13.5 19,15.5 13,18.5"
+      <path
+        d="M3.5 12L12 16.3L20.5 12"
+        stroke="var(--foreground)"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
-      <Slab
-        fills={SLAB_FILLS.accent}
-        top="12,5 20,9 14,12 6,8"
-        left="6,8 14,12 14,14 6,10"
-        right="14,12 20,9 20,11 14,14"
+      <path
+        d="M3.5 16.5L12 20.8L20.5 16.5"
+        stroke="var(--foreground)"
+        strokeOpacity="0.55"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );
@@ -94,6 +61,8 @@ function getInitials(name: string): string {
   return cleaned.slice(0, 2).toUpperCase() || "AI";
 }
 
+const NO_LOGO_KEYS = new Set(["lab-ssi"]);
+
 export function BrandIcon({
   iconKey,
   name,
@@ -106,7 +75,7 @@ export function BrandIcon({
   const sizeClass = SIZE_CLASSES[size];
   const px = PIXEL_SIZES[size];
 
-  if (imgError) {
+  if (imgError || NO_LOGO_KEYS.has(iconKey)) {
     return (
       <span
         aria-label={`${name} icon`}

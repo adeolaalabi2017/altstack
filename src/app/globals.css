@@ -76,6 +76,7 @@
     background-color: var(--background);
     color: var(--foreground);
     caret-color: var(--primary);
+    overflow-x: clip;
   }
 
   h1,
@@ -148,7 +149,7 @@
 .hero-grid-bg::before {
   content: "";
   position: absolute;
-  inset: -1rem -1.5rem 0;
+  inset: -1rem 0 0;
   z-index: -1;
   pointer-events: none;
   background-image:
@@ -193,5 +194,37 @@
   .pipeline-pulse-slow {
     animation: none;
     stroke-dasharray: none;
+  }
+}
+
+/* Smooth light/dark theme transition */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 280ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition:
+    background-color 260ms ease,
+    color 260ms ease,
+    border-color 260ms ease,
+    fill 260ms ease,
+    stroke 260ms ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0ms !important;
+  }
+  html.theme-transitioning,
+  html.theme-transitioning *,
+  html.theme-transitioning *::before,
+  html.theme-transitioning *::after {
+    transition: none !important;
   }
 }

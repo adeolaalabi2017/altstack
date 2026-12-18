@@ -720,7 +720,7 @@ const RAW_AI_LABS: Omit<AILab, "founded" | "valuation" | "overview">[] = [
   },
   {
     slug: "gamma",
-    name: "Gamma (Gama)",
+    name: "Gamma",
     tagline: "AI-native workspace for presentations, docs, and webpages.",
     description:
       "Generative presentation and document design platform turning outlines into formatted decks.",

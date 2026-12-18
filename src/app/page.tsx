@@ -8,6 +8,7 @@ import {
 import { ToolDirectory } from "@/components/tool-directory";
 import { AlternativeCard } from "@/components/alternative-card";
 import { CategoryCard } from "@/components/category-card";
+import { AnimatedAltStackLogo } from "@/components/animated-logo";
 import {
   HeroPipeline,
   type HeroPipelineRoute,
@@ -157,10 +158,13 @@ export default function HomePage() {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
           {/* Left Column: Positioning & Actions */}
           <div className="lg:col-span-6 space-y-5">
-            <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-medium tracking-tight text-balance text-foreground leading-[1.06] max-w-[14ch]">
-              Build your{" "}
-              <span className="text-primary">open-source</span> AI stack
-            </h1>
+            <div className="flex items-center gap-3.5 sm:gap-5">
+              <AnimatedAltStackLogo className="size-16 sm:size-24 lg:size-28 shrink-0" />
+              <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-medium tracking-tight text-balance text-foreground leading-[1.06] max-w-[14ch]">
+                Build your{" "}
+                <span className="text-primary">open-source</span> AI stack
+              </h1>
+            </div>
 
             <p className="text-base sm:text-lg text-pretty text-secondary-foreground max-w-[42ch] leading-relaxed">
               Replace closed AI SaaS with self-hostable coding agents, local LLM

@@ -161,6 +161,7 @@ function StackBuilderInner() {
     obs: searchParams.get("obs") || "langfuse",
     security: searchParams.get("security") || "llm-guard",
   }));
+  const [expandedLayers, setExpandedLayers] = useState<Record<string, boolean>>({});
 
   const [copiedCode, setCopiedCode] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState(false);
@@ -255,12 +256,16 @@ function StackBuilderInner() {
 
             const activeSlug = picks[layer.id];
             const activeItem = allOptions.find((o) => o.slug === activeSlug);
-            const visibleOptions = activeItem
+            const isExpanded = Boolean(expandedLayers[layer.id]);
+            const visibleOptions = isExpanded
+              ? allOptions
+              : activeItem
               ? [
                   activeItem,
                   ...allOptions.filter((o) => o.slug !== activeSlug).slice(0, 5),
                 ]
               : allOptions.slice(0, 6);
+            const hasMore = allOptions.length > 6;
 
             return (
               <div
@@ -276,9 +281,27 @@ function StackBuilderInner() {
                       {layer.subtitle}
                     </p>
                   </div>
-                  <span className="font-mono text-xs text-muted-foreground">
-                    {allOptions.length} options
-                  </span>
+                  {hasMore ? (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setExpandedLayers((prev) => ({
+                          ...prev,
+                          [layer.id]: !prev[layer.id],
+                        }))
+                      }
+                      aria-expanded={isExpanded}
+                      className="font-mono text-xs text-primary hover:underline cursor-pointer"
+                    >
+                      {isExpanded
+                        ? "Show fewer"
+                        : `Show all ${allOptions.length} options`}
+                    </button>
+                  ) : (
+                    <span className="font-mono text-xs text-muted-foreground">
+                      {allOptions.length} options
+                    </span>
+                  )}
                 </div>
 
                 <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -324,6 +347,23 @@ function StackBuilderInner() {
                     );
                   })}
                 </div>
+
+                {hasMore && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setExpandedLayers((prev) => ({
+                        ...prev,
+                        [layer.id]: !prev[layer.id],
+                      }))
+                    }
+                    className="w-full rounded-lg border border-border/80 bg-background/60 py-2 text-xs font-medium text-secondary-foreground hover:border-ring hover:text-foreground transition-colors cursor-pointer"
+                  >
+                    {isExpanded
+                      ? "Show fewer options"
+                      : `Show all ${allOptions.length} ${layer.label.replace(/^\d+\.\s*/, "")} tools`}
+                  </button>
+                )}
               </div>
             );
           })}

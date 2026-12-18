@@ -13,14 +13,14 @@ export function CategoryCard({ category, toolCount }: CategoryCardProps) {
       <div className="w-full space-y-1.5">
         <h3 className="text-base font-[550] tracking-tight text-foreground truncate">
           <Link
-            href={`/categories/${category.slug}`}
+            href={`/categories/${category.slug}/`}
             className="focus:outline-none"
           >
             <span className="absolute inset-0 z-10" aria-hidden="true" />
             {category.name}
           </Link>
         </h3>
-        <p className="line-clamp-1 text-xs text-muted-foreground">
+        <p className="line-clamp-2 text-xs text-muted-foreground">
           {category.description}
         </p>
       </div>

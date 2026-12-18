@@ -34,7 +34,7 @@ export function AlternativeCard({ alternative, count }: AlternativeCardProps) {
         />
         <h3 className="text-lg font-[550] tracking-tight text-foreground truncate">
           <Link
-            href={`/alternatives/${alternative.slug}`}
+            href={`/alternatives/${alternative.slug}/`}
             className="focus:outline-none"
           >
             <span className="absolute inset-0 z-10" aria-hidden="true" />

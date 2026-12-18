@@ -19,13 +19,14 @@ export function SiteFooter() {
     count: getToolsForAlternative(alt.slug).length,
   }));
 
-  const popularCats = CATEGORIES.flatMap((cat) => cat.subcategories)
-    .slice(0, 12)
-    .map((sub) => ({
+  const popularCats = CATEGORIES.flatMap((cat) =>
+    cat.subcategories.map((sub) => ({
       slug: sub.slug,
+      href: `/categories/${cat.slug}/${sub.slug}/`,
       name: sub.name,
       count: getToolsForCategory(sub.slug).length,
-    }));
+    }))
+  ).slice(0, 12);
 
   return (
     <footer className="mt-20 border-t border-border pt-12 pb-16">
@@ -55,7 +56,7 @@ export function SiteFooter() {
                 }
                 title="Switch color theme"
                 aria-label="Switch color theme"
-                className="inline-flex items-center justify-center size-7 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center size-9 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors cursor-pointer"
               >
                 {resolvedTheme === "dark" ? (
                   <Sun className="size-3.5" />
@@ -68,7 +69,7 @@ export function SiteFooter() {
                 onClick={() => setTheme("system")}
                 title="Use system theme"
                 aria-label="Use system theme"
-                className="inline-flex items-center justify-center size-7 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center size-9 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors cursor-pointer"
               >
                 <Monitor className="size-3.5" />
               </button>
@@ -76,7 +77,7 @@ export function SiteFooter() {
                 href="/stack-builder/"
                 title="AI Stack Builder"
                 aria-label="Open AI Stack Builder"
-                className="inline-flex items-center justify-center size-7 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors"
+                className="inline-flex items-center justify-center size-9 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors"
               >
                 <Terminal className="size-3.5" />
               </Link>
@@ -84,7 +85,7 @@ export function SiteFooter() {
                 href="/about/"
                 title="About AltStack"
                 aria-label="About AltStack"
-                className="inline-flex items-center justify-center size-7 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors"
+                className="inline-flex items-center justify-center size-9 rounded-md border border-border bg-card text-muted-foreground hover:text-foreground hover:border-ring transition-colors"
               >
                 <Info className="size-3.5" />
               </Link>
@@ -281,22 +282,8 @@ export function SiteFooter() {
           </div>
         </div>
 
-        {/* Attribution Row */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-y border-border/70 py-4 text-xs text-muted-foreground">
-          <div className="inline-flex items-center gap-2">
-            <span className="rounded bg-primary/10 px-1.5 py-0.5 font-mono text-[11px] text-primary">
-              AltStack
-            </span>
-            <span>Open Source AI Stacks &amp; Architecture Directory</span>
-          </div>
-          <span className="font-mono">
-            {TOOLS.length} open-source AI tools · {PROPRIETARY_TOOLS.length}{" "}
-            proprietary targets
-          </span>
-        </div>
-
-        {/* Bottom SEO Leader-Line Grids */}
-        <div className="space-y-6 text-xs">
+        {/* Browse Directory Grids */}
+        <div className="space-y-6 border-t border-border/70 pt-8 text-xs">
           <div>
             <h4 className="mb-3 font-medium text-foreground">
               Popular proprietary AI tools:
@@ -306,11 +293,10 @@ export function SiteFooter() {
                 <Link
                   key={item.slug}
                   href={`/alternatives/${item.slug}/`}
-                  className="group flex items-center text-muted-foreground hover:text-foreground transition-colors"
+                  className="group flex items-center justify-between gap-2 text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <span className="truncate">{item.name}</span>
-                  <hr className="mx-2 min-w-2 flex-1 border-border/70 group-hover:border-ring" />
-                  <span className="tabular-nums font-mono text-[11px]">
+                  <span className="tabular-nums font-mono text-[11px] shrink-0">
                     {item.count}
                   </span>
                 </Link>
@@ -326,18 +312,31 @@ export function SiteFooter() {
               {popularCats.map((item) => (
                 <Link
                   key={item.slug}
-                  href={`/categories/${item.slug}/`}
-                  className="group flex items-center text-muted-foreground hover:text-foreground transition-colors"
+                  href={item.href}
+                  className="group flex items-center justify-between gap-2 text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <span className="truncate">{item.name}</span>
-                  <hr className="mx-2 min-w-2 flex-1 border-border/70 group-hover:border-ring" />
-                  <span className="tabular-nums font-mono text-[11px]">
+                  <span className="tabular-nums font-mono text-[11px] shrink-0">
                     {item.count}
                   </span>
                 </Link>
               ))}
             </div>
           </div>
+        </div>
+
+        {/* Closing Attribution / Colophon Row */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-t border-border/70 pt-6 text-xs text-muted-foreground">
+          <div className="inline-flex items-center gap-2">
+            <span className="rounded bg-primary/10 px-1.5 py-0.5 font-mono text-[11px] text-primary">
+              AltStack
+            </span>
+            <span>Open Source AI Stacks &amp; Architecture Directory</span>
+          </div>
+          <span className="font-mono">
+            {TOOLS.length} open-source AI tools · {PROPRIETARY_TOOLS.length}{" "}
+            proprietary targets
+          </span>
         </div>
       </div>
     </footer>
