@@ -89,6 +89,15 @@ export const LICENSES: LicenseInfo[] = [
     permissions: ["Internal commercial use", "Modification", "Distribution"],
     conditions: ["No managed service resale", "License notice"],
   },
+  {
+    slug: "sustainable-use",
+    name: "Sustainable-Use",
+    fullName: "Sustainable Use License (Fair-Code)",
+    summary:
+      "A source-available fair-code license permitting free self-hosting, internal business use, and custom extensions while restricting commercial SaaS resale.",
+    permissions: ["Internal commercial use", "Modification", "Self-hosting"],
+    conditions: ["No hosted SaaS resale", "License notice"],
+  },
 ];
 
 export function licenseNameToSlug(name: string): string {

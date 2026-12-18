@@ -34,10 +34,14 @@ export async function generateMetadata({
     resolved.type === "parent"
       ? resolved.parent.description
       : resolved.sub.description;
+  const canonicalPath =
+    resolved.type === "parent"
+      ? `/categories/${resolved.parent.slug}/`
+      : `/categories/${resolved.parent.slug}/${resolved.sub.slug}/`;
   return buildMetadata({
     title: `Open Source ${title}`,
     description,
-    path: `/categories/${slug.join("/")}/`,
+    path: canonicalPath,
   });
 }
 

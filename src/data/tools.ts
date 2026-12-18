@@ -137,8 +137,8 @@ const BASE_TOOLS: Tool[] = [
       "Full MCP (Model Context Protocol) client for external tools and docs",
     ],
     websiteUrl: "https://opencode.ai",
-    repoUrl: "https://github.com/sst/opencode",
-    repoSlug: "sst/opencode",
+    repoUrl: "https://github.com/anomalyco/opencode",
+    repoSlug: "anomalyco/opencode",
     stars: 46800,
     starsGrowth30d: 9240,
     starsGrowthPercent: 24.6,
@@ -1609,8 +1609,8 @@ const BASE_TOOLS: Tool[] = [
       "Runs on consumer GPUs (4GB+ VRAM), Apple Silicon, and cloud clusters",
     ],
     websiteUrl: "https://www.comfy.org",
-    repoUrl: "https://github.com/comfyanonymous/ComfyUI",
-    repoSlug: "comfyanonymous/ComfyUI",
+    repoUrl: "https://github.com/Comfy-Org/ComfyUI",
+    repoSlug: "Comfy-Org/ComfyUI",
     stars: 78600,
     starsGrowth30d: 3420,
     starsGrowthPercent: 4.5,
@@ -2533,6 +2533,16 @@ export const TOOLS: Tool[] = [...BASE_TOOLS, ...EXTRA_TOOLS, ...BATCH2_TOOLS, ..
     license: synced.license ?? tool.license,
   };
 });
+
+export const LAST_SYNCED_AT: string | null = (() => {
+  let latest: string | null = null;
+  for (const entry of Object.values(SYNCED_STATS)) {
+    if (entry?.syncedAt && (!latest || entry.syncedAt > latest)) {
+      latest = entry.syncedAt;
+    }
+  }
+  return latest;
+})();
 
 export function getToolBySlug(slug: string): Tool | undefined {
   return TOOLS.find((t) => t.slug === slug);

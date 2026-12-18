@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit",
+    "check": "bun run scripts/check-data.ts",
     "sync:github": "bun run scripts/sync-github.ts",
     "capture:previews": "bun run scripts/capture-previews.ts"
   },

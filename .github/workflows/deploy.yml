@@ -19,6 +19,9 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
+      - name: Typecheck & data integrity
+        run: bun run lint && bun run check
+
       - name: Build
         run: bun run build
 

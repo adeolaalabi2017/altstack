@@ -2,11 +2,17 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { TOOLS } from "../src/data/tools";
 
+interface DailySnapshot {
+  date: string;
+  stars: number;
+}
+
 interface SyncedStatsEntry {
   stars: number;
   starsGrowth30d: number;
   starsGrowthPercent: number;
   starsHistory: number[];
+  dailySnapshots?: DailySnapshot[];
   forks: number;
   lastCommit: string;
   lastCommitHours: number;
@@ -140,30 +146,58 @@ async function main() {
       }
     }
 
+    const today = new Date().toISOString().slice(0, 10);
+    const currentMonth = today.slice(0, 7);
+    const prevMonth = prev?.syncedAt?.slice(0, 7);
+
     const baseHistory = prev?.starsHistory ?? tool.starsHistory;
     const latestK = Number((stars / 1000).toFixed(1));
-    const starsHistory =
-      baseHistory.length >= 12
-        ? [...baseHistory.slice(1), latestK]
-        : [...baseHistory, latestK];
+    let starsHistory: number[];
+    if (baseHistory.length === 0) {
+      starsHistory = [latestK];
+    } else if (prevMonth === currentMonth) {
+      // Same month: update the latest point in-place instead of shifting daily.
+      starsHistory = [...baseHistory.slice(0, -1), latestK];
+    } else if (baseHistory.length >= 12) {
+      starsHistory = [...baseHistory.slice(1), latestK];
+    } else {
+      starsHistory = [...baseHistory, latestK];
+    }
 
-    const baselineStars =
-      starsHistory.length > 1
-        ? Math.max(100, Math.round(starsHistory[starsHistory.length - 2] * 1000))
-        : stars;
-    const delta = stars - baselineStars;
-    const starsGrowth30d =
-      delta > 0 ? delta : prev?.starsGrowth30d ?? tool.starsGrowth30d;
-    const starsGrowthPercent =
-      delta > 0
-        ? Number(((delta / baselineStars) * 100).toFixed(1))
-        : prev?.starsGrowthPercent ?? tool.starsGrowthPercent;
+    // Track daily snapshots (up to 35 days) so 30d growth reflects real ~30d delta.
+    const cutoff = new Date(Date.now() - 35 * 24 * 60 * 60 * 1000)
+      .toISOString()
+      .slice(0, 10);
+    const snapshots = (prev?.dailySnapshots ?? []).filter(
+      (s) => s.date >= cutoff && s.date !== today
+    );
+    snapshots.push({ date: today, stars });
+    snapshots.sort((a, b) => a.date.localeCompare(b.date));
+
+    const thirtyDaysAgo = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000)
+      .toISOString()
+      .slice(0, 10);
+    const baselineSnap =
+      snapshots.find((s) => s.date >= thirtyDaysAgo && s.date < today) ?? null;
+
+    let starsGrowth30d = prev?.starsGrowth30d ?? tool.starsGrowth30d;
+    let starsGrowthPercent = prev?.starsGrowthPercent ?? tool.starsGrowthPercent;
+    if (baselineSnap && baselineSnap.stars > 0) {
+      const delta = stars - baselineSnap.stars;
+      if (delta >= 0) {
+        starsGrowth30d = delta;
+        starsGrowthPercent = Number(
+          ((delta / baselineSnap.stars) * 100).toFixed(1)
+        );
+      }
+    }
 
     existing[tool.slug] = {
       stars,
       starsGrowth30d,
       starsGrowthPercent,
       starsHistory,
+      dailySnapshots: snapshots,
       forks,
       lastCommit: commitInfo.label,
       lastCommitHours: commitInfo.hours,

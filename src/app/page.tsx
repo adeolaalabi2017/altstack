@@ -9,10 +9,14 @@ import { ToolDirectory } from "@/components/tool-directory";
 import { AlternativeCard } from "@/components/alternative-card";
 import { CategoryCard } from "@/components/category-card";
 import { BrandIcon } from "@/components/brand-icon";
-import { TOOLS } from "@/data/tools";
+import { TOOLS, LAST_SYNCED_AT } from "@/data/tools";
 import { PROPRIETARY_TOOLS } from "@/data/alternatives";
 import { CATEGORIES } from "@/data/categories";
-import { getToolsForAlternative, getToolsForCategory } from "@/data/queries";
+import {
+  formatNumber,
+  getToolsForAlternative,
+  getToolsForCategory,
+} from "@/data/queries";
 import { JsonLd, SITE_NAME, SITE_URL } from "@/lib/seo";
 
 export default function HomePage() {
@@ -21,6 +25,8 @@ export default function HomePage() {
     6
   );
   const trendingCategories = CATEGORIES.filter((c) => c.isTrending).slice(0, 6);
+  const syncedDate = LAST_SYNCED_AT ? LAST_SYNCED_AT.slice(0, 10) : null;
+  const totalStars = TOOLS.reduce((sum, t) => sum + t.stars, 0);
 
   const websiteJsonLd = {
     "@context": "https://schema.org",
@@ -78,6 +84,24 @@ export default function HomePage() {
                 <span>Browse 100% local-first</span>
                 <ArrowRight className="size-3.5" />
               </Link>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-1 text-xs font-mono text-muted-foreground">
+              {syncedDate && (
+                <Link
+                  href="/about/#methodology"
+                  className="inline-flex items-center gap-1.5 hover:text-foreground transition-colors"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="size-1.5 rounded-full bg-[var(--success-text)]"
+                  />
+                  <span>Live GitHub stats · Updated {syncedDate}</span>
+                </Link>
+              )}
+              <span className="tabular-nums">
+                {TOOLS.length} curated tools · {formatNumber(Math.round(totalStars / 1_000_000 * 10) / 10)}M+ ★
+              </span>
             </div>
           </div>
 

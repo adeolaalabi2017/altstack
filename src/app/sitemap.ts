@@ -49,22 +49,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     push(`/labs/${lab.slug}/`, 0.75, "weekly");
   }
 
-  // 54 Tool detail pages
+  // Tool detail pages
   for (const tool of TOOLS) {
     push(`/${tool.slug}/`, 0.85, "weekly");
   }
 
-  // 18 Proprietary alternative pages
+  // Proprietary alternative pages
   for (const alt of PROPRIETARY_TOOLS) {
     push(`/alternatives/${alt.slug}/`, 0.9, "weekly");
   }
 
-  // Category & subcategory pages (matching generateStaticParams)
+  // Category & subcategory pages (canonical paths only)
   for (const cat of CATEGORIES) {
     push(`/categories/${cat.slug}/`, 0.8, "weekly");
     for (const sub of cat.subcategories) {
       push(`/categories/${cat.slug}/${sub.slug}/`, 0.75, "weekly");
-      push(`/categories/${sub.slug}/`, 0.75, "weekly");
     }
   }
 

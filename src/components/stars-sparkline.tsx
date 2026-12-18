@@ -1,10 +1,13 @@
-import React from "react";
+import React, { useId } from "react";
 
 interface StarsSparklineProps {
   points: number[];
 }
 
 export function StarsSparkline({ points }: StarsSparklineProps) {
+  const gradId = useId();
+  if (points.length === 0) return null;
+
   const width = 260;
   const height = 46;
   const padY = 4;
@@ -33,7 +36,7 @@ export function StarsSparkline({ points }: StarsSparklineProps) {
         aria-label="30-day GitHub stars trend"
       >
         <defs>
-          <linearGradient id="starsAreaGrad" x1="0" y1="0" x2="0" y2="1">
+          <linearGradient id={gradId} x1="0" y1="0" x2="0" y2="1">
             <stop
               offset="0%"
               stopColor="var(--success-text)"
@@ -46,7 +49,7 @@ export function StarsSparkline({ points }: StarsSparklineProps) {
             />
           </linearGradient>
         </defs>
-        <path d={areaPath} fill="url(#starsAreaGrad)" />
+        <path d={areaPath} fill={`url(#${gradId})`} />
         <path
           d={linePath}
           fill="none"
