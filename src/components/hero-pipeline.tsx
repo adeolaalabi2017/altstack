@@ -59,18 +59,18 @@ export function HeroPipeline({ routes, totalTargets }: HeroPipelineProps) {
     <div className="rounded-xl border border-border bg-card p-3.5 sm:p-4 shadow-sm">
       {/* Header Bar */}
       <div className="flex items-center justify-between gap-2 pb-3 text-xs">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 min-w-0">
           <span
             aria-hidden="true"
-            className="size-1.5 rounded-full bg-primary"
+            className="size-1.5 shrink-0 rounded-full bg-primary"
           />
-          <span className="font-mono uppercase tracking-wider text-muted-foreground">
-            Replace → Compose Stack
+          <span className="font-medium text-muted-foreground truncate">
+            Replace &amp; compose stack
           </span>
         </div>
         <Link
           href="/alternatives/"
-          className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
+          className="inline-flex items-center gap-1 font-medium text-primary hover:underline whitespace-nowrap shrink-0"
         >
           <span>All {totalTargets} targets</span>
           <ArrowRight className="size-3" />
@@ -102,6 +102,7 @@ export function HeroPipeline({ routes, totalTargets }: HeroPipelineProps) {
                 name={route.targetName}
                 accentColor={route.targetAccent}
                 size="xs"
+                eager
               />
               <span className="w-full truncate text-[11px] font-medium leading-none">
                 {route.targetName}
@@ -112,7 +113,10 @@ export function HeroPipeline({ routes, totalTargets }: HeroPipelineProps) {
       </div>
 
       {/* Connector 1: Top Targets -> Center OSS Match */}
-      <div className="relative h-9 w-full select-none" aria-hidden="true">
+      <div className="sm:hidden flex justify-center py-1.5" aria-hidden="true">
+        <div className="h-4 w-px bg-gradient-to-b from-border via-primary/70 to-primary" />
+      </div>
+      <div className="hidden sm:block relative h-9 w-full select-none" aria-hidden="true">
         <svg
           viewBox="0 0 600 42"
           preserveAspectRatio="none"
@@ -170,6 +174,7 @@ export function HeroPipeline({ routes, totalTargets }: HeroPipelineProps) {
             name={primaryMatch.name}
             accentColor={primaryMatch.accentColor}
             size="md"
+            eager
           />
           <div className="min-w-0 flex-1 space-y-1">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -194,7 +199,10 @@ export function HeroPipeline({ routes, totalTargets }: HeroPipelineProps) {
       </div>
 
       {/* Connector 2: Center OSS Match -> Compatible Stack Layers */}
-      <div className="relative h-8 w-full select-none" aria-hidden="true">
+      <div className="sm:hidden flex justify-center py-1.5" aria-hidden="true">
+        <div className="h-4 w-px bg-gradient-to-b from-primary to-border" />
+      </div>
+      <div className="hidden sm:block relative h-8 w-full select-none" aria-hidden="true">
         <svg
           viewBox="0 0 600 40"
           preserveAspectRatio="none"
@@ -239,6 +247,7 @@ export function HeroPipeline({ routes, totalTargets }: HeroPipelineProps) {
               name={node.name}
               accentColor={node.accentColor}
               size="sm"
+              eager
             />
             <div className="min-w-0 flex-1">
               <div className="text-[10px] font-mono uppercase tracking-wider text-muted-foreground truncate">

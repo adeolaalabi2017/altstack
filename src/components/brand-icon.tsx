@@ -68,6 +68,7 @@ interface BrandIconProps {
   accentColor?: string;
   size?: "xs" | "sm" | "md" | "lg";
   className?: string;
+  eager?: boolean;
 }
 
 const SIZE_CLASSES: Record<NonNullable<BrandIconProps["size"]>, string> = {
@@ -99,6 +100,7 @@ export function BrandIcon({
   accentColor = "#ffbe87",
   size = "md",
   className = "",
+  eager = false,
 }: BrandIconProps) {
   const [imgError, setImgError] = useState(false);
   const sizeClass = SIZE_CLASSES[size];
@@ -127,7 +129,7 @@ export function BrandIcon({
         alt={`${name} logo`}
         width={px}
         height={px}
-        loading="lazy"
+        loading={eager ? "eager" : "lazy"}
         onError={() => setImgError(true)}
         className="size-full object-contain rounded-[inherit]"
       />

@@ -183,13 +183,6 @@ export default function HomePage() {
                 <GitCompareArrows className="size-4 text-primary" />
                 <span>Compare Tools</span>
               </Link>
-              <Link
-                href="/collections/local-first/"
-                className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-medium text-secondary-foreground underline underline-offset-4 decoration-border hover:text-foreground hover:decoration-primary transition-colors"
-              >
-                <span>Browse 100% local-first</span>
-                <ArrowRight className="size-3.5" />
-              </Link>
             </div>
 
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-1 text-xs font-mono text-muted-foreground">
@@ -232,7 +225,7 @@ export default function HomePage() {
       {/* Popular proprietary alternatives */}
       <section className="mt-16 space-y-6">
         <div className="flex flex-wrap items-center gap-4">
-          <h2 className="text-2xl font-medium tracking-tight text-foreground shrink-0">
+          <h2 className="text-2xl font-medium tracking-tight text-foreground">
             Popular proprietary AI tools to replace
           </h2>
           <hr className="hidden sm:block flex-1 border-border" />
@@ -259,7 +252,7 @@ export default function HomePage() {
       {/* Trending Categories */}
       <section className="mt-16 space-y-6">
         <div className="flex flex-wrap items-center gap-4">
-          <h2 className="text-2xl font-medium tracking-tight text-foreground shrink-0">
+          <h2 className="text-2xl font-medium tracking-tight text-foreground">
             Trending AI stack layers
           </h2>
           <hr className="hidden sm:block flex-1 border-border" />

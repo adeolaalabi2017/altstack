@@ -264,7 +264,7 @@ export function SiteHeader() {
             type="button"
             onClick={() => setSearchOpen(true)}
             aria-label="Search tools (Command+K)"
-            className="inline-flex items-center gap-2 h-8 rounded-lg border border-border bg-card px-2.5 text-xs text-muted-foreground hover:border-ring hover:text-foreground transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 h-10 lg:h-8 rounded-lg border border-border bg-card px-3 lg:px-2.5 text-xs text-muted-foreground hover:border-ring hover:text-foreground transition-colors cursor-pointer"
           >
             <Search className="size-3.5" />
             <span className="hidden sm:inline">Search</span>
@@ -282,7 +282,7 @@ export function SiteHeader() {
               }
               aria-label="Toggle theme"
               aria-expanded={openMenu === "theme"}
-              className="inline-flex items-center justify-center size-8 rounded-lg border border-border bg-card text-muted-foreground hover:border-ring hover:text-foreground transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center size-10 lg:size-8 rounded-lg border border-border bg-card text-muted-foreground hover:border-ring hover:text-foreground transition-colors cursor-pointer"
             >
               {theme === "light" ? (
                 <Sun className="size-4" />
@@ -327,8 +327,9 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
+            aria-expanded={mobileOpen}
             aria-label="Toggle mobile menu"
-            className="lg:hidden inline-flex items-center justify-center size-8 rounded-lg border border-border bg-card text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+            className="lg:hidden inline-flex items-center justify-center size-10 rounded-lg border border-border bg-card text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
           >
             {mobileOpen ? <X className="size-4" /> : <Menu className="size-4" />}
           </button>

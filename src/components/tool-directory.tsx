@@ -617,43 +617,41 @@ function ToolDirectoryInner({
                 setQuery(e.target.value);
                 setPage(1);
               }}
-              placeholder="Search AI tools, models, protocols, or licenses…"
+              placeholder="Search tools, models, or licenses…"
               aria-label="Search AI tools"
-              className="w-full rounded-xl border border-border bg-card pl-10 pr-24 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none transition-colors"
+              className="w-full rounded-xl border border-border bg-card pl-10 pr-10 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none transition-colors"
             />
-            <div className="absolute right-2 inset-y-1.5 flex items-center gap-1">
-              {query && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setQuery("");
-                    setPage(1);
-                  }}
-                  aria-label="Clear search"
-                  className="inline-flex items-center justify-center size-7 rounded-md text-muted-foreground hover:text-foreground hover:bg-accent cursor-pointer"
-                >
-                  <X className="size-3.5" />
-                </button>
-              )}
+            {query && (
               <button
                 type="button"
-                onClick={() => setMobileFiltersOpen((o) => !o)}
-                aria-expanded={mobileFiltersOpen}
-                aria-label="Toggle filters"
-                className="lg:hidden inline-flex h-full items-center gap-1.5 rounded-lg border border-border bg-background px-2.5 text-xs font-medium text-foreground cursor-pointer"
+                onClick={() => {
+                  setQuery("");
+                  setPage(1);
+                }}
+                aria-label="Clear search"
+                className="absolute right-2 top-1/2 -translate-y-1/2 inline-flex items-center justify-center size-8 rounded-md text-muted-foreground hover:text-foreground hover:bg-accent cursor-pointer"
               >
-                <ListFilter className="size-3.5" />
-                <span>Filters</span>
-                {activeFilterCount > 0 && (
-                  <span className="rounded bg-primary px-1 text-[10px] font-semibold text-primary-foreground">
-                    {activeFilterCount}
-                  </span>
-                )}
+                <X className="size-3.5" />
               </button>
-            </div>
+            )}
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => setMobileFiltersOpen((o) => !o)}
+              aria-expanded={mobileFiltersOpen}
+              aria-label="Toggle filters"
+              className="lg:hidden inline-flex min-h-[42px] items-center gap-1.5 rounded-xl border border-border bg-card px-3 text-xs font-medium text-foreground cursor-pointer shrink-0"
+            >
+              <ListFilter className="size-3.5" />
+              <span>Filters</span>
+              {activeFilterCount > 0 && (
+                <span className="rounded bg-primary px-1 text-[10px] font-semibold text-primary-foreground">
+                  {activeFilterCount}
+                </span>
+              )}
+            </button>
             {/* Sort Dropdown */}
             <div ref={sortRef} className="relative flex-1 sm:w-48">
               <button

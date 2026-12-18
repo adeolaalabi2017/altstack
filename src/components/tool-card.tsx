@@ -6,7 +6,6 @@ import {
   BadgeCheck,
   Check,
   GitCompareArrows,
-  Plus,
   Star,
 } from "lucide-react";
 import { BrandIcon } from "./brand-icon";
@@ -65,28 +64,22 @@ export function ToolCard({ tool }: { tool: Tool }) {
             toggleCompare(tool.slug);
           }}
           aria-pressed={pinned}
+          title={pinned ? "Remove from compare" : "Add to compare"}
           aria-label={
             pinned
               ? `Remove ${tool.name} from compare`
               : `Add ${tool.name} to compare`
           }
-          className={`relative z-20 inline-flex min-h-[30px] items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-medium transition-colors shrink-0 cursor-pointer ${
+          className={`relative z-20 inline-flex size-9 items-center justify-center rounded-md border transition-colors shrink-0 cursor-pointer ${
             pinned
               ? "border-primary bg-primary/15 text-primary"
               : "border-border bg-background/80 text-secondary-foreground hover:border-ring hover:text-foreground"
           }`}
         >
           {pinned ? (
-            <>
-              <Check className="size-3.5" />
-              <span>In Compare</span>
-            </>
+            <Check className="size-4" />
           ) : (
-            <>
-              <Plus className="size-3.5" />
-              <GitCompareArrows className="size-3.5" />
-              <span className="sr-only sm:not-sr-only">Compare</span>
-            </>
+            <GitCompareArrows className="size-4" />
           )}
         </button>
       </div>
@@ -122,11 +115,6 @@ export function ToolCard({ tool }: { tool: Tool }) {
           <span className="rounded bg-muted px-1.5 py-0.5 font-mono text-[11px] text-secondary-foreground">
             {tool.license}
           </span>
-          {tool.isLocalFirst && (
-            <span className="rounded bg-muted px-1.5 py-0.5 font-mono text-[11px] text-secondary-foreground">
-              Local
-            </span>
-          )}
           {hasMcp && (
             <span className="rounded border border-primary/35 bg-primary/10 px-1.5 py-0.5 font-mono text-[11px] text-primary">
               MCP
