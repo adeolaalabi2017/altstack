@@ -168,3 +168,30 @@
     transparent 100%
   );
 }
+
+@keyframes pipelineFlow {
+  0% {
+    stroke-dashoffset: 180;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.pipeline-pulse {
+  stroke-dasharray: 18 162;
+  animation: pipelineFlow 1.5s linear infinite;
+}
+
+.pipeline-pulse-slow {
+  stroke-dasharray: 12 168;
+  animation: pipelineFlow 2.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipeline-pulse,
+  .pipeline-pulse-slow {
+    animation: none;
+    stroke-dasharray: none;
+  }
+}

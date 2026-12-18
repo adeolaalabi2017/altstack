@@ -8,9 +8,13 @@ import {
 import { ToolDirectory } from "@/components/tool-directory";
 import { AlternativeCard } from "@/components/alternative-card";
 import { CategoryCard } from "@/components/category-card";
-import { BrandIcon } from "@/components/brand-icon";
-import { TOOLS, LAST_SYNCED_AT } from "@/data/tools";
-import { PROPRIETARY_TOOLS } from "@/data/alternatives";
+import {
+  HeroPipeline,
+  type HeroPipelineRoute,
+  type PipelineToolNode,
+} from "@/components/hero-pipeline";
+import { TOOLS, LAST_SYNCED_AT, getToolBySlug } from "@/data/tools";
+import { PROPRIETARY_TOOLS, getProprietaryBySlug } from "@/data/alternatives";
 import { CATEGORIES } from "@/data/categories";
 import {
   formatNumber,
@@ -18,6 +22,89 @@ import {
   getToolsForCategory,
 } from "@/data/queries";
 import { JsonLd, SITE_NAME, SITE_URL } from "@/lib/seo";
+
+const PIPELINE_SPECS: {
+  targetSlug: string;
+  primarySlug: string;
+  downstream: { slug: string; layerLabel: string }[];
+  stackBuilderHref: string;
+}[] = [
+  {
+    targetSlug: "claude-code",
+    primarySlug: "opencode",
+    downstream: [
+      { slug: "ollama", layerLabel: "Inference" },
+      { slug: "qdrant", layerLabel: "Vector DB" },
+      { slug: "langfuse", layerLabel: "Observability" },
+    ],
+    stackBuilderHref: "/stack-builder/?code=opencode&inference=ollama&rag=qdrant&obs=langfuse",
+  },
+  {
+    targetSlug: "cursor",
+    primarySlug: "cline",
+    downstream: [
+      { slug: "litellm", layerLabel: "Gateway" },
+      { slug: "lancedb", layerLabel: "Vector DB" },
+      { slug: "promptfoo", layerLabel: "Evals" },
+    ],
+    stackBuilderHref: "/stack-builder/?code=cline&inference=litellm&rag=lancedb&obs=promptfoo",
+  },
+  {
+    targetSlug: "chatgpt",
+    primarySlug: "open-webui",
+    downstream: [
+      { slug: "ollama", layerLabel: "Local LLM" },
+      { slug: "searxng", layerLabel: "Web Search" },
+      { slug: "llm-guard", layerLabel: "Guardrails" },
+    ],
+    stackBuilderHref: "/stack-builder/?chat=open-webui&inference=ollama&security=llm-guard",
+  },
+  {
+    targetSlug: "langsmith",
+    primarySlug: "langfuse",
+    downstream: [
+      { slug: "litellm", layerLabel: "Gateway" },
+      { slug: "promptfoo", layerLabel: "Evals" },
+      { slug: "nemo-guardrails", layerLabel: "Guardrails" },
+    ],
+    stackBuilderHref: "/stack-builder/?inference=litellm&obs=langfuse&security=nemo-guardrails",
+  },
+  {
+    targetSlug: "pinecone",
+    primarySlug: "qdrant",
+    downstream: [
+      { slug: "docling", layerLabel: "Parser" },
+      { slug: "vllm", layerLabel: "Inference" },
+      { slug: "arize-phoenix", layerLabel: "Tracing" },
+    ],
+    stackBuilderHref: "/stack-builder/?rag=qdrant&inference=vllm&obs=arize-phoenix",
+  },
+  {
+    targetSlug: "n8n",
+    primarySlug: "activepieces",
+    downstream: [
+      { slug: "dify", layerLabel: "AI Builder" },
+      { slug: "firecrawl", layerLabel: "Web Data" },
+      { slug: "e2b", layerLabel: "Sandbox" },
+    ],
+    stackBuilderHref: "/stack-builder/?security=e2b",
+  },
+];
+
+function toPipelineNode(slug: string, layerLabel: string): PipelineToolNode | null {
+  const tool = getToolBySlug(slug);
+  if (!tool) return null;
+  return {
+    slug: tool.slug,
+    name: tool.name,
+    tagline: tool.tagline,
+    iconKey: tool.iconKey,
+    accentColor: tool.accentColor,
+    stars: tool.stars,
+    license: tool.license,
+    layerLabel,
+  };
+}
 
 export default function HomePage() {
   const featuredAlternatives = PROPRIETARY_TOOLS.filter((a) => a.featured).slice(
@@ -27,6 +114,25 @@ export default function HomePage() {
   const trendingCategories = CATEGORIES.filter((c) => c.isTrending).slice(0, 6);
   const syncedDate = LAST_SYNCED_AT ? LAST_SYNCED_AT.slice(0, 10) : null;
   const totalStars = TOOLS.reduce((sum, t) => sum + t.stars, 0);
+
+  const pipelineRoutes: HeroPipelineRoute[] = PIPELINE_SPECS.map((spec) => {
+    const target = getProprietaryBySlug(spec.targetSlug);
+    const primaryMatch = toPipelineNode(spec.primarySlug, "Primary");
+    const downstream = spec.downstream
+      .map((d) => toPipelineNode(d.slug, d.layerLabel))
+      .filter((v): v is PipelineToolNode => Boolean(v));
+    if (!target || !primaryMatch || downstream.length === 0) return null;
+    return {
+      targetSlug: target.slug,
+      targetName: target.name,
+      targetIconKey: target.iconKey,
+      targetAccent: target.accentColor,
+      alternativeCount: getToolsForAlternative(target.slug).length,
+      primaryMatch,
+      downstream,
+      stackBuilderHref: spec.stackBuilderHref,
+    };
+  }).filter((v): v is HeroPipelineRoute => Boolean(v));
 
   const websiteJsonLd = {
     "@context": "https://schema.org",
@@ -50,7 +156,7 @@ export default function HomePage() {
       <section className="hero-grid-bg pt-10 pb-12 sm:pt-14 sm:pb-14">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
           {/* Left Column: Positioning & Actions */}
-          <div className="lg:col-span-7 space-y-5">
+          <div className="lg:col-span-6 space-y-5">
             <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-medium tracking-tight text-balance text-foreground leading-[1.06] max-w-[14ch]">
               Build your{" "}
               <span className="text-primary">open-source</span> AI stack
@@ -105,55 +211,12 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Column: Interactive "What are you replacing?" Switcher */}
-          <div className="lg:col-span-5">
-            <div className="rounded-xl border border-border bg-card p-4 space-y-3 shadow-sm">
-              <div className="flex items-center justify-between text-xs">
-                <span className="font-mono uppercase tracking-wider text-muted-foreground">
-                  What are you replacing?
-                </span>
-                <Link
-                  href="/alternatives/"
-                  className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
-                >
-                  <span>All {PROPRIETARY_TOOLS.length} targets</span>
-                  <ArrowRight className="size-3" />
-                </Link>
-              </div>
-
-              <div className="grid grid-cols-2 gap-2">
-                {featuredAlternatives.map((alt) => {
-                  const count = getToolsForAlternative(alt.slug).length;
-                  return (
-                    <Link
-                      key={alt.slug}
-                      href={`/alternatives/${alt.slug}/`}
-                      className="group flex items-center gap-2.5 rounded-lg border border-border/80 bg-background/70 px-3 py-2.5 hover:border-primary/50 hover:bg-accent transition-colors"
-                    >
-                      <BrandIcon
-                        iconKey={alt.iconKey}
-                        name={alt.name}
-                        accentColor={alt.accentColor}
-                        size="sm"
-                      />
-                      <div className="min-w-0 flex-1">
-                        <div className="text-xs font-medium text-foreground truncate group-hover:text-primary transition-colors">
-                          {alt.name}
-                        </div>
-                        <div className="text-xs font-mono text-muted-foreground tabular-nums">
-                          {count} open tools
-                        </div>
-                      </div>
-                    </Link>
-                  );
-                })}
-              </div>
-
-              <div className="border-t border-border/70 pt-2.5 flex items-center justify-between text-xs font-mono text-muted-foreground">
-                <span>{TOOLS.length} open-source tools indexed</span>
-                <span>{PROPRIETARY_TOOLS.length} stacks</span>
-              </div>
-            </div>
+          {/* Right Column: Interactive Proprietary -> OSS Stack Pipeline */}
+          <div className="lg:col-span-6">
+            <HeroPipeline
+              routes={pipelineRoutes}
+              totalTargets={PROPRIETARY_TOOLS.length}
+            />
           </div>
         </div>
       </section>
