@@ -98,6 +98,15 @@ export const LICENSES: LicenseInfo[] = [
     permissions: ["Internal commercial use", "Modification", "Self-hosting"],
     conditions: ["No hosted SaaS resale", "License notice"],
   },
+  {
+    slug: "polyform-noncommercial",
+    name: "PolyForm-Noncommercial",
+    fullName: "PolyForm Noncommercial License 1.0.0",
+    summary:
+      "A source-available license that permits personal, educational, and internal noncommercial use while reserving commercial use for a separate license from the author.",
+    permissions: ["Noncommercial use", "Modification", "Distribution"],
+    conditions: ["No commercial use", "License notice"],
+  },
 ];
 
 export function licenseNameToSlug(name: string): string {
