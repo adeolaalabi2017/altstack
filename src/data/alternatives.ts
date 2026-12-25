@@ -289,6 +289,86 @@ export const PROPRIETARY_TOOLS: ProprietaryTool[] = [
     featured: false,
     updatedAt: "November 30, 2026",
   },
+  {
+    slug: "grok-bot",
+    name: "Grok Bot",
+    tagline: "Closed AI assistant and autonomous personal agent by xAI",
+    description:
+      "Proprietary personal AI bot designed for real-time research, messaging integrations, and autonomous task handling.",
+    editorialIntro: [
+      "Personal AI bots are moving beyond chat tabs into always-on workspaces connected to messaging, files, and browser actions.",
+      "Open-source alternatives let you run persistent AI teammates on your own machine with full audit trails, approvals, and model choice.",
+    ],
+    websiteUrl: "https://x.ai",
+    accentColor: "#18181b",
+    iconKey: "grok-bot",
+    featured: false,
+    updatedAt: "December 25, 2026",
+  },
+  {
+    slug: "claude-design",
+    name: "Claude Design",
+    tagline: "Proprietary AI workspace for prototypes, slides, and visual artifacts",
+    description:
+      "Anthropic's closed visual design workspace for generating interactive React prototypes, pitch decks, and layouts from prompts.",
+    editorialIntro: [
+      "AI design workspaces let teams jump directly from a brief to interactive React UIs, decks, and marketing pages without manual wireframing.",
+      "Open-source design agents bring the same prompt-to-prototype loop locally with BYOK model freedom and versioned code you own.",
+    ],
+    websiteUrl: "https://claude.ai",
+    accentColor: "#d97757",
+    iconKey: "claude",
+    featured: false,
+    updatedAt: "December 25, 2026",
+  },
+  {
+    slug: "devin",
+    name: "Devin",
+    tagline: "Proprietary autonomous AI software engineer by Cognition",
+    description:
+      "Cloud-hosted autonomous coding agent with its own sandbox, terminal, editor, and browser for shipping pull requests.",
+    editorialIntro: [
+      "Autonomous software engineering agents combine sandboxed execution, shell tools, and multi-step planning to resolve real repository issues.",
+      "Open-source alternatives give engineering teams inspectable agent loops, self-hosted sandboxes, and full flexibility over model providers.",
+    ],
+    websiteUrl: "https://devin.ai",
+    accentColor: "#0ea5e9",
+    iconKey: "devin",
+    featured: false,
+    updatedAt: "December 25, 2026",
+  },
+  {
+    slug: "granola",
+    name: "Granola",
+    tagline: "Commercial AI meeting notepad for Zoom, Meet, and Teams calls",
+    description:
+      "Bot-free desktop meeting assistant that captures call audio and generates structured notes in the cloud.",
+    editorialIntro: [
+      "Bot-free meeting recorders eliminate the awkward virtual guest in calls, but most still upload sensitive conversations to proprietary servers.",
+      "Local-first open-source meeting assistants transcribe on-device with Whisper.cpp and summarize offline via Ollama so transcripts never leave your disk.",
+    ],
+    websiteUrl: "https://www.granola.ai",
+    accentColor: "#65a30d",
+    iconKey: "granola",
+    featured: false,
+    updatedAt: "December 25, 2026",
+  },
+  {
+    slug: "viktor",
+    name: "Viktor",
+    tagline: "Closed AI coworker and team agent platform for workplace chat",
+    description:
+      "Proprietary AI employee operating inside team communication channels to triage requests and automate knowledge work.",
+    editorialIntro: [
+      "Channel-native AI coworkers live directly inside Slack and team chat threads where engineering and ops decisions already happen.",
+      "Open-source agent gateways let organizations connect local or cloud coding agents with explicit permissions, approvals, and audit logs.",
+    ],
+    websiteUrl: "https://viktor.ai",
+    accentColor: "#6366f1",
+    iconKey: "viktor",
+    featured: false,
+    updatedAt: "December 25, 2026",
+  },
 ];
 
 export function getProprietaryBySlug(slug: string): ProprietaryTool | undefined {
