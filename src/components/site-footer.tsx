@@ -232,6 +232,14 @@ export function SiteFooter() {
                   About AltStack
                 </Link>
               </li>
+              <li>
+                <a
+                  href="mailto:contact@altstack.cc"
+                  className="hover:text-foreground transition-colors"
+                >
+                  Contact
+                </a>
+              </li>
             </ul>
           </div>
 
