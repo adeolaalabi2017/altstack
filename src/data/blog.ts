@@ -58,6 +58,59 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "december-2026-open-source-ai-tools-drop",
+    title: "The December drop: 13 open-source AI tools added this week",
+    excerpt:
+      "Thirteen new open-source tools joined AltStack between December 19 and 25 — from self-hosted personal agents and agent platforms to local voice studios, meeting assistants, and an AI design workspace.",
+    tldr:
+      "The personal-agent wave keeps growing: [Eigent](/eigent/), [Linger](/linger/), [OpenBot](/openbot/), [OpenBot Desktop](/openbot-desktop/), [ZeroClaw](/zeroclaw/), [Orca](/orca/), and [Sentient OS](/sentient-os/) all landed this week, alongside the agent platforms [Agenta](/agenta/) and [OpenTag](/opentag/) and the local-first media tools [Voicebox](/voicebox/), [OpenWhispr](/openwhispr/), [Meetily](/meetily/), and [OpenDesign](/opendesign/).",
+    category: "Guides",
+    publishedAt: "December 26, 2026",
+    readingTime: "4 min read",
+    author: "AltStack Engineering",
+    relatedToolSlugs: [
+      "eigent",
+      "linger",
+      "openbot",
+      "openbot-desktop",
+      "zeroclaw",
+      "orca",
+      "sentient-os",
+      "agenta",
+      "opentag",
+      "voicebox",
+      "openwhispr",
+      "meetily",
+      "opendesign",
+    ],
+    sections: [
+      {
+        id: "personal-agent-wave",
+        heading: "The personal-agent wave kept building",
+        paragraphs: [
+          "Q4 2026's closed personal agents (OpenAI's Dots, Anthropic's Claude Duet, Meta's Muse) have open-source counterparts shipping just as fast, and seven of them joined the directory this week.",
+          "[Eigent](/eigent/) is a desktop \u201cCowork\u201d that builds you a multi-agent workforce; [Linger](/linger/) is a personal agent that runs fully on your PC; [OpenBot](/openbot/) from CopilotKit is a self-hostable agent workspace, while [OpenBot Desktop](/openbot-desktop/) puts a team of persistent local agents on your desktop. [ZeroClaw](/zeroclaw/) is a tiny Rust personal assistant that runs anywhere from a VPS to a NAS, [Orca](/orca/) runs a fleet of AI bots on the coding-agent subscription you already have, and [Sentient OS](/sentient-os/) is the Mac notch AI that learns your context and hands off everyday tasks.",
+        ],
+      },
+      {
+        id: "agent-platforms",
+        heading: "Platforms to run agents like a team, not a chat window",
+        paragraphs: [
+          "Two additions target teams who want agents wired into daily workflows rather than isolated chat tabs.",
+          "[Agenta](/agenta/) is the open-source agent platform you build by chatting — agents get skills, schedules, triggers, shared workspaces, per-agent analytics, and deployment to Slack, Teams, Discord, WhatsApp, Telegram, or a website widget, self-hosted or in the cloud. [OpenTag](/opentag/) takes the channel-native route: an open-source AI coworker and agent gateway that lives inside Slack.",
+        ],
+      },
+      {
+        id: "local-voice-design",
+        heading: "Local-first voice, meetings, and design",
+        paragraphs: [
+          "The rest of the drop pushes more creative and meeting work off the cloud.",
+          "[Voicebox](/voicebox/) is a local-first AI voice studio covering cloning, TTS, dictation, and MCP; [OpenWhispr](/openwhispr/) is cross-platform local-first voice dictation and meeting transcription; [Meetily](/meetily/) is a bot-free meeting assistant that transcribes with Whisper.cpp and summarizes with Ollama, so nothing about your meetings ever leaves your machine; and [OpenDesign](/opendesign/) is a collaborative local-first AI design workspace positioned as an open alternative to Claude Design.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "open-source-coding-agent-stack",
     title: "Replacing Claude Code and Cursor with an Open-Source Coding Stack",
     excerpt:

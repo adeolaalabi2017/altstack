@@ -59,8 +59,8 @@ export async function generateMetadata({
     ? `/previews/${tool.slug}.png`
     : DEFAULT_OG_IMAGE;
   return buildMetadata({
-    title: `${tool.name} — Open Source AI Alternative`,
-    description: tool.description,
+    title: tool.metaTitle ?? `${tool.name} — Open Source AI Alternative`,
+    description: tool.metaDescription ?? tool.description,
     path: `/${tool.slug}/`,
     ogImage,
   });

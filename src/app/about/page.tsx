@@ -145,6 +145,35 @@ export default function AboutPage() {
           </Link>
         </div>
 
+        <section id="support" className="pt-6 border-t border-border space-y-3">
+          <h2 className="text-xl font-[550] tracking-tight text-foreground">
+            Support &amp; contact
+          </h2>
+          <p className="text-sm sm:text-[15px] text-secondary-foreground leading-relaxed max-w-xl">
+            AltStack is free and independent. If you find it useful, a small
+            donation via our Paystack page keeps the directory running — and
+            for questions, feedback, or listing suggestions, email us
+            directly.
+          </p>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="https://paystack.shop/pay/u45ce44yod"
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 transition-opacity"
+            >
+              <span>Support AltStack</span>
+              <ArrowRight className="size-4" />
+            </a>
+            <a
+              href="mailto:contact@altstack.cc"
+              className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-4 py-2 text-sm font-medium text-foreground hover:border-ring hover:bg-accent transition-colors"
+            >
+              <span>contact@altstack.cc</span>
+            </a>
+          </div>
+        </section>
+
         <section id="methodology" className="pt-6 border-t border-border space-y-4">
           <h2 className="text-xl font-[550] tracking-tight text-foreground">
             Methodology &amp; FAQ

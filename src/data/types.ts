@@ -53,6 +53,10 @@ export interface Tool {
   tags: string[];
   accentColor: string;
   iconKey: string;
+  /** Optional <title>/og:title override for the tool detail page. */
+  metaTitle?: string;
+  /** Optional meta description override for the tool detail page. */
+  metaDescription?: string;
   previewStyle: PreviewStyle;
 }
 

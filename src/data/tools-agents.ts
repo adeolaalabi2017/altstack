@@ -40,7 +40,7 @@ export const AGENT_TOOLS: Tool[] = [
     isTrending: true,
     isFeatured: true,
     addedAt: "2026-12-15",
-    alternatives: ["claude", "chatgpt"],
+    alternatives: ["claude", "chatgpt", "khoj"],
     categories: ["ai-personal-assistants", "agent-sdks"],
     tags: ["agents", "personal-assistant", "local-first", "memory"],
     accentColor: "#f27449",

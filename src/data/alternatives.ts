@@ -369,6 +369,22 @@ export const PROPRIETARY_TOOLS: ProprietaryTool[] = [
     featured: false,
     updatedAt: "December 25, 2026",
   },
+  {
+    slug: "khoj",
+    name: "Khoj",
+    tagline: "Self-hostable AI second brain for your notes and research",
+    description:
+      "Open-source personal AI that indexes Obsidian, Notion, PDFs, and the web into a chat assistant with scheduled research tasks.",
+    editorialIntro: [
+      "Khoj itself is open source (AGPL-3.0), but searchers still look for alternatives: some teams need a more permissive license, others want lighter self-hosting, different editor integrations, or a personal-agent model that goes beyond a notes second brain.",
+      "The open-source picks below cover the same ground from different angles: document-chat workspaces, local chat UIs with retrieval, and autonomous personal agents with persistent memory.",
+    ],
+    websiteUrl: "https://khoj.dev",
+    accentColor: "#fb923c",
+    iconKey: "khoj",
+    featured: false,
+    updatedAt: "December 26, 2026",
+  },
 ];
 
 export function getProprietaryBySlug(slug: string): ProprietaryTool | undefined {
