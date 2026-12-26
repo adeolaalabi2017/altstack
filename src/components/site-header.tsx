@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import {
   ArrowRight,
   ChevronDown,
+  Coffee,
   GitCompareArrows,
   Layers,
   Menu,
@@ -260,6 +261,17 @@ export function SiteHeader() {
 
         {/* Right Utility Controls */}
         <div className="ml-auto flex items-center gap-2">
+          <a
+            href="https://paystack.shop/pay/j94nstc12k"
+            target="_blank"
+            rel="noopener"
+            aria-label="Support AltStack (opens donation page)"
+            className="hidden lg:inline-flex items-center gap-1.5 h-8 rounded-lg border border-border bg-card px-2.5 text-xs text-muted-foreground hover:border-ring hover:text-foreground transition-colors"
+          >
+            <Coffee className="size-3.5 text-primary" />
+            <span>Support</span>
+          </a>
+
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
@@ -339,6 +351,15 @@ export function SiteHeader() {
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
         <div className="lg:hidden border-b border-border bg-background px-6 py-4 space-y-2 shadow-xl">
+          <a
+            href="https://paystack.shop/pay/j94nstc12k"
+            target="_blank"
+            rel="noopener"
+            className="flex items-center gap-2 py-1.5 text-sm font-medium text-primary"
+          >
+            <Coffee className="size-3.5" />
+            <span>Support</span>
+          </a>
           {[
             { label: "Alternatives", href: "/alternatives/" },
             { label: "Categories", href: "/categories/" },
