@@ -262,7 +262,7 @@ export function SiteHeader() {
         {/* Right Utility Controls */}
         <div className="ml-auto flex items-center gap-2">
           <a
-            href="https://paystack.shop/pay/j94nstc12k"
+            href="https://paystack.shop/pay/u45ce44yod"
             target="_blank"
             rel="noopener"
             aria-label="Support AltStack (opens donation page)"
@@ -352,7 +352,7 @@ export function SiteHeader() {
       {mobileOpen && (
         <div className="lg:hidden border-b border-border bg-background px-6 py-4 space-y-2 shadow-xl">
           <a
-            href="https://paystack.shop/pay/j94nstc12k"
+            href="https://paystack.shop/pay/u45ce44yod"
             target="_blank"
             rel="noopener"
             className="flex items-center gap-2 py-1.5 text-sm font-medium text-primary"

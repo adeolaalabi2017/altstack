@@ -242,7 +242,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
-                  href="https://paystack.shop/pay/j94nstc12k"
+                  href="https://paystack.shop/pay/u45ce44yod"
                   target="_blank"
                   rel="noopener"
                   className="hover:text-foreground transition-colors"
