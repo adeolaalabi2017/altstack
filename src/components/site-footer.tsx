@@ -240,6 +240,16 @@ export function SiteFooter() {
                   Contact
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://paystack.shop/pay/j94nstc12k"
+                  target="_blank"
+                  rel="noopener"
+                  className="hover:text-foreground transition-colors"
+                >
+                  Support
+                </a>
+              </li>
             </ul>
           </div>
 
