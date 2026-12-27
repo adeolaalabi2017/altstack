@@ -255,7 +255,18 @@ export default async function BlogDetailPage({
                 {sec.heading}
               </h2>
 
-              {sec.paragraphs.map((p, idx) => (
+              {sec.image && (
+                <img
+                  src={sec.image.src}
+                  alt={sec.image.alt}
+                  width={sec.image.width ?? 1200}
+                  height={sec.image.height ?? 675}
+                  loading="lazy"
+                  className="w-full h-auto rounded-lg border border-border bg-card"
+                />
+              )}
+
+              {sec.paragraphs?.map((p, idx) => (
                 <p
                   key={idx}
                   className="text-[15px] sm:text-base leading-[1.75] text-secondary-foreground"

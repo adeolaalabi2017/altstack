@@ -18,11 +18,12 @@ export interface BlogCallout {
 export interface BlogSection {
   id: string;
   heading: string;
-  paragraphs: string[];
+  paragraphs?: string[];
   bullets?: string[];
   code?: BlogCodeBlock;
   table?: BlogTable;
   callout?: BlogCallout;
+  image?: { src: string; alt: string; width?: number; height?: number };
 }
 
 export interface BlogPost {
@@ -57,6 +58,143 @@ export const BLOG_CATEGORIES = [
 ] as const;
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "open-source-personal-ai-agents-dots-duet-muse",
+    title: "Open-source personal AI agents: your alternatives to Dots, Duet and Muse",
+    excerpt:
+      "Ten self-hostable answers to the Q4 2026 personal-agent wave, from a 272k-star heavyweight to an 846-star Mac notch app — with a plain-words license decoder and a data-residency table.",
+    tldr:
+      "Q4 2026's closed personal agents (OpenAI's Dots, Anthropic's Claude Duet, Meta's Muse, xAI's Grok Bot) each have an open-source counterpart. The strongest all-round pick is [Hermes Agent](/hermes-agent) (MIT, 272,717 stars); messenger people should look at [OpenClaw](/openclaw), desktop people at [Eigent](/eigent) or [Linger](/linger), server tinkerers at [ZeroClaw](/zeroclaw), note-keepers at [Khoj](/khoj), and privacy-first chatters at [Jan](/jan). Check the license and where the memory lives before you commit — tables below.",
+    category: "Guides",
+    publishedAt: "December 27, 2026",
+    readingTime: "6 min read",
+    author: "AltStack Engineering",
+    relatedToolSlugs: [
+      "hermes-agent",
+      "openclaw",
+      "openbot-desktop",
+      "openbot",
+      "zeroclaw",
+      "eigent",
+      "khoj",
+      "jan",
+      "linger",
+      "sentient-os",
+    ],
+    sections: [
+      {
+        id: "the-ten",
+        heading: "The ten, side by side",
+        image: {
+          src: "/blog-images/personal-agents-stars.png",
+          alt: "Bar chart comparing GitHub stars of ten open-source personal AI agents as of December 27, 2026; Hermes Agent leads with 272,717 stars.",
+          width: 1200,
+          height: 675,
+        },
+        paragraphs: [
+          "Q4 2026 was the quarter personal AI agents became a real product category. OpenAI shipped Dots, Anthropic came back with Claude Duet, Meta launched Muse, xAI added Grok Bot. All closed. All cloud-hosted. Your tasks, your files, and — more importantly — everything the agent learns about you, sit on someone else's servers.",
+          "The open-source world didn't sit that one out. There's a self-hostable counterpart to each of these products, some of them enormous, some of them a single Rust binary. We pulled together ten worth a look, checked their sites are live, and linked each to its own AltStack page.",
+        ],
+        table: {
+          headers: ["Agent", "What it is", "License", "GitHub stars (late Dec 2026)"],
+          rows: [
+            ["[Hermes Agent](/hermes-agent)", "Self-improving personal agent with persistent memory and skills, by Nous Research", "MIT", "272,717"],
+            ["[OpenClaw](/openclaw)", "Personal AI assistant that answers in WhatsApp, Telegram, Slack, iMessage", "MIT", "68,900"],
+            ["[OpenBot Desktop](/openbot-desktop)", "Desktop workspace where a team of persistent AI agents works for you", "PolyForm Noncommercial", "18,057"],
+            ["[OpenBot](/openbot)", "Self-hostable agent workspace by CopilotKit (open.bot)", "MIT", "16,417"],
+            ["[ZeroClaw](/zeroclaw)", "Tiny Rust assistant that runs anywhere — VPS, NAS, laptop", "Apache-2.0", "33,821"],
+            ["[Eigent](/eigent)", "Desktop Cowork that builds you a multi-agent workforce", "Apache-2.0", "16,034"],
+            ["[Khoj](/khoj)", "AI second brain over your Obsidian, Notion and PDFs", "AGPL-3.0", "30,100"],
+            ["[Jan](/jan)", "Local, on-device assistant with zero telemetry", "AGPL-3.0", "31,200"],
+            ["[Linger](/linger)", "Fully-local personal agent for consumer PCs", "Apache-2.0 (modified)", "7,010"],
+            ["[Sentient OS](/sentient-os)", "Mac notch AI that learns your context and hands off tasks", "AGPL-3.0", "846"],
+          ],
+        },
+      },
+      {
+        id: "what-the-chart-says",
+        heading: "What the chart says",
+        paragraphs: [
+          "Two things jump out. One: Hermes Agent isn't the leader by a margin, it's the leader by a chasm — 272k stars against 68k for second place. Two: even the smallest project here (Sentient OS, 846 stars, a November newcomer) already does something no closed product will: it runs on your Mac, learning your context, with no cloud copy of any of it.",
+        ],
+      },
+      {
+        id: "licenses",
+        heading: "Licenses, in plain words",
+        paragraphs: [
+          "The license split here matters more than usual, and it's the one thing people skim past. Quick decoder:",
+        ],
+        table: {
+          headers: ["License", "Agents", "What it means for you"],
+          rows: [
+            ["MIT", "Hermes Agent, OpenClaw, OpenBot", "Do basically anything, commercial use included. Keep the copyright notice."],
+            ["Apache-2.0", "ZeroClaw, Eigent", "Same freedom as MIT, plus an explicit patent grant."],
+            ["AGPL-3.0", "Khoj, Jan, Sentient OS", "Self-host and modify freely. But if you offer a modified version as a network service, you have to publish your source."],
+            ["Apache-2.0 (modified)", "Linger", "Extra conditions on commercial use — read the LICENSE file before selling anything on top of it."],
+            ["PolyForm Noncommercial", "OpenBot Desktop", "Personal and noncommercial use only. Not open source in the OSI sense, despite the public code."],
+          ],
+        },
+        callout: {
+          title: "Company note",
+          body: "If you're a company evaluating these, AGPL is usually fine when you self-host internally — the trap is only when you offer a modified version to others as a service. PolyForm is the hard line.",
+        },
+      },
+      {
+        id: "data-residency",
+        heading: "Where your data actually lives",
+        paragraphs: [
+          "Cloud agents keep your memory on their servers, which is half the reason people leave them. Here's where each of these keeps yours:",
+        ],
+        table: {
+          headers: ["Agent", "Where it runs", "Where it keeps your data"],
+          rows: [
+            ["Hermes Agent", "Your own hardware", "Persistent memory and learned skills, on your machine"],
+            ["OpenClaw", "Your computer", "On your machine; you talk to it through your messengers"],
+            ["ZeroClaw", "Anywhere — VPS, NAS, laptop", "On whatever box it runs on; every layer is swappable"],
+            ["Eigent", "Your desktop", "Locally, organized as a multi-agent workforce"],
+            ["Linger", "Your PC (incl. Apple Silicon)", "Fully local"],
+            ["Jan", "Your device", "Fully on-device, zero telemetry"],
+            ["Khoj", "Your server or laptop", "Your own vault: Obsidian, Notion, PDFs"],
+            ["OpenBot", "Self-hosted", "Your own instance"],
+            ["OpenBot Desktop", "Your desktop", "Locally, with persistent agents"],
+            ["Sentient OS", "Your Mac", "On the Mac; learns your context there"],
+          ],
+        },
+      },
+      {
+        id: "so-which-one",
+        heading: "So which one?",
+        paragraphs: [
+          "Honestly? Depends on where you live digitally. A few honest pointers instead of a ranked list:",
+        ],
+        bullets: [
+          "**One agent that gets better the longer it knows you:** Hermes Agent is the heavyweight and the obvious first stop.",
+          "**Your life already happens in WhatsApp or Telegram:** OpenClaw meets you there — no new inbox to check.",
+          "**Desktop people:** Eigent (work organized as an agent team) or Linger (small, stubbornly local).",
+          "**You have a home server and opinions about it:** ZeroClaw.",
+          "**What you actually want is an assistant over your own notes:** Khoj.",
+          "**The material is sensitive:** Jan is the zero-telemetry default.",
+        ],
+        callout: {
+          title: "A note on the two OpenBots",
+          body: "The names collide: the CopilotKit one ([open.bot](https://open.bot)) is MIT and server-side; the desktop one ([openbot.run](https://openbot.run)) has a bigger agent-team vision but a noncommercial license. Pick by license if you'd ever use it at work.",
+        },
+      },
+      {
+        id: "before-you-commit",
+        heading: "Before you commit",
+        bullets: [
+          "The license against your use case — table above.",
+          "Where the memory lives — also above.",
+          "Whether it accepts local weights or your own API keys. Most here do both, but confirm for the one you pick.",
+        ],
+        callout: {
+          title: "Editorial note",
+          body: "The closed products (Dots, Duet, Muse, Grok Bot) are the category markers, and we've described them in broad strokes on purpose — their feature sets change weekly and this article tracks the open-source side. Star counts come from the AltStack GitHub sync of December 27, 2026 and move daily. All ten official sites were verified live before publishing.",
+        },
+      },
+    ],
+  },
   {
     slug: "december-2026-open-source-ai-tools-drop",
     title: "The December drop: 13 open-source AI tools added this week",

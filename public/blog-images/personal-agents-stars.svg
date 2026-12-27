@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#fafafa"/>
+<text x="60" y="52" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#111827">Open-source personal AI agents by GitHub stars</text>
+<text x="60" y="78" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#6b7280">Source: AltStack daily GitHub sync, December 27, 2026</text>
+<text x="198" y="107" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">Hermes Agent</text>
+  <rect x="210" y="92" width="840" height="26" rx="4" fill="#4f46e5"/>
+  <text x="1060" y="110" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">272,717</text>
+<text x="198" y="155" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">OpenClaw</text>
+  <rect x="210" y="140" width="212" height="26" rx="4" fill="#4f46e5"/>
+  <text x="432" y="158" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">68,900</text>
+<text x="198" y="203" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">ZeroClaw</text>
+  <rect x="210" y="188" width="104" height="26" rx="4" fill="#4f46e5"/>
+  <text x="324" y="206" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">33,821</text>
+<text x="198" y="251" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">Jan</text>
+  <rect x="210" y="236" width="96" height="26" rx="4" fill="#4f46e5"/>
+  <text x="316" y="254" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">31,200</text>
+<text x="198" y="299" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">Khoj</text>
+  <rect x="210" y="284" width="93" height="26" rx="4" fill="#4f46e5"/>
+  <text x="313" y="302" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">30,100</text>
+<text x="198" y="347" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">OpenBot Desktop</text>
+  <rect x="210" y="332" width="56" height="26" rx="4" fill="#4f46e5"/>
+  <text x="276" y="350" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">18,057</text>
+<text x="198" y="395" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">OpenBot</text>
+  <rect x="210" y="380" width="51" height="26" rx="4" fill="#4f46e5"/>
+  <text x="271" y="398" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">16,417</text>
+<text x="198" y="443" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">Eigent</text>
+  <rect x="210" y="428" width="49" height="26" rx="4" fill="#4f46e5"/>
+  <text x="269" y="446" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">16,034</text>
+<text x="198" y="491" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">Linger</text>
+  <rect x="210" y="476" width="22" height="26" rx="4" fill="#4f46e5"/>
+  <text x="242" y="494" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">7,010</text>
+<text x="198" y="539" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#1f2937">Sentient OS</text>
+  <rect x="210" y="524" width="3" height="26" rx="4" fill="#4f46e5"/>
+  <text x="223" y="542" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#374151">846</text>
+<line x1="210" y1="86" x2="210" y2="572" stroke="#d1d5db" stroke-width="1"/>
+</svg>
