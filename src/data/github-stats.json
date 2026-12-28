@@ -1,8 +1,8 @@
 {
   "firecrawl": {
-    "stars": 224447,
-    "starsGrowth30d": 2633,
-    "starsGrowthPercent": 1.2,
+    "stars": 224803,
+    "starsGrowth30d": 2989,
+    "starsGrowthPercent": 1.3,
     "starsHistory": [
       58,
       60,
@@ -15,7 +15,7 @@
       221,
       221,
       221.2,
-      224.4
+      224.8
     ],
     "dailySnapshots": [
       {
@@ -53,20 +53,24 @@
       {
         "date": "2026-12-27",
         "stars": 224447
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 224803
       }
     ],
-    "forks": 11713,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 11732,
+    "lastCommit": "6 hours ago",
+    "lastCommitHours": 6,
     "repoAge": "3 years",
     "repoAgeMonths": 32,
     "version": "v2.11.0",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:58:33.193Z"
+    "syncedAt": "2026-12-28T12:51:00.135Z"
   },
   "open-webui": {
-    "stars": 162224,
-    "starsGrowth30d": 750,
+    "stars": 162321,
+    "starsGrowth30d": 847,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       88,
@@ -80,7 +84,7 @@
       161.2,
       161.2,
       161.3,
-      162.2
+      162.3
     ],
     "dailySnapshots": [
       {
@@ -118,21 +122,25 @@
       {
         "date": "2026-12-27",
         "stars": 162224
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 162321
       }
     ],
-    "forks": 23487,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 55,
+    "forks": 23510,
+    "lastCommit": "7 hours ago",
+    "lastCommitHours": 7,
     "repoAge": "3 years",
     "repoAgeMonths": 39,
     "version": "v0.14.3",
     "license": "BSD-3-Clause",
-    "syncedAt": "2026-12-27T10:58:33.666Z"
+    "syncedAt": "2026-12-28T12:51:00.574Z"
   },
   "opencode": {
-    "stars": 236734,
-    "starsGrowth30d": 2384,
-    "starsGrowthPercent": 1,
+    "stars": 237096,
+    "starsGrowth30d": 2746,
+    "starsGrowthPercent": 1.2,
     "starsHistory": [
       33,
       35,
@@ -145,7 +153,7 @@
       233.5,
       233.5,
       233.7,
-      236.7
+      237.1
     ],
     "dailySnapshots": [
       {
@@ -183,20 +191,24 @@
       {
         "date": "2026-12-27",
         "stars": 236734
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 237096
       }
     ],
-    "forks": 32786,
+    "forks": 32858,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 20,
     "version": "v2.6.7",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:34.184Z"
+    "syncedAt": "2026-12-28T12:51:01.018Z"
   },
   "aider": {
-    "stars": 50619,
-    "starsGrowth30d": 92,
+    "stars": 50636,
+    "starsGrowth30d": 109,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       31,
@@ -248,20 +260,24 @@
       {
         "date": "2026-12-27",
         "stars": 50619
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 50636
       }
     ],
-    "forks": 5210,
+    "forks": 5217,
     "lastCommit": "7 months ago",
-    "lastCommitHours": 5253,
+    "lastCommitHours": 5279,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v0.86.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:34.674Z"
+    "syncedAt": "2026-12-28T12:51:01.451Z"
   },
   "cline": {
-    "stars": 72389,
-    "starsGrowth30d": 152,
+    "stars": 72410,
+    "starsGrowth30d": 173,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       39,
@@ -313,20 +329,24 @@
       {
         "date": "2026-12-27",
         "stars": 72389
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 72410
       }
     ],
-    "forks": 8259,
-    "lastCommit": "4 days ago",
-    "lastCommitHours": 86,
+    "forks": 8279,
+    "lastCommit": "5 days ago",
+    "lastCommitHours": 111,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "v4.1.30",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:35.132Z"
+    "syncedAt": "2026-12-28T12:51:01.933Z"
   },
   "continue": {
-    "stars": 36743,
-    "starsGrowth30d": 45,
+    "stars": 36752,
+    "starsGrowth30d": 54,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       25,
@@ -340,7 +360,7 @@
       36.7,
       36.7,
       36.7,
-      36.7
+      36.8
     ],
     "dailySnapshots": [
       {
@@ -378,21 +398,25 @@
       {
         "date": "2026-12-27",
         "stars": 36743
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 36752
       }
     ],
-    "forks": 5653,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 75,
+    "forks": 5659,
+    "lastCommit": "11 hours ago",
+    "lastCommitHours": 11,
     "repoAge": "4 years",
     "repoAgeMonths": 43,
     "version": "v2.0.0-vscode",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:35.577Z"
+    "syncedAt": "2026-12-28T12:51:02.472Z"
   },
   "goose": {
-    "stars": 58272,
-    "starsGrowth30d": 397,
-    "starsGrowthPercent": 0.7,
+    "stars": 58311,
+    "starsGrowth30d": 436,
+    "starsGrowthPercent": 0.8,
     "starsHistory": [
       16,
       17,
@@ -443,20 +467,24 @@
       {
         "date": "2026-12-27",
         "stars": 58272
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 58311
       }
     ],
-    "forks": 6847,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 41,
+    "forks": 6856,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 67,
     "repoAge": "2 years",
     "repoAgeMonths": 28,
     "version": "v1.64.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:36.682Z"
+    "syncedAt": "2026-12-28T12:51:03.481Z"
   },
   "ollama": {
-    "stars": 191571,
-    "starsGrowth30d": 889,
+    "stars": 191692,
+    "starsGrowth30d": 1010,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       135,
@@ -470,7 +498,7 @@
       190.4,
       190.4,
       190.5,
-      191.6
+      191.7
     ],
     "dailySnapshots": [
       {
@@ -508,20 +536,24 @@
       {
         "date": "2026-12-27",
         "stars": 191571
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 191692
       }
     ],
-    "forks": 19923,
-    "lastCommit": "3 hours ago",
-    "lastCommitHours": 3,
+    "forks": 19952,
+    "lastCommit": "4 hours ago",
+    "lastCommitHours": 4,
     "repoAge": "4 years",
     "repoAgeMonths": 42,
     "version": "v0.40.26",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:37.233Z"
+    "syncedAt": "2026-12-28T12:51:03.987Z"
   },
   "vllm": {
-    "stars": 99679,
-    "starsGrowth30d": 549,
+    "stars": 99757,
+    "starsGrowth30d": 627,
     "starsGrowthPercent": 0.6,
     "starsHistory": [
       43,
@@ -535,7 +567,7 @@
       98.9,
       98.9,
       99,
-      99.7
+      99.8
     ],
     "dailySnapshots": [
       {
@@ -573,21 +605,25 @@
       {
         "date": "2026-12-27",
         "stars": 99679
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 99757
       }
     ],
-    "forks": 26885,
+    "forks": 26942,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 47,
     "version": "v0.36.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:37.698Z"
+    "syncedAt": "2026-12-28T12:51:04.430Z"
   },
   "llama-cpp": {
-    "stars": 140916,
-    "starsGrowth30d": 1102,
-    "starsGrowthPercent": 0.8,
+    "stars": 141038,
+    "starsGrowth30d": 1224,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       74,
       75,
@@ -600,7 +636,7 @@
       139.4,
       139.4,
       139.5,
-      140.9
+      141
     ],
     "dailySnapshots": [
       {
@@ -638,21 +674,25 @@
       {
         "date": "2026-12-27",
         "stars": 140916
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 141038
       }
     ],
-    "forks": 27956,
+    "forks": 28024,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 46,
     "version": "v1.2.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:38.186Z"
+    "syncedAt": "2026-12-28T12:51:04.884Z"
   },
   "litellm": {
-    "stars": 66212,
-    "starsGrowth30d": 901,
-    "starsGrowthPercent": 1.4,
+    "stars": 66282,
+    "starsGrowth30d": 971,
+    "starsGrowthPercent": 1.5,
     "starsHistory": [
       20,
       21,
@@ -665,7 +705,7 @@
       65.1,
       65.1,
       65.2,
-      66.2
+      66.3
     ],
     "dailySnapshots": [
       {
@@ -703,20 +743,24 @@
       {
         "date": "2026-12-27",
         "stars": 66212
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 66282
       }
     ],
-    "forks": 14453,
+    "forks": 14484,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 41,
     "version": "v1.115.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:38.772Z"
+    "syncedAt": "2026-12-28T12:51:05.373Z"
   },
   "dify": {
-    "stars": 163796,
-    "starsGrowth30d": 472,
+    "stars": 163866,
+    "starsGrowth30d": 542,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       84,
@@ -730,7 +774,7 @@
       163.2,
       163.2,
       163.2,
-      163.8
+      163.9
     ],
     "dailySnapshots": [
       {
@@ -768,20 +812,24 @@
       {
         "date": "2026-12-27",
         "stars": 163796
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 163866
       }
     ],
-    "forks": 25999,
-    "lastCommit": "6 hours ago",
-    "lastCommitHours": 6,
+    "forks": 26025,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "1.21.1",
     "license": "Elastic-2.0",
-    "syncedAt": "2026-12-27T10:58:39.267Z"
+    "syncedAt": "2026-12-28T12:51:05.879Z"
   },
   "langflow": {
-    "stars": 157540,
-    "starsGrowth30d": 155,
+    "stars": 157564,
+    "starsGrowth30d": 179,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       60,
@@ -795,7 +843,7 @@
       157.3,
       157.3,
       157.3,
-      157.5
+      157.6
     ],
     "dailySnapshots": [
       {
@@ -833,20 +881,24 @@
       {
         "date": "2026-12-27",
         "stars": 157540
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 157564
       }
     ],
-    "forks": 10554,
-    "lastCommit": "11 hours ago",
-    "lastCommitHours": 11,
+    "forks": 10562,
+    "lastCommit": "2 hours ago",
+    "lastCommitHours": 2,
     "repoAge": "4 years",
     "repoAgeMonths": 47,
     "version": "v1.14.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:39.767Z"
+    "syncedAt": "2026-12-28T12:51:06.503Z"
   },
   "flowise": {
-    "stars": 55628,
-    "starsGrowth30d": 6,
+    "stars": 55631,
+    "starsGrowth30d": 9,
     "starsGrowthPercent": 0,
     "starsHistory": [
       36,
@@ -898,21 +950,25 @@
       {
         "date": "2026-12-27",
         "stars": 55628
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 55631
       }
     ],
-    "forks": 25064,
+    "forks": 25060,
     "lastCommit": "5 months ago",
-    "lastCommitHours": 3262,
+    "lastCommitHours": 3288,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "flowise@3.1.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:40.235Z"
+    "syncedAt": "2026-12-28T12:51:07.236Z"
   },
   "activepieces": {
-    "stars": 26328,
-    "starsGrowth30d": 143,
-    "starsGrowthPercent": 0.5,
+    "stars": 26349,
+    "starsGrowth30d": 164,
+    "starsGrowthPercent": 0.6,
     "starsHistory": [
       12,
       12,
@@ -963,20 +1019,24 @@
       {
         "date": "2026-12-27",
         "stars": 26328
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 26349
       }
     ],
-    "forks": 4754,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 4756,
+    "lastCommit": "2 hours ago",
+    "lastCommitHours": 2,
     "repoAge": "4 years",
     "repoAgeMonths": 49,
     "version": "0.95.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:40.713Z"
+    "syncedAt": "2026-12-28T12:51:07.753Z"
   },
   "qdrant": {
-    "stars": 36195,
-    "starsGrowth30d": 107,
+    "stars": 36209,
+    "starsGrowth30d": 121,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       22,
@@ -1028,20 +1088,24 @@
       {
         "date": "2026-12-27",
         "stars": 36195
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 36209
       }
     ],
-    "forks": 2976,
-    "lastCommit": "13 hours ago",
-    "lastCommitHours": 13,
+    "forks": 2981,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "7 years",
     "repoAgeMonths": 79,
     "version": "v1.21.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:41.198Z"
+    "syncedAt": "2026-12-28T12:51:08.291Z"
   },
   "milvus": {
-    "stars": 46958,
-    "starsGrowth30d": 49,
+    "stars": 46963,
+    "starsGrowth30d": 54,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       32,
@@ -1093,20 +1157,24 @@
       {
         "date": "2026-12-27",
         "stars": 46958
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 46963
       }
     ],
-    "forks": 4382,
-    "lastCommit": "9 hours ago",
-    "lastCommitHours": 9,
+    "forks": 4384,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "7 years",
-    "repoAgeMonths": 87,
+    "repoAgeMonths": 88,
     "version": "v3.0.8",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:41.704Z"
+    "syncedAt": "2026-12-28T12:51:08.722Z"
   },
   "weaviate": {
-    "stars": 17021,
-    "starsGrowth30d": 20,
+    "stars": 17024,
+    "starsGrowth30d": 23,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       12,
@@ -1158,21 +1226,25 @@
       {
         "date": "2026-12-27",
         "stars": 17021
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 17024
       }
     ],
-    "forks": 1459,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 72,
+    "forks": 1463,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "11 years",
     "repoAgeMonths": 129,
     "version": "v1.41.3",
     "license": "BSD-3-Clause",
-    "syncedAt": "2026-12-27T10:58:42.207Z"
+    "syncedAt": "2026-12-28T12:51:09.200Z"
   },
   "chroma": {
-    "stars": 29952,
-    "starsGrowth30d": 42,
-    "starsGrowthPercent": 0.1,
+    "stars": 29969,
+    "starsGrowth30d": 59,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       18,
       18,
@@ -1223,21 +1295,25 @@
       {
         "date": "2026-12-27",
         "stars": 29952
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 29969
       }
     ],
-    "forks": 2700,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 38,
+    "forks": 2703,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 64,
     "repoAge": "4 years",
     "repoAgeMonths": 51,
     "version": "1.5.9",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:42.709Z"
+    "syncedAt": "2026-12-28T12:51:09.783Z"
   },
   "langfuse": {
-    "stars": 39096,
-    "starsGrowth30d": 282,
-    "starsGrowthPercent": 0.7,
+    "stars": 39140,
+    "starsGrowth30d": 326,
+    "starsGrowthPercent": 0.8,
     "starsHistory": [
       10,
       10,
@@ -1288,21 +1364,25 @@
       {
         "date": "2026-12-27",
         "stars": 39096
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 39140
       }
     ],
-    "forks": 4534,
+    "forks": 4543,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 43,
     "version": "v4.106.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:43.222Z"
+    "syncedAt": "2026-12-28T12:51:10.191Z"
   },
   "arize-phoenix": {
-    "stars": 12827,
-    "starsGrowth30d": 96,
-    "starsGrowthPercent": 0.8,
+    "stars": 12842,
+    "starsGrowth30d": 111,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       4.9,
       5.1,
@@ -1353,20 +1433,24 @@
       {
         "date": "2026-12-27",
         "stars": 12827
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12842
       }
     ],
-    "forks": 1443,
+    "forks": 1448,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 50,
     "version": "arize-phoenix-v23.3.0",
     "license": "Elastic-2.0",
-    "syncedAt": "2026-12-27T10:58:43.670Z"
+    "syncedAt": "2026-12-28T12:51:10.651Z"
   },
   "opik": {
-    "stars": 23730,
-    "starsGrowth30d": 69,
+    "stars": 23739,
+    "starsGrowth30d": 78,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       6.6,
@@ -1418,20 +1502,24 @@
       {
         "date": "2026-12-27",
         "stars": 23730
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 23739
       }
     ],
-    "forks": 2091,
+    "forks": 2100,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
-    "version": "2.5.16",
+    "version": "2.5.17",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:44.142Z"
+    "syncedAt": "2026-12-28T12:51:11.144Z"
   },
   "librechat": {
-    "stars": 48645,
-    "starsGrowth30d": 271,
+    "stars": 48680,
+    "starsGrowth30d": 306,
     "starsGrowthPercent": 0.6,
     "starsHistory": [
       23,
@@ -1445,7 +1533,7 @@
       48.3,
       48.3,
       48.3,
-      48.6
+      48.7
     ],
     "dailySnapshots": [
       {
@@ -1483,21 +1571,25 @@
       {
         "date": "2026-12-27",
         "stars": 48645
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 48680
       }
     ],
-    "forks": 10029,
+    "forks": 10033,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 47,
     "version": "v0.7.8",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:45.125Z"
+    "syncedAt": "2026-12-28T12:51:12.022Z"
   },
   "cherry-studio": {
-    "stars": 54849,
-    "starsGrowth30d": 294,
-    "starsGrowthPercent": 0.5,
+    "stars": 54886,
+    "starsGrowth30d": 331,
+    "starsGrowthPercent": 0.6,
     "starsHistory": [
       21,
       22,
@@ -1510,7 +1602,7 @@
       54.5,
       54.5,
       54.5,
-      54.8
+      54.9
     ],
     "dailySnapshots": [
       {
@@ -1548,20 +1640,24 @@
       {
         "date": "2026-12-27",
         "stars": 54849
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 54886
       }
     ],
-    "forks": 5466,
+    "forks": 5475,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 31,
     "version": "v2.2.12",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:58:45.658Z"
+    "syncedAt": "2026-12-28T12:51:12.516Z"
   },
   "jan": {
-    "stars": 46917,
-    "starsGrowth30d": 172,
+    "stars": 46932,
+    "starsGrowth30d": 187,
     "starsGrowthPercent": 0.4,
     "starsHistory": [
       28,
@@ -1613,21 +1709,25 @@
       {
         "date": "2026-12-27",
         "stars": 46917
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 46932
       }
     ],
-    "forks": 3386,
-    "lastCommit": "1 month ago",
-    "lastCommitHours": 820,
+    "forks": 3385,
+    "lastCommit": "4 hours ago",
+    "lastCommitHours": 4,
     "repoAge": "3 years",
     "repoAgeMonths": 40,
     "version": "v0.8.8",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:58:46.635Z"
+    "syncedAt": "2026-12-28T12:51:13.367Z"
   },
   "anythingllm": {
-    "stars": 69679,
-    "starsGrowth30d": 279,
-    "starsGrowthPercent": 0.4,
+    "stars": 69718,
+    "starsGrowth30d": 318,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       39,
       40,
@@ -1678,20 +1778,24 @@
       {
         "date": "2026-12-27",
         "stars": 69679
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 69718
       }
     ],
-    "forks": 7945,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 78,
+    "forks": 7952,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 104,
     "repoAge": "4 years",
     "repoAgeMonths": 43,
     "version": "v1.21.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:47.165Z"
+    "syncedAt": "2026-12-28T12:51:13.828Z"
   },
   "perplexica": {
-    "stars": 38686,
-    "starsGrowth30d": 106,
+    "stars": 38702,
+    "starsGrowth30d": 122,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       19,
@@ -1743,21 +1847,25 @@
       {
         "date": "2026-12-27",
         "stars": 38686
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 38702
       }
     ],
     "forks": 4361,
-    "lastCommit": "26 days ago",
-    "lastCommitHours": 616,
+    "lastCommit": "27 days ago",
+    "lastCommitHours": 642,
     "repoAge": "3 years",
     "repoAgeMonths": 33,
     "version": "v1.12.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:48.127Z"
+    "syncedAt": "2026-12-28T12:51:14.660Z"
   },
   "surfsense": {
-    "stars": 17582,
-    "starsGrowth30d": 59,
-    "starsGrowthPercent": 0.3,
+    "stars": 17588,
+    "starsGrowth30d": 65,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       3.6,
       3.9,
@@ -1808,21 +1916,25 @@
       {
         "date": "2026-12-27",
         "stars": 17582
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 17588
       }
     ],
-    "forks": 1750,
-    "lastCommit": "9 hours ago",
-    "lastCommitHours": 9,
+    "forks": 1752,
+    "lastCommit": "1 day ago",
+    "lastCommitHours": 35,
     "repoAge": "2 years",
     "repoAgeMonths": 29,
     "version": "v2.4.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:48.658Z"
+    "syncedAt": "2026-12-28T12:51:15.215Z"
   },
   "crawl4ai": {
-    "stars": 89475,
-    "starsGrowth30d": 303,
-    "starsGrowthPercent": 0.3,
+    "stars": 89525,
+    "starsGrowth30d": 353,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       36,
       38,
@@ -1873,21 +1985,25 @@
       {
         "date": "2026-12-27",
         "stars": 89475
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 89525
       }
     ],
-    "forks": 9410,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 43,
+    "forks": 9425,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 69,
     "repoAge": "3 years",
     "repoAgeMonths": 32,
     "version": "v0.9.7",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:49.123Z"
+    "syncedAt": "2026-12-28T12:51:15.749Z"
   },
   "ragflow": {
-    "stars": 95939,
-    "starsGrowth30d": 246,
-    "starsGrowthPercent": 0.3,
+    "stars": 96137,
+    "starsGrowth30d": 444,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       46,
       47,
@@ -1900,7 +2016,7 @@
       95.6,
       95.6,
       95.6,
-      95.9
+      96.1
     ],
     "dailySnapshots": [
       {
@@ -1938,21 +2054,25 @@
       {
         "date": "2026-12-27",
         "stars": 95939
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 96137
       }
     ],
-    "forks": 11747,
-    "lastCommit": "6 hours ago",
-    "lastCommitHours": 6,
+    "forks": 11787,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 37,
     "version": "v1.1.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:49.635Z"
+    "syncedAt": "2026-12-28T12:51:16.367Z"
   },
   "crewai": {
-    "stars": 62295,
-    "starsGrowth30d": 260,
-    "starsGrowthPercent": 0.4,
+    "stars": 62336,
+    "starsGrowth30d": 301,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       29,
       29,
@@ -2003,20 +2123,24 @@
       {
         "date": "2026-12-27",
         "stars": 62295
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 62336
       }
     ],
-    "forks": 9666,
+    "forks": 9679,
     "lastCommit": "2 hours ago",
     "lastCommitHours": 2,
     "repoAge": "3 years",
     "repoAgeMonths": 38,
-    "version": "1.15.55",
+    "version": "1.15.56",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:50.112Z"
+    "syncedAt": "2026-12-28T12:51:16.856Z"
   },
   "mastra": {
-    "stars": 30389,
-    "starsGrowth30d": 108,
+    "stars": 30402,
+    "starsGrowth30d": 121,
     "starsGrowthPercent": 0.4,
     "starsHistory": [
       10,
@@ -2068,20 +2192,24 @@
       {
         "date": "2026-12-27",
         "stars": 30389
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 30402
       }
     ],
-    "forks": 3261,
-    "lastCommit": "4 hours ago",
-    "lastCommitHours": 4,
+    "forks": 3266,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 29,
     "version": "@mastra/core@1.91.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:50.622Z"
+    "syncedAt": "2026-12-28T12:51:17.298Z"
   },
   "bolt-diy": {
-    "stars": 20247,
-    "starsGrowth30d": 27,
+    "stars": 20249,
+    "starsGrowth30d": 29,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       14.1,
@@ -2133,21 +2261,25 @@
       {
         "date": "2026-12-27",
         "stars": 20247
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 20249
       }
     ],
-    "forks": 10642,
-    "lastCommit": "23 days ago",
-    "lastCommitHours": 540,
+    "forks": 10650,
+    "lastCommit": "24 days ago",
+    "lastCommitHours": 566,
     "repoAge": "2 years",
-    "repoAgeMonths": 26,
+    "repoAgeMonths": 27,
     "version": "v1.0.3",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:51.268Z"
+    "syncedAt": "2026-12-28T12:51:17.868Z"
   },
   "dyad": {
-    "stars": 22717,
-    "starsGrowth30d": 98,
-    "starsGrowthPercent": 0.4,
+    "stars": 22725,
+    "starsGrowth30d": 106,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       6.5,
       7.2,
@@ -2198,21 +2330,25 @@
       {
         "date": "2026-12-27",
         "stars": 22717
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 22725
       }
     ],
-    "forks": 2888,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 76,
+    "forks": 2897,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 102,
     "repoAge": "2 years",
     "repoAgeMonths": 21,
     "version": "v1.26.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:51.846Z"
+    "syncedAt": "2026-12-28T12:51:18.373Z"
   },
   "comfyui": {
-    "stars": 153320,
-    "starsGrowth30d": 1339,
-    "starsGrowthPercent": 0.9,
+    "stars": 153546,
+    "starsGrowth30d": 1565,
+    "starsGrowthPercent": 1,
     "starsHistory": [
       70,
       71,
@@ -2225,7 +2361,7 @@
       151.6,
       151.6,
       151.7,
-      153.3
+      153.5
     ],
     "dailySnapshots": [
       {
@@ -2263,21 +2399,25 @@
       {
         "date": "2026-12-27",
         "stars": 153320
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 153546
       }
     ],
-    "forks": 18518,
+    "forks": 18555,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 47,
     "version": "v0.50.0",
     "license": "GPL-3.0",
-    "syncedAt": "2026-12-27T10:58:52.383Z"
+    "syncedAt": "2026-12-28T12:51:18.878Z"
   },
   "invokeai": {
-    "stars": 29508,
-    "starsGrowth30d": 124,
-    "starsGrowthPercent": 0.4,
+    "stars": 29518,
+    "starsGrowth30d": 134,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       23,
       23,
@@ -2328,20 +2468,24 @@
       {
         "date": "2026-12-27",
         "stars": 29508
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 29518
       }
     ],
-    "forks": 3196,
-    "lastCommit": "3 hours ago",
-    "lastCommitHours": 3,
+    "forks": 3201,
+    "lastCommit": "8 hours ago",
+    "lastCommitHours": 8,
     "repoAge": "4 years",
     "repoAgeMonths": 52,
     "version": "v7.0.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:52.837Z"
+    "syncedAt": "2026-12-28T12:51:19.333Z"
   },
   "kokoro-fastapi": {
-    "stars": 5838,
-    "starsGrowth30d": 27,
+    "stars": 5840,
+    "starsGrowth30d": 29,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       3.2,
@@ -2393,21 +2537,25 @@
       {
         "date": "2026-12-27",
         "stars": 5838
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5840
       }
     ],
-    "forks": 978,
-    "lastCommit": "1 day ago",
-    "lastCommitHours": 27,
+    "forks": 981,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 53,
     "repoAge": "2 years",
     "repoAgeMonths": 24,
     "version": "v0.11.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:53.340Z"
+    "syncedAt": "2026-12-28T12:51:19.833Z"
   },
   "chatterbox": {
-    "stars": 29302,
-    "starsGrowth30d": 352,
-    "starsGrowthPercent": 1.2,
+    "stars": 29340,
+    "starsGrowth30d": 390,
+    "starsGrowthPercent": 1.3,
     "starsHistory": [
       5,
       5.8,
@@ -2458,21 +2606,25 @@
       {
         "date": "2026-12-27",
         "stars": 29302
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 29340
       }
     ],
-    "forks": 3960,
-    "lastCommit": "1 day ago",
-    "lastCommitHours": 33,
+    "forks": 3972,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 59,
     "repoAge": "2 years",
     "repoAgeMonths": 20,
     "version": "v0.1.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:53.815Z"
+    "syncedAt": "2026-12-28T12:51:20.268Z"
   },
   "handy": {
-    "stars": 44024,
-    "starsGrowth30d": 885,
-    "starsGrowthPercent": 2.1,
+    "stars": 44132,
+    "starsGrowth30d": 993,
+    "starsGrowthPercent": 2.3,
     "starsHistory": [
       3.9,
       4.3,
@@ -2485,7 +2637,7 @@
       42.8,
       42.8,
       42.9,
-      44
+      44.1
     ],
     "dailySnapshots": [
       {
@@ -2523,21 +2675,25 @@
       {
         "date": "2026-12-27",
         "stars": 44024
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 44132
       }
     ],
-    "forks": 4287,
-    "lastCommit": "5 days ago",
-    "lastCommitHours": 125,
+    "forks": 4310,
+    "lastCommit": "6 days ago",
+    "lastCommitHours": 151,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v0.10.3",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:54.337Z"
+    "syncedAt": "2026-12-28T12:51:20.745Z"
   },
   "whisper-cpp": {
-    "stars": 56501,
-    "starsGrowth30d": 252,
-    "starsGrowthPercent": 0.4,
+    "stars": 56534,
+    "starsGrowth30d": 285,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       38,
       38,
@@ -2588,20 +2744,24 @@
       {
         "date": "2026-12-27",
         "stars": 56501
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 56534
       }
     ],
-    "forks": 6468,
-    "lastCommit": "16 days ago",
-    "lastCommitHours": 383,
+    "forks": 6477,
+    "lastCommit": "17 days ago",
+    "lastCommitHours": 409,
     "repoAge": "4 years",
     "repoAgeMonths": 51,
     "version": "v1.9.6",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:54.860Z"
+    "syncedAt": "2026-12-28T12:51:21.288Z"
   },
   "browser-use": {
-    "stars": 124470,
-    "starsGrowth30d": 592,
+    "stars": 124554,
+    "starsGrowth30d": 676,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       50,
@@ -2615,7 +2775,7 @@
       123.7,
       123.7,
       123.7,
-      124.5
+      124.6
     ],
     "dailySnapshots": [
       {
@@ -2653,20 +2813,24 @@
       {
         "date": "2026-12-27",
         "stars": 124470
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 124554
       }
     ],
-    "forks": 13998,
-    "lastCommit": "18 hours ago",
-    "lastCommitHours": 18,
+    "forks": 14010,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 26,
     "version": "1.0.12",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:55.414Z"
+    "syncedAt": "2026-12-28T12:51:21.723Z"
   },
   "stagehand": {
-    "stars": 26424,
-    "starsGrowth30d": 54,
+    "stars": 26432,
+    "starsGrowth30d": 62,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       10.5,
@@ -2718,20 +2882,24 @@
       {
         "date": "2026-12-27",
         "stars": 26424
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 26432
       }
     ],
-    "forks": 1900,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 59,
+    "forks": 1905,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 85,
     "repoAge": "3 years",
     "repoAgeMonths": 33,
     "version": "@browserbasehq/stagehand@4.5.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:55.902Z"
+    "syncedAt": "2026-12-28T12:51:22.192Z"
   },
   "khoj": {
-    "stars": 38550,
-    "starsGrowth30d": 62,
+    "stars": 38555,
+    "starsGrowth30d": 67,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       27,
@@ -2745,7 +2913,7 @@
       38.5,
       38.5,
       38.5,
-      38.5
+      38.6
     ],
     "dailySnapshots": [
       {
@@ -2783,20 +2951,24 @@
       {
         "date": "2026-12-27",
         "stars": 38550
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 38555
       }
     ],
-    "forks": 2608,
-    "lastCommit": "7 days ago",
-    "lastCommitHours": 172,
+    "forks": 2610,
+    "lastCommit": "8 days ago",
+    "lastCommitHours": 198,
     "repoAge": "5 years",
     "repoAgeMonths": 64,
     "version": "2.0.0",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:58:56.361Z"
+    "syncedAt": "2026-12-28T12:51:22.757Z"
   },
   "roo-code": {
-    "stars": 24218,
-    "starsGrowth30d": 2,
+    "stars": 24217,
+    "starsGrowth30d": 1,
     "starsGrowthPercent": 0,
     "starsHistory": [
       11.8,
@@ -2848,19 +3020,23 @@
       {
         "date": "2026-12-27",
         "stars": 24218
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 24217
       }
     ],
-    "forks": 3452,
+    "forks": 3455,
     "lastCommit": "8 months ago",
-    "lastCommitHours": 5417,
+    "lastCommitHours": 5443,
     "repoAge": "2 years",
     "repoAgeMonths": 26,
     "version": "v3.54.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:56.790Z"
+    "syncedAt": "2026-12-28T12:51:23.199Z"
   },
   "void": {
-    "stars": 28675,
+    "stars": 28673,
     "starsGrowth30d": 4691,
     "starsGrowthPercent": 19.5,
     "starsHistory": [
@@ -2913,19 +3089,23 @@
       {
         "date": "2026-12-27",
         "stars": 28675
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 28673
       }
     ],
     "forks": 2669,
-    "lastCommit": "7 hours ago",
-    "lastCommitHours": 7,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 28,
-    "version": "v0.2.80",
+    "version": "v0.2.81",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:57.333Z"
+    "syncedAt": "2026-12-28T12:51:23.723Z"
   },
   "tabby": {
-    "stars": 33913,
+    "stars": 33914,
     "starsGrowth30d": 0,
     "starsGrowthPercent": 0,
     "starsHistory": [
@@ -2978,20 +3158,24 @@
       {
         "date": "2026-12-27",
         "stars": 33913
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33914
       }
     ],
     "forks": 1806,
     "lastCommit": "6 months ago",
-    "lastCommitHours": 4310,
+    "lastCommitHours": 4336,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "v0.32.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:57.763Z"
+    "syncedAt": "2026-12-28T12:51:24.118Z"
   },
   "sglang": {
-    "stars": 40236,
-    "starsGrowth30d": 226,
+    "stars": 40267,
+    "starsGrowth30d": 257,
     "starsGrowthPercent": 0.6,
     "starsHistory": [
       11.3,
@@ -3005,7 +3189,7 @@
       39.9,
       39.9,
       39.9,
-      40.2
+      40.3
     ],
     "dailySnapshots": [
       {
@@ -3043,20 +3227,24 @@
       {
         "date": "2026-12-27",
         "stars": 40236
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 40267
       }
     ],
-    "forks": 12046,
+    "forks": 12098,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 36,
     "version": "v1.0.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:58:58.286Z"
+    "syncedAt": "2026-12-28T12:51:24.545Z"
   },
   "portkey-gateway": {
-    "stars": 13571,
-    "starsGrowth30d": 44,
+    "stars": 13574,
+    "starsGrowth30d": 47,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       6.8,
@@ -3108,21 +3296,25 @@
       {
         "date": "2026-12-27",
         "stars": 13571
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 13574
       }
     ],
-    "forks": 1454,
+    "forks": 1458,
     "lastCommit": "1 month ago",
-    "lastCommitHours": 896,
+    "lastCommitHours": 922,
     "repoAge": "3 years",
     "repoAgeMonths": 40,
     "version": "v1.15.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:58.831Z"
+    "syncedAt": "2026-12-28T12:51:24.988Z"
   },
   "searxng": {
-    "stars": 40876,
-    "starsGrowth30d": 230,
-    "starsGrowthPercent": 0.6,
+    "stars": 40920,
+    "starsGrowth30d": 274,
+    "starsGrowthPercent": 0.7,
     "starsHistory": [
       17,
       17.4,
@@ -3173,20 +3365,24 @@
       {
         "date": "2026-12-27",
         "stars": 40876
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 40920
       }
     ],
-    "forks": 3735,
-    "lastCommit": "22 hours ago",
-    "lastCommitHours": 22,
+    "forks": 3738,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 48,
     "repoAge": "6 years",
     "repoAgeMonths": 69,
     "version": "2026.12",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:58:59.339Z"
+    "syncedAt": "2026-12-28T12:51:25.499Z"
   },
   "lm-evaluation-harness": {
-    "stars": 14759,
-    "starsGrowth30d": 56,
+    "stars": 14769,
+    "starsGrowth30d": 66,
     "starsGrowthPercent": 0.4,
     "starsHistory": [
       8.7,
@@ -3238,20 +3434,24 @@
       {
         "date": "2026-12-27",
         "stars": 14759
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 14769
       }
     ],
-    "forks": 4034,
-    "lastCommit": "6 days ago",
-    "lastCommitHours": 140,
+    "forks": 4055,
+    "lastCommit": "7 days ago",
+    "lastCommitHours": 166,
     "repoAge": "6 years",
     "repoAgeMonths": 76,
     "version": "v0.4.13",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:58:59.811Z"
+    "syncedAt": "2026-12-28T12:51:25.957Z"
   },
   "automatisch": {
-    "stars": 14063,
-    "starsGrowth30d": 17,
+    "stars": 14066,
+    "starsGrowth30d": 20,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       10.1,
@@ -3303,21 +3503,25 @@
       {
         "date": "2026-12-27",
         "stars": 14063
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 14066
       }
     ],
     "forks": 1068,
     "lastCommit": "11 months ago",
-    "lastCommitHours": 7647,
+    "lastCommitHours": 7673,
     "repoAge": "5 years",
     "repoAgeMonths": 63,
     "version": "v0.15.0",
     "license": "MPL-2.0",
-    "syncedAt": "2026-12-27T10:59:00.321Z"
+    "syncedAt": "2026-12-28T12:51:26.378Z"
   },
   "localai": {
-    "stars": 51168,
-    "starsGrowth30d": 204,
-    "starsGrowthPercent": 0.4,
+    "stars": 51194,
+    "starsGrowth30d": 230,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       30,
       30,
@@ -3368,21 +3572,25 @@
       {
         "date": "2026-12-27",
         "stars": 51168
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 51194
       }
     ],
-    "forks": 4751,
+    "forks": 4753,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "v5.3.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:00.793Z"
+    "syncedAt": "2026-12-28T12:51:26.793Z"
   },
   "docling": {
-    "stars": 72477,
-    "starsGrowth30d": 316,
-    "starsGrowthPercent": 0.4,
+    "stars": 72529,
+    "starsGrowth30d": 368,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       23,
       24,
@@ -3433,21 +3641,25 @@
       {
         "date": "2026-12-27",
         "stars": 72477
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 72529
       }
     ],
-    "forks": 5785,
-    "lastCommit": "4 hours ago",
-    "lastCommitHours": 4,
+    "forks": 5810,
+    "lastCommit": "1 day ago",
+    "lastCommitHours": 24,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "v2.159.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:01.250Z"
+    "syncedAt": "2026-12-28T12:51:27.217Z"
   },
   "pydantic-ai": {
-    "stars": 21959,
-    "starsGrowth30d": 168,
-    "starsGrowthPercent": 0.8,
+    "stars": 21985,
+    "starsGrowth30d": 194,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       7.5,
       8,
@@ -3498,20 +3710,24 @@
       {
         "date": "2026-12-27",
         "stars": 21959
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 21985
       }
     ],
-    "forks": 3614,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 3628,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "v2.84.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:01.695Z"
+    "syncedAt": "2026-12-28T12:51:27.678Z"
   },
   "lobe-chat": {
-    "stars": 86959,
-    "starsGrowth30d": 186,
+    "stars": 86982,
+    "starsGrowth30d": 209,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       53,
@@ -3563,21 +3779,25 @@
       {
         "date": "2026-12-27",
         "stars": 86959
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 86982
       }
     ],
-    "forks": 16513,
+    "forks": 16519,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 43,
     "version": "v2.3.12",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:02.787Z"
+    "syncedAt": "2026-12-28T12:51:28.455Z"
   },
   "chatbox": {
-    "stars": 42874,
-    "starsGrowth30d": 61,
-    "starsGrowthPercent": 0.1,
+    "stars": 42884,
+    "starsGrowth30d": 71,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       31,
       31,
@@ -3628,19 +3848,23 @@
       {
         "date": "2026-12-27",
         "stars": 42874
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 42884
       }
     ],
-    "forks": 4451,
-    "lastCommit": "1 day ago",
-    "lastCommitHours": 25,
+    "forks": 4455,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 51,
     "repoAge": "4 years",
     "repoAgeMonths": 46,
     "version": "v1.25.2",
     "license": "GPL-3.0",
-    "syncedAt": "2026-12-27T10:59:03.301Z"
+    "syncedAt": "2026-12-28T12:51:28.882Z"
   },
   "nextchat": {
-    "stars": 88973,
+    "stars": 88970,
     "starsGrowth30d": 0,
     "starsGrowthPercent": 0,
     "starsHistory": [
@@ -3693,20 +3917,24 @@
       {
         "date": "2026-12-27",
         "stars": 88973
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 88970
       }
     ],
-    "forks": 58090,
-    "lastCommit": "2 months ago",
-    "lastCommitHours": 1633,
+    "forks": 58074,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "4 years",
     "repoAgeMonths": 46,
     "version": "v2.16.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:03.801Z"
+    "syncedAt": "2026-12-28T12:51:29.387Z"
   },
   "big-agi": {
-    "stars": 7193,
-    "starsGrowth30d": 8,
+    "stars": 7194,
+    "starsGrowth30d": 9,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       6.1,
@@ -3758,16 +3986,20 @@
       {
         "date": "2026-12-27",
         "stars": 7193
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7194
       }
     ],
-    "forks": 1614,
-    "lastCommit": "22 hours ago",
-    "lastCommitHours": 22,
+    "forks": 1616,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 48,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "v2.2.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:04.264Z"
+    "syncedAt": "2026-12-28T12:51:29.838Z"
   },
   "hollama": {
     "stars": 1215,
@@ -3823,20 +4055,24 @@
       {
         "date": "2026-12-27",
         "stars": 1215
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 1215
       }
     ],
     "forks": 99,
-    "lastCommit": "20 days ago",
-    "lastCommitHours": 475,
+    "lastCommit": "21 days ago",
+    "lastCommitHours": 501,
     "repoAge": "3 years",
     "repoAgeMonths": 37,
     "version": "0.39.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:04.710Z"
+    "syncedAt": "2026-12-28T12:51:30.272Z"
   },
   "gpt4all": {
-    "stars": 77339,
-    "starsGrowth30d": 8,
+    "stars": 77337,
+    "starsGrowth30d": 6,
     "starsGrowthPercent": 0,
     "starsHistory": [
       71,
@@ -3888,20 +4124,24 @@
       {
         "date": "2026-12-27",
         "stars": 77339
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 77337
       }
     ],
-    "forks": 8241,
+    "forks": 8240,
     "lastCommit": "19 months ago",
-    "lastCommitHours": 13887,
+    "lastCommitHours": 13913,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "v3.10.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:05.287Z"
+    "syncedAt": "2026-12-28T12:51:30.774Z"
   },
   "kotaemon": {
-    "stars": 25980,
-    "starsGrowth30d": 1,
+    "stars": 25979,
+    "starsGrowth30d": 0,
     "starsGrowthPercent": 0,
     "starsHistory": [
       19.3,
@@ -3953,20 +4193,24 @@
       {
         "date": "2026-12-27",
         "stars": 25980
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 25979
       }
     ],
-    "forks": 2183,
+    "forks": 2182,
     "lastCommit": "6 months ago",
-    "lastCommitHours": 3978,
+    "lastCommitHours": 4004,
     "repoAge": "3 years",
     "repoAgeMonths": 33,
     "version": "v0.12.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:05.770Z"
+    "syncedAt": "2026-12-28T12:51:31.264Z"
   },
   "onyx": {
-    "stars": 33947,
-    "starsGrowth30d": 89,
+    "stars": 33958,
+    "starsGrowth30d": 100,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       11.6,
@@ -3980,7 +4224,7 @@
       33.8,
       33.8,
       33.8,
-      33.9
+      34
     ],
     "dailySnapshots": [
       {
@@ -4018,21 +4262,25 @@
       {
         "date": "2026-12-27",
         "stars": 33947
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33958
       }
     ],
-    "forks": 4853,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 4859,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v6.0.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:06.340Z"
+    "syncedAt": "2026-12-28T12:51:31.761Z"
   },
   "openhands": {
-    "stars": 96465,
-    "starsGrowth30d": 603,
-    "starsGrowthPercent": 0.6,
+    "stars": 96570,
+    "starsGrowth30d": 708,
+    "starsGrowthPercent": 0.7,
     "starsHistory": [
       47,
       49,
@@ -4045,7 +4293,7 @@
       95.7,
       95.7,
       95.8,
-      96.5
+      96.6
     ],
     "dailySnapshots": [
       {
@@ -4083,20 +4331,24 @@
       {
         "date": "2026-12-27",
         "stars": 96465
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 96570
       }
     ],
-    "forks": 12994,
+    "forks": 13012,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 34,
     "version": "v1.60.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:07.315Z"
+    "syncedAt": "2026-12-28T12:51:32.567Z"
   },
   "plandex": {
-    "stars": 15943,
-    "starsGrowth30d": 2,
+    "stars": 15945,
+    "starsGrowth30d": 4,
     "starsGrowthPercent": 0,
     "starsHistory": [
       11,
@@ -4148,21 +4400,25 @@
       {
         "date": "2026-12-27",
         "stars": 15943
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 15945
       }
     ],
-    "forks": 1191,
+    "forks": 1193,
     "lastCommit": "15 months ago",
-    "lastCommitHours": 10789,
+    "lastCommitHours": 10815,
     "repoAge": "3 years",
     "repoAgeMonths": 38,
     "version": "cli/v2.2.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:07.826Z"
+    "syncedAt": "2026-12-28T12:51:33.085Z"
   },
   "codex-cli": {
-    "stars": 140212,
-    "starsGrowth30d": 1087,
-    "starsGrowthPercent": 0.8,
+    "stars": 140388,
+    "starsGrowth30d": 1263,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       19,
       20,
@@ -4175,7 +4431,7 @@
       138.8,
       138.8,
       138.9,
-      140.2
+      140.4
     ],
     "dailySnapshots": [
       {
@@ -4213,20 +4469,24 @@
       {
         "date": "2026-12-27",
         "stars": 140212
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 140388
       }
     ],
-    "forks": 22199,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 22229,
+    "lastCommit": "6 hours ago",
+    "lastCommitHours": 6,
     "repoAge": "2 years",
     "repoAgeMonths": 21,
     "version": "rust-v0.180.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:08.351Z"
+    "syncedAt": "2026-12-28T12:51:33.693Z"
   },
   "swe-agent": {
-    "stars": 21044,
-    "starsGrowth30d": 40,
+    "stars": 21050,
+    "starsGrowth30d": 46,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       14.5,
@@ -4240,7 +4500,7 @@
       21,
       21,
       21,
-      21
+      21.1
     ],
     "dailySnapshots": [
       {
@@ -4278,20 +4538,24 @@
       {
         "date": "2026-12-27",
         "stars": 21044
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 21050
       }
     ],
-    "forks": 2305,
-    "lastCommit": "6 days ago",
-    "lastCommitHours": 132,
+    "forks": 2306,
+    "lastCommit": "7 days ago",
+    "lastCommitHours": 157,
     "repoAge": "3 years",
     "repoAgeMonths": 33,
     "version": "v1.1.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:08.805Z"
+    "syncedAt": "2026-12-28T12:51:34.193Z"
   },
   "zed": {
-    "stars": 97694,
-    "starsGrowth30d": 475,
+    "stars": 97735,
+    "starsGrowth30d": 516,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       53,
@@ -4343,16 +4607,20 @@
       {
         "date": "2026-12-27",
         "stars": 97694
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 97735
       }
     ],
-    "forks": 12260,
-    "lastCommit": "19 hours ago",
-    "lastCommitHours": 19,
+    "forks": 12272,
+    "lastCommit": "21 hours ago",
+    "lastCommitHours": 21,
     "repoAge": "6 years",
     "repoAgeMonths": 70,
     "version": "v1.33.0",
     "license": "GPL-3.0",
-    "syncedAt": "2026-12-27T10:59:09.366Z"
+    "syncedAt": "2026-12-28T12:51:34.700Z"
   },
   "pearai": {
     "stars": 710,
@@ -4408,20 +4676,24 @@
       {
         "date": "2026-12-27",
         "stars": 710
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 710
       }
     ],
     "forks": 205,
     "lastCommit": "20 months ago",
-    "lastCommitHours": 14061,
+    "lastCommitHours": 14087,
     "repoAge": "2 years",
     "repoAgeMonths": 27,
     "version": "v1.8.9-Linux",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:09.900Z"
+    "syncedAt": "2026-12-28T12:51:35.333Z"
   },
   "kilocode": {
-    "stars": 28413,
-    "starsGrowth30d": 72,
+    "stars": 28425,
+    "starsGrowth30d": 84,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       4.6,
@@ -4473,21 +4745,25 @@
       {
         "date": "2026-12-27",
         "stars": 28413
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 28425
       }
     ],
-    "forks": 3506,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 3512,
+    "lastCommit": "5 hours ago",
+    "lastCommitHours": 5,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v7.11.3",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:10.446Z"
+    "syncedAt": "2026-12-28T12:51:35.820Z"
   },
   "onlook": {
-    "stars": 28727,
-    "starsGrowth30d": 337,
-    "starsGrowthPercent": 1.2,
+    "stars": 28764,
+    "starsGrowth30d": 374,
+    "starsGrowthPercent": 1.3,
     "starsHistory": [
       16.9,
       17.5,
@@ -4500,7 +4776,7 @@
       28.4,
       28.4,
       28.4,
-      28.7
+      28.8
     ],
     "dailySnapshots": [
       {
@@ -4538,20 +4814,24 @@
       {
         "date": "2026-12-27",
         "stars": 28727
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 28764
       }
     ],
-    "forks": 2274,
-    "lastCommit": "10 hours ago",
-    "lastCommitHours": 10,
+    "forks": 2280,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 36,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "v2.0.2",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:10.952Z"
+    "syncedAt": "2026-12-28T12:51:36.287Z"
   },
   "screenshot-to-code": {
-    "stars": 81945,
-    "starsGrowth30d": 99,
+    "stars": 81962,
+    "starsGrowth30d": 116,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       65,
@@ -4565,7 +4845,7 @@
       81.8,
       81.8,
       81.8,
-      81.9
+      82
     ],
     "dailySnapshots": [
       {
@@ -4603,19 +4883,23 @@
       {
         "date": "2026-12-27",
         "stars": 81945
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 81962
       }
     ],
-    "forks": 9998,
+    "forks": 10003,
     "lastCommit": "1 month ago",
-    "lastCommitHours": 1004,
+    "lastCommitHours": 1030,
     "repoAge": "3 years",
     "repoAgeMonths": 37,
     "version": "v1.9.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:11.350Z"
+    "syncedAt": "2026-12-28T12:51:36.649Z"
   },
   "text-generation-inference": {
-    "stars": 10860,
+    "stars": 10861,
     "starsGrowth30d": 0,
     "starsGrowthPercent": 0,
     "starsHistory": [
@@ -4668,21 +4952,25 @@
       {
         "date": "2026-12-27",
         "stars": 10860
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 10861
       }
     ],
     "forks": 1293,
     "lastCommit": "9 months ago",
-    "lastCommitHours": 6743,
+    "lastCommitHours": 6769,
     "repoAge": "4 years",
     "repoAgeMonths": 51,
     "version": "v3.3.7",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:11.866Z"
+    "syncedAt": "2026-12-28T12:51:37.110Z"
   },
   "tensorrt-llm": {
-    "stars": 15402,
-    "starsGrowth30d": 97,
-    "starsGrowthPercent": 0.6,
+    "stars": 15412,
+    "starsGrowth30d": 107,
+    "starsGrowthPercent": 0.7,
     "starsHistory": [
       9.6,
       9.8,
@@ -4733,21 +5021,25 @@
       {
         "date": "2026-12-27",
         "stars": 15402
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 15412
       }
     ],
-    "forks": 3090,
+    "forks": 3099,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 40,
     "version": "v1.3.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:12.322Z"
+    "syncedAt": "2026-12-28T12:51:37.557Z"
   },
   "mlx-lm": {
-    "stars": 8091,
-    "starsGrowth30d": 76,
-    "starsGrowthPercent": 0.9,
+    "stars": 8101,
+    "starsGrowth30d": 86,
+    "starsGrowthPercent": 1.1,
     "starsHistory": [
       3.2,
       3.4,
@@ -4798,21 +5090,25 @@
       {
         "date": "2026-12-27",
         "stars": 8091
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 8101
       }
     ],
-    "forks": 1334,
-    "lastCommit": "10 days ago",
-    "lastCommitHours": 246,
+    "forks": 1341,
+    "lastCommit": "11 days ago",
+    "lastCommitHours": 272,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v0.32.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:12.812Z"
+    "syncedAt": "2026-12-28T12:51:38.033Z"
   },
   "ramalama": {
-    "stars": 3147,
-    "starsGrowth30d": 4,
-    "starsGrowthPercent": 0.1,
+    "stars": 3148,
+    "starsGrowth30d": 5,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       2.2,
       2.3,
@@ -4863,21 +5159,25 @@
       {
         "date": "2026-12-27",
         "stars": 3147
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 3148
       }
     ],
     "forks": 397,
-    "lastCommit": "1 day ago",
-    "lastCommitHours": 35,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 61,
     "repoAge": "2 years",
     "repoAgeMonths": 29,
     "version": "v0.26.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:13.273Z"
+    "syncedAt": "2026-12-28T12:51:38.463Z"
   },
   "koboldcpp": {
-    "stars": 12637,
-    "starsGrowth30d": 67,
-    "starsGrowthPercent": 0.5,
+    "stars": 12647,
+    "starsGrowth30d": 77,
+    "starsGrowthPercent": 0.6,
     "starsHistory": [
       7.2,
       7.4,
@@ -4928,20 +5228,24 @@
       {
         "date": "2026-12-27",
         "stars": 12637
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12647
       }
     ],
-    "forks": 856,
-    "lastCommit": "8 hours ago",
-    "lastCommitHours": 8,
+    "forks": 857,
+    "lastCommit": "20 hours ago",
+    "lastCommitHours": 20,
     "repoAge": "4 years",
-    "repoAgeMonths": 45,
+    "repoAgeMonths": 46,
     "version": "v1.127.1",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:13.797Z"
+    "syncedAt": "2026-12-28T12:51:38.964Z"
   },
   "one-api": {
-    "stars": 37625,
-    "starsGrowth30d": 35,
+    "stars": 37632,
+    "starsGrowth30d": 42,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       22,
@@ -4993,21 +5297,25 @@
       {
         "date": "2026-12-27",
         "stars": 37625
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 37632
       }
     ],
-    "forks": 6876,
+    "forks": 6879,
     "lastCommit": "12 months ago",
-    "lastCommitHours": 8456,
+    "lastCommitHours": 8481,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v0.6.10",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:14.315Z"
+    "syncedAt": "2026-12-28T12:51:39.475Z"
   },
   "bifrost": {
-    "stars": 10697,
-    "starsGrowth30d": 153,
-    "starsGrowthPercent": 1.5,
+    "stars": 10718,
+    "starsGrowth30d": 174,
+    "starsGrowthPercent": 1.7,
     "starsHistory": [
       1.6,
       1.9,
@@ -5058,20 +5366,24 @@
       {
         "date": "2026-12-27",
         "stars": 10697
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 10718
       }
     ],
-    "forks": 1841,
-    "lastCommit": "5 hours ago",
-    "lastCommitHours": 5,
+    "forks": 1846,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 21,
     "version": "ent-v2.9.2-base",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:14.794Z"
+    "syncedAt": "2026-12-28T12:51:39.959Z"
   },
   "route-llm": {
-    "stars": 5805,
-    "starsGrowth30d": 15,
+    "stars": 5807,
+    "starsGrowth30d": 17,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       3.9,
@@ -5123,21 +5435,25 @@
       {
         "date": "2026-12-27",
         "stars": 5805
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5807
       }
     ],
-    "forks": 469,
+    "forks": 471,
     "lastCommit": "29 months ago",
-    "lastCommitHours": 20848,
+    "lastCommitHours": 20874,
     "repoAge": "3 years",
     "repoAgeMonths": 31,
     "version": "v0.3.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:15.234Z"
+    "syncedAt": "2026-12-28T12:51:40.467Z"
   },
   "langgraph": {
-    "stars": 46854,
-    "starsGrowth30d": 351,
-    "starsGrowthPercent": 0.8,
+    "stars": 46907,
+    "starsGrowth30d": 404,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       11.7,
       12.2,
@@ -5188,20 +5504,24 @@
       {
         "date": "2026-12-27",
         "stars": 46854
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 46907
       }
     ],
-    "forks": 8177,
-    "lastCommit": "11 hours ago",
-    "lastCommitHours": 11,
+    "forks": 8195,
+    "lastCommit": "1 day ago",
+    "lastCommitHours": 25,
     "repoAge": "3 years",
     "repoAgeMonths": 41,
     "version": "1.3.6",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:15.724Z"
+    "syncedAt": "2026-12-28T12:51:40.955Z"
   },
   "autogen": {
-    "stars": 62045,
-    "starsGrowth30d": 39,
+    "stars": 62048,
+    "starsGrowth30d": 42,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       42,
@@ -5253,20 +5573,24 @@
       {
         "date": "2026-12-27",
         "stars": 62045
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 62048
       }
     ],
-    "forks": 9482,
+    "forks": 9484,
     "lastCommit": "2 months ago",
-    "lastCommitHours": 1081,
+    "lastCommitHours": 1107,
     "repoAge": "3 years",
     "repoAgeMonths": 40,
     "version": "python-v0.7.5",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:16.136Z"
+    "syncedAt": "2026-12-28T12:51:41.371Z"
   },
   "agno": {
-    "stars": 43632,
-    "starsGrowth30d": 80,
+    "stars": 43646,
+    "starsGrowth30d": 94,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       21,
@@ -5318,20 +5642,24 @@
       {
         "date": "2026-12-27",
         "stars": 43632
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 43646
       }
     ],
-    "forks": 6501,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 6502,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "5 years",
     "repoAgeMonths": 56,
     "version": "v3.3.6",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:16.591Z"
+    "syncedAt": "2026-12-28T12:51:41.806Z"
   },
   "llamaindex": {
-    "stars": 53407,
-    "starsGrowth30d": 107,
+    "stars": 53416,
+    "starsGrowth30d": 116,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       39,
@@ -5383,21 +5711,25 @@
       {
         "date": "2026-12-27",
         "stars": 53407
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 53416
       }
     ],
-    "forks": 8945,
-    "lastCommit": "5 days ago",
-    "lastCommitHours": 109,
+    "forks": 8958,
+    "lastCommit": "6 days ago",
+    "lastCommitHours": 135,
     "repoAge": "4 years",
     "repoAgeMonths": 50,
     "version": "v0.14.26",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:17.124Z"
+    "syncedAt": "2026-12-28T12:51:42.338Z"
   },
   "smolagents": {
-    "stars": 30997,
-    "starsGrowth30d": 101,
-    "starsGrowthPercent": 0.3,
+    "stars": 31021,
+    "starsGrowth30d": 125,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       14,
       15,
@@ -5448,20 +5780,24 @@
       {
         "date": "2026-12-27",
         "stars": 30997
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 31021
       }
     ],
-    "forks": 3399,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 74,
+    "forks": 3403,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 100,
     "repoAge": "2 years",
     "repoAgeMonths": 25,
     "version": "v1.26.2",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:17.565Z"
+    "syncedAt": "2026-12-28T12:51:42.800Z"
   },
   "sim-studio": {
-    "stars": 30379,
-    "starsGrowth30d": 50,
+    "stars": 30385,
+    "starsGrowth30d": 56,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       6.5,
@@ -5513,21 +5849,25 @@
       {
         "date": "2026-12-27",
         "stars": 30379
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 30385
       }
     ],
-    "forks": 3964,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 3969,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 24,
-    "version": "v0.9.91",
+    "version": "v0.9.92",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:18.014Z"
+    "syncedAt": "2026-12-28T12:51:43.282Z"
   },
   "windmill": {
-    "stars": 19274,
-    "starsGrowth30d": 119,
-    "starsGrowthPercent": 0.6,
+    "stars": 19281,
+    "starsGrowth30d": 126,
+    "starsGrowthPercent": 0.7,
     "starsHistory": [
       11.7,
       11.9,
@@ -5578,21 +5918,25 @@
       {
         "date": "2026-12-27",
         "stars": 19274
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 19281
       }
     ],
-    "forks": 1216,
+    "forks": 1217,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "5 years",
     "repoAgeMonths": 56,
     "version": "v1.921.2",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:18.539Z"
+    "syncedAt": "2026-12-28T12:51:43.716Z"
   },
   "trigger-dev": {
-    "stars": 17021,
-    "starsGrowth30d": 39,
-    "starsGrowthPercent": 0.2,
+    "stars": 17029,
+    "starsGrowth30d": 47,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       9.9,
       10.1,
@@ -5643,20 +5987,24 @@
       {
         "date": "2026-12-27",
         "stars": 17021
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 17029
       }
     ],
-    "forks": 1587,
-    "lastCommit": "4 days ago",
-    "lastCommitHours": 95,
+    "forks": 1590,
+    "lastCommit": "5 days ago",
+    "lastCommitHours": 121,
     "repoAge": "4 years",
     "repoAgeMonths": 49,
     "version": "v4.9.10",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:19.025Z"
+    "syncedAt": "2026-12-28T12:51:44.186Z"
   },
   "pgvector": {
-    "stars": 24129,
-    "starsGrowth30d": 68,
+    "stars": 24139,
+    "starsGrowth30d": 78,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       14.4,
@@ -5708,21 +6056,25 @@
       {
         "date": "2026-12-27",
         "stars": 24129
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 24139
       }
     ],
     "forks": 1450,
-    "lastCommit": "17 hours ago",
-    "lastCommitHours": 17,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 43,
     "repoAge": "6 years",
     "repoAgeMonths": 68,
     "version": "v0.8.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:19.416Z"
+    "syncedAt": "2026-12-28T12:51:44.592Z"
   },
   "lancedb": {
-    "stars": 12154,
-    "starsGrowth30d": 50,
-    "starsGrowthPercent": 0.4,
+    "stars": 12163,
+    "starsGrowth30d": 59,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       5.3,
       5.5,
@@ -5773,21 +6125,25 @@
       {
         "date": "2026-12-27",
         "stars": 12154
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12163
       }
     ],
-    "forks": 1323,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 1329,
+    "lastCommit": "2 hours ago",
+    "lastCommitHours": 2,
     "repoAge": "4 years",
     "repoAgeMonths": 46,
     "version": "v0.42.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:19.900Z"
+    "syncedAt": "2026-12-28T12:51:45.050Z"
   },
   "vespa": {
-    "stars": 7229,
-    "starsGrowth30d": 9,
-    "starsGrowthPercent": 0.1,
+    "stars": 7233,
+    "starsGrowth30d": 13,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       5.7,
       5.8,
@@ -5838,21 +6194,25 @@
       {
         "date": "2026-12-27",
         "stars": 7229
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7233
       }
     ],
     "forks": 756,
-    "lastCommit": "8 hours ago",
-    "lastCommitHours": 8,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "11 years",
     "repoAgeMonths": 127,
     "version": "v8.804.15",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:20.346Z"
+    "syncedAt": "2026-12-28T12:51:45.508Z"
   },
   "meilisearch": {
-    "stars": 60337,
-    "starsGrowth30d": 81,
-    "starsGrowthPercent": 0.1,
+    "stars": 60354,
+    "starsGrowth30d": 98,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       48,
       48,
@@ -5865,7 +6225,7 @@
       60.2,
       60.2,
       60.2,
-      60.3
+      60.4
     ],
     "dailySnapshots": [
       {
@@ -5903,20 +6263,24 @@
       {
         "date": "2026-12-27",
         "stars": 60337
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 60354
       }
     ],
     "forks": 2827,
-    "lastCommit": "4 days ago",
-    "lastCommitHours": 91,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "9 years",
     "repoAgeMonths": 104,
     "version": "v1.60.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:20.859Z"
+    "syncedAt": "2026-12-28T12:51:45.993Z"
   },
   "haystack": {
-    "stars": 27331,
-    "starsGrowth30d": 60,
+    "stars": 27338,
+    "starsGrowth30d": 67,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       18,
@@ -5968,20 +6332,24 @@
       {
         "date": "2026-12-27",
         "stars": 27331
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27338
       }
     ],
-    "forks": 3664,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 45,
+    "forks": 3671,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "7 years",
     "repoAgeMonths": 86,
     "version": "v3.6.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:21.394Z"
+    "syncedAt": "2026-12-28T12:51:46.573Z"
   },
   "mem0": {
-    "stars": 71030,
-    "starsGrowth30d": 324,
+    "stars": 71076,
+    "starsGrowth30d": 370,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       25,
@@ -5995,7 +6363,7 @@
       70.6,
       70.6,
       70.6,
-      71
+      71.1
     ],
     "dailySnapshots": [
       {
@@ -6033,19 +6401,23 @@
       {
         "date": "2026-12-27",
         "stars": 71030
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 71076
       }
     ],
-    "forks": 8514,
-    "lastCommit": "11 days ago",
-    "lastCommitHours": 263,
+    "forks": 8519,
+    "lastCommit": "12 days ago",
+    "lastCommitHours": 289,
     "repoAge": "4 years",
     "repoAgeMonths": 42,
     "version": "ts-v3.3.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:21.848Z"
+    "syncedAt": "2026-12-28T12:51:46.979Z"
   },
   "verba": {
-    "stars": 7680,
+    "stars": 7679,
     "starsGrowth30d": 0,
     "starsGrowthPercent": 0,
     "starsHistory": [
@@ -6098,21 +6470,25 @@
       {
         "date": "2026-12-27",
         "stars": 7680
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7679
       }
     ],
     "forks": 845,
     "lastCommit": "7 months ago",
-    "lastCommitHours": 4850,
+    "lastCommitHours": 4875,
     "repoAge": "3 years",
     "repoAgeMonths": 41,
     "version": "v2.1.3",
     "license": "BSD-3-Clause",
-    "syncedAt": "2026-12-27T10:59:22.251Z"
+    "syncedAt": "2026-12-28T12:51:47.440Z"
   },
   "helicone": {
-    "stars": 6335,
-    "starsGrowth30d": 15,
-    "starsGrowthPercent": 0.2,
+    "stars": 6336,
+    "starsGrowth30d": 16,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       3.1,
       3.3,
@@ -6163,21 +6539,25 @@
       {
         "date": "2026-12-27",
         "stars": 6335
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 6336
       }
     ],
     "forks": 730,
-    "lastCommit": "7 days ago",
-    "lastCommitHours": 157,
+    "lastCommit": "8 days ago",
+    "lastCommitHours": 183,
     "repoAge": "4 years",
     "repoAgeMonths": 47,
     "version": "v2025.08.21-1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:22.784Z"
+    "syncedAt": "2026-12-28T12:51:47.889Z"
   },
   "promptfoo": {
-    "stars": 28914,
-    "starsGrowth30d": 298,
-    "starsGrowthPercent": 1,
+    "stars": 28945,
+    "starsGrowth30d": 329,
+    "starsGrowthPercent": 1.1,
     "starsHistory": [
       5.4,
       5.7,
@@ -6228,20 +6608,24 @@
       {
         "date": "2026-12-27",
         "stars": 28914
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 28945
       }
     ],
-    "forks": 3180,
+    "forks": 3188,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "0.128.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:23.215Z"
+    "syncedAt": "2026-12-28T12:51:48.363Z"
   },
   "ragas": {
-    "stars": 16701,
-    "starsGrowth30d": 63,
+    "stars": 16712,
+    "starsGrowth30d": 74,
     "starsGrowthPercent": 0.4,
     "starsHistory": [
       8.5,
@@ -6293,21 +6677,25 @@
       {
         "date": "2026-12-27",
         "stars": 16701
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 16712
       }
     ],
-    "forks": 1986,
+    "forks": 1990,
     "lastCommit": "1 month ago",
-    "lastCommitHours": 1040,
+    "lastCommitHours": 1066,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v0.4.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:24.201Z"
+    "syncedAt": "2026-12-28T12:51:49.127Z"
   },
   "deepeval": {
-    "stars": 20502,
-    "starsGrowth30d": 168,
-    "starsGrowthPercent": 0.8,
+    "stars": 20523,
+    "starsGrowth30d": 189,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       5.8,
       6.1,
@@ -6358,20 +6746,24 @@
       {
         "date": "2026-12-27",
         "stars": 20502
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 20523
       }
     ],
-    "forks": 2572,
-    "lastCommit": "5 hours ago",
-    "lastCommitHours": 5,
+    "forks": 2581,
+    "lastCommit": "1 day ago",
+    "lastCommitHours": 31,
     "repoAge": "3 years",
     "repoAgeMonths": 41,
     "version": "python-v4.2.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:24.668Z"
+    "syncedAt": "2026-12-28T12:51:49.614Z"
   },
   "openlit": {
-    "stars": 3187,
-    "starsGrowth30d": 19,
+    "stars": 3188,
+    "starsGrowth30d": 20,
     "starsGrowthPercent": 0.6,
     "starsHistory": [
       1.7,
@@ -6423,20 +6815,24 @@
       {
         "date": "2026-12-27",
         "stars": 3187
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 3188
       }
     ],
-    "forks": 548,
-    "lastCommit": "3 hours ago",
-    "lastCommitHours": 3,
+    "forks": 552,
+    "lastCommit": "4 hours ago",
+    "lastCommitHours": 4,
     "repoAge": "3 years",
     "repoAgeMonths": 35,
     "version": "ts-1.15.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:25.316Z"
+    "syncedAt": "2026-12-28T12:51:50.206Z"
   },
   "jina-reader": {
-    "stars": 12359,
-    "starsGrowth30d": 20,
+    "stars": 12360,
+    "starsGrowth30d": 21,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       8.5,
@@ -6488,20 +6884,24 @@
       {
         "date": "2026-12-27",
         "stars": 12359
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12360
       }
     ],
-    "forks": 917,
-    "lastCommit": "5 hours ago",
-    "lastCommitHours": 5,
+    "forks": 919,
+    "lastCommit": "1 day ago",
+    "lastCommitHours": 31,
     "repoAge": "3 years",
     "repoAgeMonths": 33,
     "version": "v0.6.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:25.830Z"
+    "syncedAt": "2026-12-28T12:51:50.802Z"
   },
   "skyvern": {
-    "stars": 23769,
-    "starsGrowth30d": 53,
+    "stars": 23775,
+    "starsGrowth30d": 59,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       12.5,
@@ -6553,20 +6953,24 @@
       {
         "date": "2026-12-27",
         "stars": 23769
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 23775
       }
     ],
-    "forks": 2294,
-    "lastCommit": "12 hours ago",
-    "lastCommitHours": 12,
+    "forks": 2297,
+    "lastCommit": "8 hours ago",
+    "lastCommitHours": 8,
     "repoAge": "3 years",
     "repoAgeMonths": 34,
     "version": "v1.0.59",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:26.394Z"
+    "syncedAt": "2026-12-28T12:51:51.287Z"
   },
   "crawlee": {
-    "stars": 26857,
-    "starsGrowth30d": 68,
+    "stars": 26864,
+    "starsGrowth30d": 75,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       16.5,
@@ -6618,21 +7022,25 @@
       {
         "date": "2026-12-27",
         "stars": 26857
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 26864
       }
     ],
-    "forks": 1834,
-    "lastCommit": "11 hours ago",
-    "lastCommitHours": 11,
+    "forks": 1836,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "10 years",
     "repoAgeMonths": 124,
     "version": "v4.0.2",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:26.860Z"
+    "syncedAt": "2026-12-28T12:51:51.763Z"
   },
   "scrapegraph-ai": {
-    "stars": 33246,
-    "starsGrowth30d": 73,
-    "starsGrowthPercent": 0.2,
+    "stars": 33260,
+    "starsGrowth30d": 87,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       18,
       18,
@@ -6645,7 +7053,7 @@
       33.2,
       33.2,
       33.2,
-      33.2
+      33.3
     ],
     "dailySnapshots": [
       {
@@ -6683,20 +7091,24 @@
       {
         "date": "2026-12-27",
         "stars": 33246
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33260
       }
     ],
-    "forks": 3408,
+    "forks": 3407,
     "lastCommit": "3 months ago",
-    "lastCommitHours": 1971,
+    "lastCommitHours": 1996,
     "repoAge": "3 years",
     "repoAgeMonths": 35,
     "version": "v2.3.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:27.346Z"
+    "syncedAt": "2026-12-28T12:51:52.182Z"
   },
   "fooocus": {
-    "stars": 54165,
-    "starsGrowth30d": 40,
+    "stars": 54178,
+    "starsGrowth30d": 53,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       43,
@@ -6748,20 +7160,24 @@
       {
         "date": "2026-12-27",
         "stars": 54165
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 54178
       }
     ],
-    "forks": 8553,
+    "forks": 8552,
     "lastCommit": "13 months ago",
-    "lastCommitHours": 9376,
+    "lastCommitHours": 9402,
     "repoAge": "3 years",
     "repoAgeMonths": 41,
     "version": "v2.5.5",
     "license": "GPL-3.0",
-    "syncedAt": "2026-12-27T10:59:27.822Z"
+    "syncedAt": "2026-12-28T12:51:52.609Z"
   },
   "automatic1111": {
-    "stars": 165534,
-    "starsGrowth30d": 112,
+    "stars": 165538,
+    "starsGrowth30d": 116,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       149,
@@ -6813,20 +7229,24 @@
       {
         "date": "2026-12-27",
         "stars": 165534
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 165538
       }
     ],
-    "forks": 30342,
+    "forks": 30343,
     "lastCommit": "10 months ago",
-    "lastCommitHours": 7204,
+    "lastCommitHours": 7230,
     "repoAge": "4 years",
     "repoAgeMonths": 52,
     "version": "v1.10.1",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:28.269Z"
+    "syncedAt": "2026-12-28T12:51:53.075Z"
   },
   "piper": {
-    "stars": 11357,
-    "starsGrowth30d": 8,
+    "stars": 11359,
+    "starsGrowth30d": 10,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       8.2,
@@ -6878,21 +7298,25 @@
       {
         "date": "2026-12-27",
         "stars": 11357
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 11359
       }
     ],
     "forks": 1145,
     "lastCommit": "16 months ago",
-    "lastCommitHours": 11708,
+    "lastCommitHours": 11734,
     "repoAge": "4 years",
     "repoAgeMonths": 48,
     "version": "2023.11.14-2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:28.699Z"
+    "syncedAt": "2026-12-28T12:51:53.453Z"
   },
   "f5-tts": {
-    "stars": 15828,
-    "starsGrowth30d": 49,
-    "starsGrowthPercent": 0.3,
+    "stars": 15836,
+    "starsGrowth30d": 57,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       12.4,
       12.9,
@@ -6943,21 +7367,25 @@
       {
         "date": "2026-12-27",
         "stars": 15828
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 15836
       }
     ],
     "forks": 2335,
-    "lastCommit": "20 hours ago",
-    "lastCommitHours": 20,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 46,
     "repoAge": "2 years",
     "repoAgeMonths": 27,
     "version": "1.2.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:29.167Z"
+    "syncedAt": "2026-12-28T12:51:53.932Z"
   },
   "faster-whisper": {
-    "stars": 27854,
-    "starsGrowth30d": 243,
-    "starsGrowthPercent": 0.9,
+    "stars": 27900,
+    "starsGrowth30d": 289,
+    "starsGrowthPercent": 1,
     "starsHistory": [
       15,
       15.2,
@@ -7008,21 +7436,25 @@
       {
         "date": "2026-12-27",
         "stars": 27854
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27900
       }
     ],
-    "forks": 2473,
-    "lastCommit": "6 days ago",
-    "lastCommitHours": 143,
+    "forks": 2484,
+    "lastCommit": "7 days ago",
+    "lastCommitHours": 169,
     "repoAge": "4 years",
     "repoAgeMonths": 47,
     "version": "v1.2.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:29.690Z"
+    "syncedAt": "2026-12-28T12:51:54.326Z"
   },
   "pipecat": {
-    "stars": 18213,
-    "starsGrowth30d": 285,
-    "starsGrowthPercent": 1.6,
+    "stars": 18244,
+    "starsGrowth30d": 316,
+    "starsGrowthPercent": 1.8,
     "starsHistory": [
       4.6,
       4.8,
@@ -7073,20 +7505,24 @@
       {
         "date": "2026-12-27",
         "stars": 18213
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 18244
       }
     ],
-    "forks": 3511,
-    "lastCommit": "17 hours ago",
-    "lastCommitHours": 17,
+    "forks": 3527,
+    "lastCommit": "2 hours ago",
+    "lastCommitHours": 2,
     "repoAge": "3 years",
     "repoAgeMonths": 36,
     "version": "v1.19.0",
     "license": "BSD-3-Clause",
-    "syncedAt": "2026-12-27T10:59:30.152Z"
+    "syncedAt": "2026-12-28T12:51:54.789Z"
   },
   "gemini-cli": {
-    "stars": 110302,
-    "starsGrowth30d": 229,
+    "stars": 110342,
+    "starsGrowth30d": 269,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       42,
@@ -7138,21 +7574,25 @@
       {
         "date": "2026-12-27",
         "stars": 110302
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 110342
       }
     ],
-    "forks": 15229,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 82,
+    "forks": 15245,
+    "lastCommit": "12 hours ago",
+    "lastCommitHours": 12,
     "repoAge": "2 years",
     "repoAgeMonths": 20,
     "version": "v0.74.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:40.189Z"
+    "syncedAt": "2026-12-28T12:52:04.747Z"
   },
   "qwen-code": {
-    "stars": 31610,
-    "starsGrowth30d": 138,
-    "starsGrowthPercent": 0.4,
+    "stars": 31632,
+    "starsGrowth30d": 160,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       14,
       15,
@@ -7203,20 +7643,24 @@
       {
         "date": "2026-12-27",
         "stars": 31610
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 31632
       }
     ],
-    "forks": 3673,
+    "forks": 3681,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 18,
-    "version": "sdk-typescript-v0.1.62",
+    "version": "sdk-typescript-v0.1.63",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:40.648Z"
+    "syncedAt": "2026-12-28T12:52:05.152Z"
   },
   "openclaw": {
-    "stars": 396905,
-    "starsGrowth30d": 475,
+    "stars": 396963,
+    "starsGrowth30d": 533,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       36,
@@ -7230,7 +7674,7 @@
       396.3,
       396.3,
       396.3,
-      396.9
+      397
     ],
     "dailySnapshots": [
       {
@@ -7268,21 +7712,25 @@
       {
         "date": "2026-12-27",
         "stars": 396905
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 396963
       }
     ],
-    "forks": 83310,
+    "forks": 83311,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "1 year",
     "repoAgeMonths": 13,
-    "version": "v2026.12.21",
+    "version": "v2026.12.22",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:41.118Z"
+    "syncedAt": "2026-12-28T12:52:05.661Z"
   },
   "open-notebook": {
-    "stars": 43322,
-    "starsGrowth30d": 318,
-    "starsGrowthPercent": 0.7,
+    "stars": 43363,
+    "starsGrowth30d": 359,
+    "starsGrowthPercent": 0.8,
     "starsHistory": [
       11,
       12,
@@ -7295,7 +7743,7 @@
       42.9,
       42.9,
       43,
-      43.3
+      43.4
     ],
     "dailySnapshots": [
       {
@@ -7333,16 +7781,20 @@
       {
         "date": "2026-12-27",
         "stars": 43322
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 43363
       }
     ],
-    "forks": 5009,
-    "lastCommit": "13 hours ago",
-    "lastCommitHours": 13,
+    "forks": 5015,
+    "lastCommit": "15 hours ago",
+    "lastCommitHours": 15,
     "repoAge": "2 years",
     "repoAgeMonths": 26,
     "version": "v1.16.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:41.592Z"
+    "syncedAt": "2026-12-28T12:52:06.071Z"
   },
   "notebookllama": {
     "stars": 1985,
@@ -7398,21 +7850,25 @@
       {
         "date": "2026-12-27",
         "stars": 1985
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 1985
       }
     ],
     "forks": 247,
     "lastCommit": "10 months ago",
-    "lastCommitHours": 7202,
+    "lastCommitHours": 7228,
     "repoAge": "2 years",
     "repoAgeMonths": 18,
     "version": "v0.4.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:42.188Z"
+    "syncedAt": "2026-12-28T12:52:06.551Z"
   },
   "letta": {
-    "stars": 25836,
-    "starsGrowth30d": 64,
-    "starsGrowthPercent": 0.2,
+    "stars": 25850,
+    "starsGrowth30d": 78,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       17,
       17,
@@ -7425,7 +7881,7 @@
       25.7,
       25.7,
       25.8,
-      25.8
+      25.9
     ],
     "dailySnapshots": [
       {
@@ -7463,21 +7919,25 @@
       {
         "date": "2026-12-27",
         "stars": 25836
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 25850
       }
     ],
-    "forks": 2701,
+    "forks": 2704,
     "lastCommit": "2 months ago",
-    "lastCommitHours": 1669,
+    "lastCommitHours": 1694,
     "repoAge": "3 years",
     "repoAgeMonths": 39,
     "version": "0.16.8",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:42.711Z"
+    "syncedAt": "2026-12-28T12:52:07.015Z"
   },
   "graphiti": {
-    "stars": 33957,
-    "starsGrowth30d": 280,
-    "starsGrowthPercent": 0.8,
+    "stars": 33988,
+    "starsGrowth30d": 311,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       13,
       14,
@@ -7528,20 +7988,24 @@
       {
         "date": "2026-12-27",
         "stars": 33957
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33988
       }
     ],
-    "forks": 3526,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 52,
+    "forks": 3532,
+    "lastCommit": "5 hours ago",
+    "lastCommitHours": 5,
     "repoAge": "2 years",
     "repoAgeMonths": 29,
-    "version": "v1.0.1",
+    "version": "mcp-v2.0.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:43.212Z"
+    "syncedAt": "2026-12-28T12:52:07.522Z"
   },
   "lightrag": {
-    "stars": 41334,
-    "starsGrowth30d": 107,
+    "stars": 41348,
+    "starsGrowth30d": 121,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       20,
@@ -7593,20 +8057,24 @@
       {
         "date": "2026-12-27",
         "stars": 41334
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 41348
       }
     ],
-    "forks": 5999,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 50,
+    "forks": 6008,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 76,
     "repoAge": "2 years",
     "repoAgeMonths": 27,
     "version": "v1.5.9rc2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:43.665Z"
+    "syncedAt": "2026-12-28T12:52:07.959Z"
   },
   "agentset": {
-    "stars": 2142,
-    "starsGrowth30d": 2,
+    "stars": 2143,
+    "starsGrowth30d": 3,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       2,
@@ -7658,21 +8126,25 @@
       {
         "date": "2026-12-27",
         "stars": 2142
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 2143
       }
     ],
     "forks": 188,
-    "lastCommit": "4 days ago",
-    "lastCommitHours": 98,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v0.9.3",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:44.152Z"
+    "syncedAt": "2026-12-28T12:52:08.415Z"
   },
   "pipeshub-ai": {
-    "stars": 4228,
-    "starsGrowth30d": 14,
-    "starsGrowthPercent": 0.3,
+    "stars": 4230,
+    "starsGrowth30d": 16,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       4,
       4,
@@ -7723,21 +8195,25 @@
       {
         "date": "2026-12-27",
         "stars": 4228
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 4230
       }
     ],
-    "forks": 715,
+    "forks": 714,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v1.3.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:44.614Z"
+    "syncedAt": "2026-12-28T12:52:08.826Z"
   },
   "mineru": {
-    "stars": 86697,
-    "starsGrowth30d": 1274,
-    "starsGrowthPercent": 1.5,
+    "stars": 87842,
+    "starsGrowth30d": 2419,
+    "starsGrowthPercent": 2.8,
     "starsHistory": [
       36,
       38,
@@ -7750,7 +8226,7 @@
       85.3,
       85.3,
       85.3,
-      86.7
+      87.8
     ],
     "dailySnapshots": [
       {
@@ -7788,20 +8264,24 @@
       {
         "date": "2026-12-27",
         "stars": 86697
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 87842
       }
     ],
-    "forks": 7085,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 7137,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 34,
     "version": "mineru-4.5.6-released",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:45.126Z"
+    "syncedAt": "2026-12-28T12:52:09.278Z"
   },
   "marker": {
-    "stars": 41357,
-    "starsGrowth30d": 65,
+    "stars": 41362,
+    "starsGrowth30d": 70,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       24,
@@ -7853,21 +8333,25 @@
       {
         "date": "2026-12-27",
         "stars": 41357
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 41362
       }
     ],
-    "forks": 3010,
-    "lastCommit": "4 days ago",
-    "lastCommitHours": 88,
+    "forks": 3012,
+    "lastCommit": "5 days ago",
+    "lastCommitHours": 114,
     "repoAge": "3 years",
     "repoAgeMonths": 38,
     "version": "v2.2.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:45.617Z"
+    "syncedAt": "2026-12-28T12:52:09.765Z"
   },
   "exo": {
-    "stars": 48976,
-    "starsGrowth30d": 110,
-    "starsGrowthPercent": 0.2,
+    "stars": 48989,
+    "starsGrowth30d": 123,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       26,
       27,
@@ -7918,20 +8402,24 @@
       {
         "date": "2026-12-27",
         "stars": 48976
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 48989
       }
     ],
-    "forks": 3678,
+    "forks": 3681,
     "lastCommit": "2 months ago",
-    "lastCommitHours": 1213,
+    "lastCommitHours": 1239,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "v1.0.71",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:46.076Z"
+    "syncedAt": "2026-12-28T12:52:10.216Z"
   },
   "tensorzero": {
-    "stars": 11705,
-    "starsGrowth30d": 3,
+    "stars": 11706,
+    "starsGrowth30d": 4,
     "starsGrowthPercent": 0,
     "starsHistory": [
       6,
@@ -7983,20 +8471,24 @@
       {
         "date": "2026-12-27",
         "stars": 11705
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 11706
       }
     ],
-    "forks": 968,
+    "forks": 970,
     "lastCommit": "7 months ago",
-    "lastCommitHours": 4785,
+    "lastCommitHours": 4811,
     "repoAge": "2 years",
     "repoAgeMonths": 29,
     "version": "2026.6.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:46.550Z"
+    "syncedAt": "2026-12-28T12:52:10.672Z"
   },
   "fastmcp": {
-    "stars": 29141,
-    "starsGrowth30d": 84,
+    "stars": 29157,
+    "starsGrowth30d": 100,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       11,
@@ -8010,7 +8502,7 @@
       29,
       29,
       29,
-      29.1
+      29.2
     ],
     "dailySnapshots": [
       {
@@ -8048,21 +8540,25 @@
       {
         "date": "2026-12-27",
         "stars": 29141
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 29157
       }
     ],
-    "forks": 2828,
+    "forks": 2842,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 25,
     "version": "v4.2.11",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:47.530Z"
+    "syncedAt": "2026-12-28T12:52:11.506Z"
   },
   "mcp-servers": {
-    "stars": 93223,
-    "starsGrowth30d": 214,
-    "starsGrowthPercent": 0.2,
+    "stars": 93262,
+    "starsGrowth30d": 253,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       53,
       56,
@@ -8075,7 +8571,7 @@
       92.9,
       92.9,
       93,
-      93.2
+      93.3
     ],
     "dailySnapshots": [
       {
@@ -8113,21 +8609,25 @@
       {
         "date": "2026-12-27",
         "stars": 93223
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 93262
       }
     ],
-    "forks": 12094,
-    "lastCommit": "1 day ago",
-    "lastCommitHours": 33,
+    "forks": 12104,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 59,
     "repoAge": "2 years",
     "repoAgeMonths": 25,
     "version": "v2.10.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:48.001Z"
+    "syncedAt": "2026-12-28T12:52:12.021Z"
   },
   "livekit-agents": {
-    "stars": 16066,
-    "starsGrowth30d": 319,
-    "starsGrowthPercent": 2,
+    "stars": 16091,
+    "starsGrowth30d": 344,
+    "starsGrowthPercent": 2.2,
     "starsHistory": [
       5,
       5,
@@ -8178,20 +8678,24 @@
       {
         "date": "2026-12-27",
         "stars": 16066
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 16091
       }
     ],
-    "forks": 4454,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 4462,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 38,
     "version": "livekit-agents@1.9.7",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:48.472Z"
+    "syncedAt": "2026-12-28T12:52:12.534Z"
   },
   "orpheus-tts": {
-    "stars": 6446,
-    "starsGrowth30d": 6,
+    "stars": 6448,
+    "starsGrowth30d": 8,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       4,
@@ -8243,21 +8747,25 @@
       {
         "date": "2026-12-27",
         "stars": 6446
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 6448
       }
     ],
     "forks": 545,
     "lastCommit": "13 months ago",
-    "lastCommitHours": 9280,
+    "lastCommitHours": 9306,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v1.1.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:48.973Z"
+    "syncedAt": "2026-12-28T12:52:12.964Z"
   },
   "whisperx": {
-    "stars": 27200,
-    "starsGrowth30d": 264,
-    "starsGrowthPercent": 1,
+    "stars": 27234,
+    "starsGrowth30d": 298,
+    "starsGrowthPercent": 1.1,
     "starsHistory": [
       15,
       16,
@@ -8308,20 +8816,24 @@
       {
         "date": "2026-12-27",
         "stars": 27200
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27234
       }
     ],
-    "forks": 2841,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 64,
+    "forks": 2847,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 90,
     "repoAge": "4 years",
     "repoAgeMonths": 49,
     "version": "v3.8.6",
     "license": "BSD-3-Clause",
-    "syncedAt": "2026-12-27T10:59:49.416Z"
+    "syncedAt": "2026-12-28T12:52:13.447Z"
   },
   "wan2-1": {
-    "stars": 17830,
-    "starsGrowth30d": 81,
+    "stars": 17844,
+    "starsGrowth30d": 95,
     "starsGrowthPercent": 0.5,
     "starsHistory": [
       11,
@@ -8373,21 +8885,25 @@
       {
         "date": "2026-12-27",
         "stars": 17830
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 17844
       }
     ],
-    "forks": 4358,
+    "forks": 4367,
     "lastCommit": "10 months ago",
-    "lastCommitHours": 7129,
+    "lastCommitHours": 7155,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v2.1.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:49.945Z"
+    "syncedAt": "2026-12-28T12:52:13.897Z"
   },
   "e2b": {
-    "stars": 15389,
-    "starsGrowth30d": 97,
-    "starsGrowthPercent": 0.6,
+    "stars": 15405,
+    "starsGrowth30d": 113,
+    "starsGrowthPercent": 0.7,
     "starsHistory": [
       7,
       7,
@@ -8438,21 +8954,25 @@
       {
         "date": "2026-12-27",
         "stars": 15389
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 15405
       }
     ],
-    "forks": 1243,
-    "lastCommit": "1 day ago",
-    "lastCommitHours": 28,
+    "forks": 1246,
+    "lastCommit": "5 hours ago",
+    "lastCommitHours": 5,
     "repoAge": "4 years",
     "repoAgeMonths": 46,
     "version": "@e2b/acp-python@0.1.5",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:50.389Z"
+    "syncedAt": "2026-12-28T12:52:14.332Z"
   },
   "opensandbox": {
-    "stars": 18641,
-    "starsGrowth30d": 115,
-    "starsGrowthPercent": 0.6,
+    "stars": 18673,
+    "starsGrowth30d": 147,
+    "starsGrowthPercent": 0.8,
     "starsHistory": [
       2,
       2,
@@ -8465,7 +8985,7 @@
       18.5,
       18.5,
       18.5,
-      18.6
+      18.7
     ],
     "dailySnapshots": [
       {
@@ -8503,21 +9023,25 @@
       {
         "date": "2026-12-27",
         "stars": 18641
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 18673
       }
     ],
-    "forks": 1898,
-    "lastCommit": "6 hours ago",
-    "lastCommitHours": 6,
+    "forks": 1903,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "1 year",
     "repoAgeMonths": 12,
     "version": "release-1.3.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:50.966Z"
+    "syncedAt": "2026-12-28T12:52:14.824Z"
   },
   "swe-rex": {
-    "stars": 688,
-    "starsGrowth30d": 8,
-    "starsGrowthPercent": 1.2,
+    "stars": 689,
+    "starsGrowth30d": 9,
+    "starsGrowthPercent": 1.3,
     "starsHistory": [
       2,
       2,
@@ -8568,21 +9092,25 @@
       {
         "date": "2026-12-27",
         "stars": 688
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 689
       }
     ],
     "forks": 146,
-    "lastCommit": "6 days ago",
-    "lastCommitHours": 132,
+    "lastCommit": "7 days ago",
+    "lastCommitHours": 157,
     "repoAge": "2 years",
     "repoAgeMonths": 26,
     "version": "v1.4.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:51.444Z"
+    "syncedAt": "2026-12-28T12:52:15.319Z"
   },
   "unsloth": {
-    "stars": 85396,
-    "starsGrowth30d": 727,
-    "starsGrowthPercent": 0.9,
+    "stars": 85535,
+    "starsGrowth30d": 866,
+    "starsGrowthPercent": 1,
     "starsHistory": [
       36,
       37,
@@ -8595,7 +9123,7 @@
       84.3,
       84.3,
       84.4,
-      85.4
+      85.5
     ],
     "dailySnapshots": [
       {
@@ -8633,21 +9161,25 @@
       {
         "date": "2026-12-27",
         "stars": 85396
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 85535
       }
     ],
-    "forks": 8021,
+    "forks": 8034,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "3 years",
     "repoAgeMonths": 37,
     "version": "v0.1.942-beta",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:51.923Z"
+    "syncedAt": "2026-12-28T12:52:15.779Z"
   },
   "llama-factory": {
-    "stars": 76720,
-    "starsGrowth30d": 104,
-    "starsGrowthPercent": 0.1,
+    "stars": 76737,
+    "starsGrowth30d": 121,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       50,
       52,
@@ -8698,20 +9230,24 @@
       {
         "date": "2026-12-27",
         "stars": 76720
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 76737
       }
     ],
-    "forks": 9493,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 56,
+    "forks": 9498,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 43,
     "version": "v0.9.5",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:52.875Z"
+    "syncedAt": "2026-12-28T12:52:16.521Z"
   },
   "axolotl": {
-    "stars": 12826,
-    "starsGrowth30d": 23,
+    "stars": 12828,
+    "starsGrowth30d": 25,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       9,
@@ -8763,20 +9299,24 @@
       {
         "date": "2026-12-27",
         "stars": 12826
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12828
       }
     ],
-    "forks": 1514,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 41,
+    "forks": 1516,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 66,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
     "version": "v0.22.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:53.355Z"
+    "syncedAt": "2026-12-28T12:52:17.020Z"
   },
   "verl": {
-    "stars": 24676,
-    "starsGrowth30d": 49,
+    "stars": 24685,
+    "starsGrowth30d": 58,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       10,
@@ -8828,21 +9368,25 @@
       {
         "date": "2026-12-27",
         "stars": 24676
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 24685
       }
     ],
-    "forks": 5150,
-    "lastCommit": "22 hours ago",
-    "lastCommitHours": 22,
+    "forks": 5161,
+    "lastCommit": "2 hours ago",
+    "lastCommitHours": 2,
     "repoAge": "2 years",
     "repoAgeMonths": 26,
     "version": "v0.10.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:54.333Z"
+    "syncedAt": "2026-12-28T12:52:17.827Z"
   },
   "nemo-guardrails": {
-    "stars": 7870,
-    "starsGrowth30d": 143,
-    "starsGrowthPercent": 1.9,
+    "stars": 7890,
+    "starsGrowth30d": 163,
+    "starsGrowthPercent": 2.1,
     "starsHistory": [
       5,
       5,
@@ -8893,20 +9437,24 @@
       {
         "date": "2026-12-27",
         "stars": 7870
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7890
       }
     ],
-    "forks": 979,
-    "lastCommit": "5 days ago",
-    "lastCommitHours": 120,
+    "forks": 986,
+    "lastCommit": "6 days ago",
+    "lastCommitHours": 145,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v0.25.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:55.287Z"
+    "syncedAt": "2026-12-28T12:52:18.651Z"
   },
   "llm-guard": {
-    "stars": 3234,
-    "starsGrowth30d": 5,
+    "stars": 3235,
+    "starsGrowth30d": 6,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       2,
@@ -8958,21 +9506,25 @@
       {
         "date": "2026-12-27",
         "stars": 3234
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 3235
       }
     ],
     "forks": 483,
     "lastCommit": "6 months ago",
-    "lastCommitHours": 4115,
+    "lastCommitHours": 4141,
     "repoAge": "3 years",
     "repoAgeMonths": 41,
     "version": "v0.3.16",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:55.744Z"
+    "syncedAt": "2026-12-28T12:52:19.188Z"
   },
   "garak": {
-    "stars": 13420,
-    "starsGrowth30d": 2916,
-    "starsGrowthPercent": 27.8,
+    "stars": 13572,
+    "starsGrowth30d": 3068,
+    "starsGrowthPercent": 29.2,
     "starsHistory": [
       5,
       5,
@@ -8985,7 +9537,7 @@
       10.5,
       10.5,
       10.5,
-      13.4
+      13.6
     ],
     "dailySnapshots": [
       {
@@ -9023,21 +9575,25 @@
       {
         "date": "2026-12-27",
         "stars": 13420
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 13572
       }
     ],
-    "forks": 1966,
-    "lastCommit": "5 days ago",
-    "lastCommitHours": 110,
+    "forks": 1977,
+    "lastCommit": "6 days ago",
+    "lastCommitHours": 136,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v0.18.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:56.276Z"
+    "syncedAt": "2026-12-28T12:52:19.652Z"
   },
   "context7": {
-    "stars": 67008,
-    "starsGrowth30d": 351,
-    "starsGrowthPercent": 0.5,
+    "stars": 67061,
+    "starsGrowth30d": 404,
+    "starsGrowthPercent": 0.6,
     "starsHistory": [
       27,
       29,
@@ -9050,7 +9606,7 @@
       66.5,
       66.5,
       66.5,
-      67
+      67.1
     ],
     "dailySnapshots": [
       {
@@ -9088,21 +9644,25 @@
       {
         "date": "2026-12-27",
         "stars": 67008
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 67061
       }
     ],
-    "forks": 3430,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 43,
+    "forks": 3436,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 21,
     "version": "@upstash/context7-mcp@4.9.20",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:56.724Z"
+    "syncedAt": "2026-12-28T12:52:20.095Z"
   },
   "serena": {
-    "stars": 32558,
-    "starsGrowth30d": 193,
-    "starsGrowthPercent": 0.6,
+    "stars": 32582,
+    "starsGrowth30d": 217,
+    "starsGrowthPercent": 0.7,
     "starsHistory": [
       11,
       12,
@@ -9153,21 +9713,25 @@
       {
         "date": "2026-12-27",
         "stars": 32558
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 32582
       }
     ],
-    "forks": 2250,
-    "lastCommit": "4 days ago",
-    "lastCommitHours": 97,
+    "forks": 2252,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 21,
     "version": "v2.1.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:57.241Z"
+    "syncedAt": "2026-12-28T12:52:20.519Z"
   },
   "context-mode": {
-    "stars": 44756,
-    "starsGrowth30d": 2084,
-    "starsGrowthPercent": 4.9,
+    "stars": 44953,
+    "starsGrowth30d": 2281,
+    "starsGrowthPercent": 5.3,
     "starsHistory": [
       2,
       2,
@@ -9180,7 +9744,7 @@
       41.7,
       41.7,
       42,
-      44.8
+      45
     ],
     "dailySnapshots": [
       {
@@ -9218,20 +9782,24 @@
       {
         "date": "2026-12-27",
         "stars": 44756
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 44953
       }
     ],
-    "forks": 2946,
-    "lastCommit": "7 hours ago",
-    "lastCommitHours": 7,
+    "forks": 2960,
+    "lastCommit": "9 hours ago",
+    "lastCommitHours": 9,
     "repoAge": "10 months",
     "repoAgeMonths": 10,
     "version": "v2.2.25",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:57.747Z"
+    "syncedAt": "2026-12-28T12:52:20.950Z"
   },
   "github-mcp-server": {
-    "stars": 35584,
-    "starsGrowth30d": 195,
+    "stars": 35610,
+    "starsGrowth30d": 221,
     "starsGrowthPercent": 0.6,
     "starsHistory": [
       17,
@@ -9283,21 +9851,25 @@
       {
         "date": "2026-12-27",
         "stars": 35584
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 35610
       }
     ],
-    "forks": 5650,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 67,
+    "forks": 5656,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 92,
     "repoAge": "2 years",
     "repoAgeMonths": 22,
     "version": "v2.4.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:58.214Z"
+    "syncedAt": "2026-12-28T12:52:21.452Z"
   },
   "orca": {
-    "stars": 216058,
-    "starsGrowth30d": 20682,
-    "starsGrowthPercent": 10.6,
+    "stars": 219022,
+    "starsGrowth30d": 23646,
+    "starsGrowthPercent": 12.1,
     "starsHistory": [
       2,
       2,
@@ -9310,7 +9882,7 @@
       188.2,
       188.2,
       190.6,
-      216.1
+      219
     ],
     "dailySnapshots": [
       {
@@ -9348,21 +9920,25 @@
       {
         "date": "2026-12-27",
         "stars": 216058
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 219022
       }
     ],
-    "forks": 14105,
+    "forks": 14283,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "9 months",
     "repoAgeMonths": 9,
     "version": "v1.4.324",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:58.831Z"
+    "syncedAt": "2026-12-28T12:52:21.897Z"
   },
   "ten-framework": {
-    "stars": 11289,
-    "starsGrowth30d": 14,
-    "starsGrowthPercent": 0.1,
+    "stars": 11293,
+    "starsGrowth30d": 18,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       6,
       6,
@@ -9413,21 +9989,25 @@
       {
         "date": "2026-12-27",
         "stars": 11289
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 11293
       }
     ],
     "forks": 1394,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 51,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 77,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "0.11.77",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:59.279Z"
+    "syncedAt": "2026-12-28T12:52:22.370Z"
   },
   "dograh": {
-    "stars": 6473,
-    "starsGrowth30d": 45,
-    "starsGrowthPercent": 0.7,
+    "stars": 6481,
+    "starsGrowth30d": 53,
+    "starsGrowthPercent": 0.8,
     "starsHistory": [
       2,
       2,
@@ -9478,21 +10058,25 @@
       {
         "date": "2026-12-27",
         "stars": 6473
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 6481
       }
     ],
-    "forks": 1694,
-    "lastCommit": "6 hours ago",
-    "lastCommitHours": 6,
+    "forks": 1695,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "1 year",
     "repoAgeMonths": 16,
     "version": "dograh-v1.55.0",
     "license": "BSD-3-Clause",
-    "syncedAt": "2026-12-27T10:59:59.721Z"
+    "syncedAt": "2026-12-28T12:52:22.804Z"
   },
   "sculta": {
-    "stars": 39914,
-    "starsGrowth30d": 7280,
-    "starsGrowthPercent": 22.3,
+    "stars": 40928,
+    "starsGrowth30d": 8294,
+    "starsGrowthPercent": 25.4,
     "starsHistory": [
       1,
       1,
@@ -9505,7 +10089,7 @@
       29.6,
       29.6,
       30.7,
-      39.9
+      40.9
     ],
     "dailySnapshots": [
       {
@@ -9543,21 +10127,25 @@
       {
         "date": "2026-12-27",
         "stars": 39914
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 40928
       }
     ],
-    "forks": 3080,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 3131,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "1 month",
     "repoAgeMonths": 1,
     "version": "v0.5.1",
     "license": "GPL-3.0",
-    "syncedAt": "2026-12-27T11:00:00.244Z"
+    "syncedAt": "2026-12-28T12:52:23.257Z"
   },
   "voicestudio": {
-    "stars": 136285,
-    "starsGrowth30d": 6250,
-    "starsGrowthPercent": 4.8,
+    "stars": 136887,
+    "starsGrowth30d": 6852,
+    "starsGrowthPercent": 5.3,
     "starsHistory": [
       56,
       67,
@@ -9570,7 +10158,7 @@
       128.9,
       128.9,
       129.3,
-      136.3
+      136.9
     ],
     "dailySnapshots": [
       {
@@ -9608,20 +10196,24 @@
       {
         "date": "2026-12-27",
         "stars": 136285
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 136887
       }
     ],
-    "forks": 15294,
+    "forks": 15365,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "9 months",
     "repoAgeMonths": 9,
     "version": "v0.6.3",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T11:00:00.714Z"
+    "syncedAt": "2026-12-28T12:52:23.708Z"
   },
   "llama-models": {
-    "stars": 7748,
-    "starsGrowth30d": 5,
+    "stars": 7750,
+    "starsGrowth30d": 7,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       6,
@@ -9635,7 +10227,7 @@
       7.7,
       7.7,
       7.7,
-      7.7
+      7.8
     ],
     "dailySnapshots": [
       {
@@ -9673,20 +10265,24 @@
       {
         "date": "2026-12-27",
         "stars": 7748
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7750
       }
     ],
-    "forks": 1416,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 52,
+    "forks": 1418,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 78,
     "repoAge": "3 years",
     "repoAgeMonths": 30,
     "version": "v0.2.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:01.228Z"
+    "syncedAt": "2026-12-28T12:52:24.164Z"
   },
   "gemma": {
-    "stars": 5971,
-    "starsGrowth30d": 21,
+    "stars": 5973,
+    "starsGrowth30d": 23,
     "starsGrowthPercent": 0.4,
     "starsHistory": [
       3,
@@ -9738,20 +10334,24 @@
       {
         "date": "2026-12-27",
         "stars": 5971
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5973
       }
     ],
-    "forks": 1094,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 73,
+    "forks": 1096,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 99,
     "repoAge": "3 years",
     "repoAgeMonths": 34,
     "version": "v4.0.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:01.792Z"
+    "syncedAt": "2026-12-28T12:52:24.605Z"
   },
   "qwen3": {
-    "stars": 27837,
-    "starsGrowth30d": 15,
+    "stars": 27839,
+    "starsGrowth30d": 17,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       18,
@@ -9803,16 +10403,20 @@
       {
         "date": "2026-12-27",
         "stars": 27837
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27839
       }
     ],
     "forks": 2129,
     "lastCommit": "12 months ago",
-    "lastCommitHours": 8456,
+    "lastCommitHours": 8482,
     "repoAge": "3 years",
     "repoAgeMonths": 35,
     "version": "v3.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:02.245Z"
+    "syncedAt": "2026-12-28T12:52:25.080Z"
   },
   "mistral-models": {
     "stars": 10828,
@@ -9868,16 +10472,20 @@
       {
         "date": "2026-12-27",
         "stars": 10828
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 10828
       }
     ],
-    "forks": 1063,
-    "lastCommit": "6 months ago",
-    "lastCommitHours": 4651,
+    "forks": 1064,
+    "lastCommit": "7 months ago",
+    "lastCommitHours": 4677,
     "repoAge": "3 years",
     "repoAgeMonths": 39,
     "version": "v1.6.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:02.741Z"
+    "syncedAt": "2026-12-28T12:52:25.554Z"
   },
   "glm-4": {
     "stars": 7080,
@@ -9933,21 +10541,25 @@
       {
         "date": "2026-12-27",
         "stars": 7080
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7080
       }
     ],
     "forks": 627,
     "lastCommit": "5 months ago",
-    "lastCommitHours": 3460,
+    "lastCommitHours": 3486,
     "repoAge": "3 years",
     "repoAgeMonths": 31,
     "version": "v4.5",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:03.234Z"
+    "syncedAt": "2026-12-28T12:52:26.003Z"
   },
   "kimi-k2": {
-    "stars": 11123,
-    "starsGrowth30d": 5,
-    "starsGrowthPercent": 0,
+    "stars": 11124,
+    "starsGrowth30d": 6,
+    "starsGrowthPercent": 0.1,
     "starsHistory": [
       5,
       6,
@@ -9998,16 +10610,20 @@
       {
         "date": "2026-12-27",
         "stars": 11123
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 11124
       }
     ],
     "forks": 903,
     "lastCommit": "11 months ago",
-    "lastCommitHours": 8165,
+    "lastCommitHours": 8191,
     "repoAge": "2 years",
     "repoAgeMonths": 18,
     "version": "v2.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:03.773Z"
+    "syncedAt": "2026-12-28T12:52:26.528Z"
   },
   "minimax-01": {
     "stars": 3476,
@@ -10063,20 +10679,24 @@
       {
         "date": "2026-12-27",
         "stars": 3476
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 3476
       }
     ],
     "forks": 331,
     "lastCommit": "18 months ago",
-    "lastCommitHours": 12911,
+    "lastCommitHours": 12936,
     "repoAge": "2 years",
     "repoAgeMonths": 23,
     "version": "v1.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:04.362Z"
+    "syncedAt": "2026-12-28T12:52:27.016Z"
   },
   "grok-1": {
-    "stars": 52283,
-    "starsGrowth30d": 18,
+    "stars": 52290,
+    "starsGrowth30d": 25,
     "starsGrowthPercent": 0,
     "starsHistory": [
       49,
@@ -10128,20 +10748,24 @@
       {
         "date": "2026-12-27",
         "stars": 52283
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 52290
       }
     ],
-    "forks": 8520,
+    "forks": 8523,
     "lastCommit": "28 months ago",
-    "lastCommitHours": 20383,
+    "lastCommitHours": 20409,
     "repoAge": "3 years",
     "repoAgeMonths": 33,
     "version": "v1.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:05.113Z"
+    "syncedAt": "2026-12-28T12:52:27.625Z"
   },
   "mimo-7b": {
-    "stars": 2425,
-    "starsGrowth30d": 4,
+    "stars": 2426,
+    "starsGrowth30d": 5,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       2,
@@ -10193,20 +10817,24 @@
       {
         "date": "2026-12-27",
         "stars": 2425
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 2426
       }
     ],
     "forks": 120,
-    "lastCommit": "26 days ago",
-    "lastCommitHours": 623,
+    "lastCommit": "27 days ago",
+    "lastCommitHours": 649,
     "repoAge": "2 years",
     "repoAgeMonths": 20,
     "version": "v1.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:05.694Z"
+    "syncedAt": "2026-12-28T12:52:28.052Z"
   },
   "flux": {
-    "stars": 26113,
-    "starsGrowth30d": 1,
+    "stars": 26119,
+    "starsGrowth30d": 7,
     "starsGrowthPercent": 0,
     "starsHistory": [
       19,
@@ -10258,21 +10886,25 @@
       {
         "date": "2026-12-27",
         "stars": 26113
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 26119
       }
     ],
     "forks": 1943,
     "lastCommit": "17 months ago",
-    "lastCommitHours": 12333,
+    "lastCommitHours": 12359,
     "repoAge": "2 years",
     "repoAgeMonths": 29,
     "version": "v1.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:06.227Z"
+    "syncedAt": "2026-12-28T12:52:28.470Z"
   },
   "hunyuan-video": {
-    "stars": 12990,
-    "starsGrowth30d": 53,
-    "starsGrowthPercent": 0.4,
+    "stars": 12997,
+    "starsGrowth30d": 60,
+    "starsGrowthPercent": 0.5,
     "starsHistory": [
       9,
       9,
@@ -10323,21 +10955,25 @@
       {
         "date": "2026-12-27",
         "stars": 12990
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 12997
       }
     ],
-    "forks": 1452,
+    "forks": 1455,
     "lastCommit": "3 months ago",
-    "lastCommitHours": 1922,
+    "lastCommitHours": 1948,
     "repoAge": "2 years",
     "repoAgeMonths": 25,
     "version": "v1.5",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:06.653Z"
+    "syncedAt": "2026-12-28T12:52:28.940Z"
   },
   "kimi-k3": {
-    "stars": 9212,
-    "starsGrowth30d": 12,
-    "starsGrowthPercent": 0.1,
+    "stars": 9218,
+    "starsGrowth30d": 18,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       8,
       9,
@@ -10388,20 +11024,24 @@
       {
         "date": "2026-12-27",
         "stars": 9212
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 9218
       }
     ],
-    "forks": 816,
+    "forks": 817,
     "lastCommit": "5 months ago",
-    "lastCommitHours": 3433,
+    "lastCommitHours": 3459,
     "repoAge": "5 months",
     "repoAgeMonths": 5,
     "version": "v3.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:07.330Z"
+    "syncedAt": "2026-12-28T12:52:29.463Z"
   },
   "deepseek-r1": {
-    "stars": 92114,
-    "starsGrowth30d": 21,
+    "stars": 92110,
+    "starsGrowth30d": 17,
     "starsGrowthPercent": 0,
     "starsHistory": [
       85,
@@ -10453,21 +11093,25 @@
       {
         "date": "2026-12-27",
         "stars": 92114
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 92110
       }
     ],
-    "forks": 11647,
+    "forks": 11648,
     "lastCommit": "18 months ago",
-    "lastCommitHours": 13154,
+    "lastCommitHours": 13180,
     "repoAge": "2 years",
     "repoAgeMonths": 23,
     "version": "v1.0.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:08.030Z"
+    "syncedAt": "2026-12-28T12:52:30.116Z"
   },
   "qwen3-8": {
-    "stars": 4572,
-    "starsGrowth30d": 14,
-    "starsGrowthPercent": 0.3,
+    "stars": 4575,
+    "starsGrowth30d": 17,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       13,
       15,
@@ -10518,16 +11162,20 @@
       {
         "date": "2026-12-27",
         "stars": 4572
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 4575
       }
     ],
     "forks": 387,
     "lastCommit": "4 months ago",
-    "lastCommitHours": 3174,
+    "lastCommitHours": 3200,
     "repoAge": "1 year",
     "repoAgeMonths": 16,
     "version": "v3.8",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:09.171Z"
+    "syncedAt": "2026-12-28T12:52:31.035Z"
   },
   "hunyuan-hy4": {
     "stars": 100,
@@ -10583,21 +11231,25 @@
       {
         "date": "2026-12-27",
         "stars": 100
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 100
       }
     ],
     "forks": 7,
     "lastCommit": "1 month ago",
-    "lastCommitHours": 748,
+    "lastCommitHours": 774,
     "repoAge": "2 months",
     "repoAgeMonths": 2,
     "version": "v4.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:09.844Z"
+    "syncedAt": "2026-12-28T12:52:31.668Z"
   },
   "minimax-m3": {
-    "stars": 509,
-    "starsGrowth30d": 3,
-    "starsGrowthPercent": 0.6,
+    "stars": 508,
+    "starsGrowth30d": 2,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       4,
       5,
@@ -10648,20 +11300,24 @@
       {
         "date": "2026-12-27",
         "stars": 509
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 508
       }
     ],
     "forks": 59,
     "lastCommit": "2 months ago",
-    "lastCommitHours": 1492,
+    "lastCommitHours": 1518,
     "repoAge": "7 months",
     "repoAgeMonths": 7,
     "version": "M3.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:10.354Z"
+    "syncedAt": "2026-12-28T12:52:32.159Z"
   },
   "gpt-oss-120b": {
-    "stars": 20652,
-    "starsGrowth30d": 23,
+    "stars": 20653,
+    "starsGrowth30d": 24,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       25,
@@ -10713,21 +11369,25 @@
       {
         "date": "2026-12-27",
         "stars": 20652
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 20653
       }
     ],
-    "forks": 2239,
+    "forks": 2241,
     "lastCommit": "2 months ago",
-    "lastCommitHours": 1410,
+    "lastCommitHours": 1436,
     "repoAge": "2 years",
     "repoAgeMonths": 18,
     "version": "v0.0.9",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:11.190Z"
+    "syncedAt": "2026-12-28T12:52:32.914Z"
   },
   "hermes-agent": {
-    "stars": 276557,
-    "starsGrowth30d": 2178,
-    "starsGrowthPercent": 0.8,
+    "stars": 276828,
+    "starsGrowth30d": 2449,
+    "starsGrowthPercent": 0.9,
     "starsHistory": [
       186,
       201,
@@ -10740,7 +11400,7 @@
       273.4,
       273.4,
       273.7,
-      276.6
+      276.8
     ],
     "dailySnapshots": [
       {
@@ -10778,21 +11438,25 @@
       {
         "date": "2026-12-27",
         "stars": 276557
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 276828
       }
     ],
-    "forks": 63533,
+    "forks": 63637,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "1 year",
     "repoAgeMonths": 17,
-    "version": "v1.1.1",
+    "version": "v1.1.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:11.833Z"
+    "syncedAt": "2026-12-28T12:52:33.458Z"
   },
   "cli-anything": {
-    "stars": 76016,
-    "starsGrowth30d": 1330,
-    "starsGrowthPercent": 1.8,
+    "stars": 76242,
+    "starsGrowth30d": 1556,
+    "starsGrowthPercent": 2.1,
     "starsHistory": [
       48,
       52,
@@ -10805,7 +11469,7 @@
       74.1,
       74.1,
       74.3,
-      76
+      76.2
     ],
     "dailySnapshots": [
       {
@@ -10843,21 +11507,25 @@
       {
         "date": "2026-12-27",
         "stars": 76016
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 76242
       }
     ],
-    "forks": 6853,
+    "forks": 6880,
     "lastCommit": "1 month ago",
-    "lastCommitHours": 889,
+    "lastCommitHours": 915,
     "repoAge": "10 months",
     "repoAgeMonths": 10,
     "version": "v0.4.0",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:12.427Z"
+    "syncedAt": "2026-12-28T12:52:33.960Z"
   },
   "career-ops": {
-    "stars": 90916,
-    "starsGrowth30d": 1493,
-    "starsGrowthPercent": 1.7,
+    "stars": 91240,
+    "starsGrowth30d": 1817,
+    "starsGrowthPercent": 2,
     "starsHistory": [
       58,
       63,
@@ -10870,7 +11538,7 @@
       88.9,
       88.9,
       89.1,
-      90.9
+      91.2
     ],
     "dailySnapshots": [
       {
@@ -10908,21 +11576,25 @@
       {
         "date": "2026-12-27",
         "stars": 90916
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 91240
       }
     ],
-    "forks": 16413,
+    "forks": 16442,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "9 months",
     "repoAgeMonths": 9,
     "version": "career-ops-v2.0.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:12.858Z"
+    "syncedAt": "2026-12-28T12:52:34.412Z"
   },
   "langbot": {
-    "stars": 27373,
-    "starsGrowth30d": 1435,
-    "starsGrowthPercent": 5.5,
+    "stars": 27616,
+    "starsGrowth30d": 1678,
+    "starsGrowthPercent": 6.5,
     "starsHistory": [
       19,
       20,
@@ -10935,7 +11607,7 @@
       25.2,
       25.2,
       25.5,
-      27.4
+      27.6
     ],
     "dailySnapshots": [
       {
@@ -10973,21 +11645,25 @@
       {
         "date": "2026-12-27",
         "stars": 27373
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27616
       }
     ],
-    "forks": 2582,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 2600,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 49,
     "version": "v4.12.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:13.311Z"
+    "syncedAt": "2026-12-28T12:52:34.804Z"
   },
   "ag-ui": {
-    "stars": 24001,
-    "starsGrowth30d": 913,
-    "starsGrowthPercent": 4,
+    "stars": 24050,
+    "starsGrowth30d": 962,
+    "starsGrowthPercent": 4.2,
     "starsHistory": [
       30,
       32,
@@ -11000,7 +11676,7 @@
       22.9,
       22.9,
       23,
-      24
+      24.1
     ],
     "dailySnapshots": [
       {
@@ -11038,16 +11714,20 @@
       {
         "date": "2026-12-27",
         "stars": 24001
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 24050
       }
     ],
-    "forks": 2034,
-    "lastCommit": "16 hours ago",
-    "lastCommitHours": 16,
+    "forks": 2038,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 42,
     "repoAge": "2 years",
     "repoAgeMonths": 20,
     "version": "release/2026-12-25",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:13.863Z"
+    "syncedAt": "2026-12-28T12:52:35.290Z"
   },
   "opensre": {
     "stars": 18459,
@@ -11103,21 +11783,25 @@
       {
         "date": "2026-12-27",
         "stars": 18459
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 18459
       }
     ],
     "forks": 2216,
-    "lastCommit": "10 hours ago",
-    "lastCommitHours": 10,
+    "lastCommit": "12 hours ago",
+    "lastCommitHours": 12,
     "repoAge": "11 months",
     "repoAgeMonths": 11,
-    "version": "v0.1.2026.12.27",
+    "version": "v0.1.2026.12.28",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:14.340Z"
+    "syncedAt": "2026-12-28T12:52:35.755Z"
   },
   "hindsight": {
-    "stars": 76672,
-    "starsGrowth30d": 1750,
-    "starsGrowthPercent": 2.3,
+    "stars": 76836,
+    "starsGrowth30d": 1914,
+    "starsGrowthPercent": 2.6,
     "starsHistory": [
       47,
       51,
@@ -11130,7 +11814,7 @@
       74,
       74,
       74.3,
-      76.7
+      76.8
     ],
     "dailySnapshots": [
       {
@@ -11168,21 +11852,25 @@
       {
         "date": "2026-12-27",
         "stars": 76672
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 76836
       }
     ],
-    "forks": 9317,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 66,
+    "forks": 9321,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "1 year",
     "repoAgeMonths": 14,
     "version": "v1.4.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:14.872Z"
+    "syncedAt": "2026-12-28T12:52:36.247Z"
   },
   "mobile-agent-testers": {
-    "stars": 5469,
-    "starsGrowth30d": 437,
-    "starsGrowthPercent": 8.7,
+    "stars": 5598,
+    "starsGrowth30d": 566,
+    "starsGrowthPercent": 11.2,
     "starsHistory": [
       2,
       3,
@@ -11195,7 +11883,7 @@
       4.8,
       4.8,
       4.9,
-      5.5
+      5.6
     ],
     "dailySnapshots": [
       {
@@ -11233,21 +11921,25 @@
       {
         "date": "2026-12-27",
         "stars": 5469
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5598
       }
     ],
-    "forks": 662,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 41,
+    "forks": 673,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 67,
     "repoAge": "1 month",
     "repoAgeMonths": 1,
     "version": "v0.3.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:15.379Z"
+    "syncedAt": "2026-12-28T12:52:36.690Z"
   },
   "openmausbot": {
-    "stars": 33398,
-    "starsGrowth30d": 578,
-    "starsGrowthPercent": 1.8,
+    "stars": 33457,
+    "starsGrowth30d": 637,
+    "starsGrowthPercent": 1.9,
     "starsHistory": [
       20,
       22,
@@ -11260,7 +11952,7 @@
       32.6,
       32.6,
       32.6,
-      33.4
+      33.5
     ],
     "dailySnapshots": [
       {
@@ -11298,21 +11990,25 @@
       {
         "date": "2026-12-27",
         "stars": 33398
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33457
       }
     ],
-    "forks": 4834,
+    "forks": 4856,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "5 months",
     "repoAgeMonths": 5,
-    "version": "v0.1.221",
+    "version": "v0.1.223",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:15.891Z"
+    "syncedAt": "2026-12-28T12:52:37.160Z"
   },
   "magnitude": {
-    "stars": 25564,
-    "starsGrowth30d": 2990,
-    "starsGrowthPercent": 13.2,
+    "stars": 25810,
+    "starsGrowth30d": 3236,
+    "starsGrowthPercent": 14.3,
     "starsHistory": [
       5,
       6,
@@ -11325,7 +12021,7 @@
       21,
       21,
       21.5,
-      25.6
+      25.8
     ],
     "dailySnapshots": [
       {
@@ -11363,21 +12059,25 @@
       {
         "date": "2026-12-27",
         "stars": 25564
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 25810
       }
     ],
-    "forks": 2175,
-    "lastCommit": "15 hours ago",
-    "lastCommitHours": 15,
+    "forks": 2203,
+    "lastCommit": "7 hours ago",
+    "lastCommitHours": 7,
     "repoAge": "7 months",
     "repoAgeMonths": 7,
-    "version": "@magnitudedev/cli@0.3.55",
+    "version": "@magnitudedev/cli@0.3.56",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:16.473Z"
+    "syncedAt": "2026-12-28T12:52:37.623Z"
   },
   "n8n": {
-    "stars": 215704,
-    "starsGrowth30d": 1071,
-    "starsGrowthPercent": 0.5,
+    "stars": 215816,
+    "starsGrowth30d": 1183,
+    "starsGrowthPercent": 0.6,
     "starsHistory": [
       180,
       184,
@@ -11390,7 +12090,7 @@
       208,
       211,
       214,
-      215.7
+      215.8
     ],
     "dailySnapshots": [
       {
@@ -11428,20 +12128,24 @@
       {
         "date": "2026-12-27",
         "stars": 215704
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 215816
       }
     ],
-    "forks": 62006,
+    "forks": 62027,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "8 years",
     "repoAgeMonths": 90,
     "version": "n8n@3.7.6",
     "license": "Sustainable-Use",
-    "syncedAt": "2026-12-27T10:59:30.614Z"
+    "syncedAt": "2026-12-28T12:51:55.283Z"
   },
   "langchain": {
-    "stars": 151240,
-    "starsGrowth30d": 306,
+    "stars": 151287,
+    "starsGrowth30d": 353,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       132,
@@ -11455,7 +12159,7 @@
       148,
       149,
       151,
-      151.2
+      151.3
     ],
     "dailySnapshots": [
       {
@@ -11493,21 +12197,25 @@
       {
         "date": "2026-12-27",
         "stars": 151240
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 151287
       }
     ],
-    "forks": 25399,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 25406,
+    "lastCommit": "5 hours ago",
+    "lastCommitHours": 5,
     "repoAge": "4 years",
     "repoAgeMonths": 50,
     "version": "langchain-core==1.9.7",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:31.085Z"
+    "syncedAt": "2026-12-28T12:51:55.721Z"
   },
   "transformers": {
-    "stars": 170388,
-    "starsGrowth30d": 391,
-    "starsGrowthPercent": 0.2,
+    "stars": 170452,
+    "starsGrowth30d": 455,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       150,
       152,
@@ -11520,7 +12228,7 @@
       166,
       168,
       170,
-      170.4
+      170.5
     ],
     "dailySnapshots": [
       {
@@ -11558,21 +12266,25 @@
       {
         "date": "2026-12-27",
         "stars": 170388
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 170452
       }
     ],
-    "forks": 35620,
-    "lastCommit": "12 hours ago",
-    "lastCommitHours": 12,
+    "forks": 35645,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "8 years",
     "repoAgeMonths": 98,
     "version": "v5.27.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:31.520Z"
+    "syncedAt": "2026-12-28T12:51:56.145Z"
   },
   "label-studio": {
-    "stars": 28927,
-    "starsGrowth30d": 33,
-    "starsGrowthPercent": 0.1,
+    "stars": 28941,
+    "starsGrowth30d": 47,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       24,
       25,
@@ -11623,21 +12335,25 @@
       {
         "date": "2026-12-27",
         "stars": 28927
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 28941
       }
     ],
-    "forks": 3839,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 59,
+    "forks": 3843,
+    "lastCommit": "3 hours ago",
+    "lastCommitHours": 3,
     "repoAge": "8 years",
     "repoAgeMonths": 90,
     "version": "1.23.2",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:31.925Z"
+    "syncedAt": "2026-12-28T12:51:56.622Z"
   },
   "deepspeed": {
-    "stars": 43514,
-    "starsGrowth30d": 60,
-    "starsGrowthPercent": 0.1,
+    "stars": 43531,
+    "starsGrowth30d": 77,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       37,
       37,
@@ -11688,20 +12404,24 @@
       {
         "date": "2026-12-27",
         "stars": 43514
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 43531
       }
     ],
-    "forks": 5167,
+    "forks": 5169,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "7 years",
     "repoAgeMonths": 83,
     "version": "v0.20.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:32.371Z"
+    "syncedAt": "2026-12-28T12:51:57.038Z"
   },
   "insforge": {
-    "stars": 13408,
-    "starsGrowth30d": 12,
+    "stars": 13410,
+    "starsGrowth30d": 14,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       3,
@@ -11753,21 +12473,25 @@
       {
         "date": "2026-12-27",
         "stars": 13408
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 13410
       }
     ],
-    "forks": 1259,
-    "lastCommit": "3 days ago",
-    "lastCommitHours": 72,
+    "forks": 1260,
+    "lastCommit": "4 days ago",
+    "lastCommitHours": 98,
     "repoAge": "1 year",
     "repoAgeMonths": 17,
     "version": "v2.3.5",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:32.819Z"
+    "syncedAt": "2026-12-28T12:51:57.429Z"
   },
   "deepseek-harness": {
-    "stars": 300951,
-    "starsGrowth30d": 3560,
-    "starsGrowthPercent": 1.2,
+    "stars": 301542,
+    "starsGrowth30d": 4151,
+    "starsGrowthPercent": 1.4,
     "starsHistory": [
       140,
       165,
@@ -11780,7 +12504,7 @@
       275,
       285,
       293.5,
-      301
+      301.5
     ],
     "dailySnapshots": [
       {
@@ -11818,21 +12542,25 @@
       {
         "date": "2026-12-27",
         "stars": 300951
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 301542
       }
     ],
-    "forks": 37935,
-    "lastCommit": "19 hours ago",
-    "lastCommitHours": 19,
-    "repoAge": "4 months",
-    "repoAgeMonths": 4,
+    "forks": 38007,
+    "lastCommit": "2 days ago",
+    "lastCommitHours": 45,
+    "repoAge": "5 months",
+    "repoAgeMonths": 5,
     "version": "v1.0.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:33.267Z"
+    "syncedAt": "2026-12-28T12:51:57.798Z"
   },
   "openshorts": {
-    "stars": 10880,
-    "starsGrowth30d": 203,
-    "starsGrowthPercent": 1.9,
+    "stars": 10919,
+    "starsGrowth30d": 242,
+    "starsGrowthPercent": 2.3,
     "starsHistory": [
       1.3,
       1.6,
@@ -11883,16 +12611,20 @@
       {
         "date": "2026-12-27",
         "stars": 10880
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 10919
       }
     ],
-    "forks": 2326,
-    "lastCommit": "3 hours ago",
-    "lastCommitHours": 3,
+    "forks": 2332,
+    "lastCommit": "5 hours ago",
+    "lastCommitHours": 5,
     "repoAge": "1 year",
     "repoAgeMonths": 12,
     "version": "v1.4.0",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:33.702Z"
+    "syncedAt": "2026-12-28T12:51:58.210Z"
   },
   "llm-gateway": {
     "stars": 1798,
@@ -11948,6 +12680,10 @@
       {
         "date": "2026-12-27",
         "stars": 1798
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 1798
       }
     ],
     "forks": 213,
@@ -11955,13 +12691,13 @@
     "lastCommitHours": 1,
     "repoAge": "2 years",
     "repoAgeMonths": 21,
-    "version": "v1.31.0",
+    "version": "v1.32.0",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:34.168Z"
+    "syncedAt": "2026-12-28T12:51:58.600Z"
   },
   "manifest-llm-gateway": {
-    "stars": 7727,
-    "starsGrowth30d": 14,
+    "stars": 7729,
+    "starsGrowth30d": 16,
     "starsGrowthPercent": 0.2,
     "starsHistory": [
       1,
@@ -12013,20 +12749,24 @@
       {
         "date": "2026-12-27",
         "stars": 7727
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7729
       }
     ],
-    "forks": 546,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "forks": 547,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 51,
-    "version": "manifest@6.35.4",
+    "version": "manifest@6.35.8",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:34.731Z"
+    "syncedAt": "2026-12-28T12:51:59.018Z"
   },
   "metagpt": {
-    "stars": 71871,
-    "starsGrowth30d": 73,
+    "stars": 71884,
+    "starsGrowth30d": 86,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       63,
@@ -12078,20 +12818,24 @@
       {
         "date": "2026-12-27",
         "stars": 71871
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 71884
       }
     ],
     "forks": 9176,
     "lastCommit": "11 months ago",
-    "lastCommitHours": 8161,
+    "lastCommitHours": 8187,
     "repoAge": "4 years",
     "repoAgeMonths": 42,
     "version": "v0.8.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:35.229Z"
+    "syncedAt": "2026-12-28T12:51:59.463Z"
   },
   "autogpt": {
-    "stars": 188758,
-    "starsGrowth30d": 148,
+    "stars": 188794,
+    "starsGrowth30d": 184,
     "starsGrowthPercent": 0.1,
     "starsHistory": [
       174,
@@ -12143,21 +12887,25 @@
       {
         "date": "2026-12-27",
         "stars": 188758
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 188794
       }
     ],
-    "forks": 45753,
+    "forks": 45751,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 45,
-    "version": "autogpt-platform-beta-v0.12.26",
+    "version": "autogpt-platform-beta-v0.12.27",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:35.702Z"
+    "syncedAt": "2026-12-28T12:51:59.910Z"
   },
   "openui": {
-    "stars": 27148,
-    "starsGrowth30d": 2652,
-    "starsGrowthPercent": 10.8,
+    "stars": 27855,
+    "starsGrowth30d": 3359,
+    "starsGrowthPercent": 13.7,
     "starsHistory": [
       1.5,
       1.8,
@@ -12170,7 +12918,7 @@
       4.1,
       4.4,
       4.8,
-      27.1
+      27.9
     ],
     "dailySnapshots": [
       {
@@ -12208,21 +12956,25 @@
       {
         "date": "2026-12-27",
         "stars": 27148
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 27855
       }
     ],
-    "forks": 1768,
-    "lastCommit": "3 hours ago",
-    "lastCommitHours": 3,
+    "forks": 1814,
+    "lastCommit": "9 hours ago",
+    "lastCommitHours": 9,
     "repoAge": "2 years",
     "repoAgeMonths": 25,
     "version": "@openuidev/vue-lang@1.3.2",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:36.153Z"
+    "syncedAt": "2026-12-28T12:52:00.391Z"
   },
   "openworker": {
-    "stars": 24234,
-    "starsGrowth30d": 265,
-    "starsGrowthPercent": 1.1,
+    "stars": 24262,
+    "starsGrowth30d": 293,
+    "starsGrowthPercent": 1.2,
     "starsHistory": [
       1.8,
       2.2,
@@ -12235,7 +12987,7 @@
       5.5,
       6,
       6.5,
-      24.2
+      24.3
     ],
     "dailySnapshots": [
       {
@@ -12273,21 +13025,25 @@
       {
         "date": "2026-12-27",
         "stars": 24234
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 24262
       }
     ],
-    "forks": 3410,
-    "lastCommit": "5 hours ago",
-    "lastCommitHours": 5,
+    "forks": 3414,
+    "lastCommit": "1 day ago",
+    "lastCommitHours": 31,
     "repoAge": "5 months",
     "repoAgeMonths": 5,
     "version": "v0.3.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:36.593Z"
+    "syncedAt": "2026-12-28T12:52:00.914Z"
   },
   "sentient-os": {
-    "stars": 862,
-    "starsGrowth30d": 15,
-    "starsGrowthPercent": 1.8,
+    "stars": 863,
+    "starsGrowth30d": 16,
+    "starsGrowthPercent": 1.9,
     "starsHistory": [
       0.05,
       0.1,
@@ -12338,20 +13094,24 @@
       {
         "date": "2026-12-27",
         "stars": 862
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 863
       }
     ],
-    "forks": 98,
-    "lastCommit": "13 hours ago",
-    "lastCommitHours": 13,
+    "forks": 97,
+    "lastCommit": "14 hours ago",
+    "lastCommitHours": 14,
     "repoAge": "7 months",
     "repoAgeMonths": 7,
-    "version": "3.2.13",
+    "version": "3.2.14",
     "license": "AGPL-3.0",
-    "syncedAt": "2026-12-27T10:59:37.067Z"
+    "syncedAt": "2026-12-28T12:52:01.351Z"
   },
   "agenta": {
-    "stars": 5019,
-    "starsGrowth30d": 15,
+    "stars": 5021,
+    "starsGrowth30d": 17,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       0.3,
@@ -12399,21 +13159,25 @@
       {
         "date": "2026-12-27",
         "stars": 5019
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 5021
       }
     ],
     "forks": 750,
-    "lastCommit": "18 hours ago",
-    "lastCommitHours": 18,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "4 years",
     "repoAgeMonths": 44,
     "version": "v0.133.9",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:37.548Z"
+    "syncedAt": "2026-12-28T12:52:01.859Z"
   },
   "eigent": {
-    "stars": 16074,
-    "starsGrowth30d": 34,
-    "starsGrowthPercent": 0.2,
+    "stars": 16084,
+    "starsGrowth30d": 44,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       9,
       10,
@@ -12460,20 +13224,24 @@
       {
         "date": "2026-12-27",
         "stars": 16074
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 16084
       }
     ],
-    "forks": 1891,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 48,
+    "forks": 1894,
+    "lastCommit": "2 hours ago",
+    "lastCommitHours": 2,
     "repoAge": "1 year",
     "repoAgeMonths": 17,
     "version": "v1.0.12",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:16.978Z"
+    "syncedAt": "2026-12-28T12:52:38.063Z"
   },
   "zeroclaw": {
-    "stars": 33924,
-    "starsGrowth30d": 92,
+    "stars": 33930,
+    "starsGrowth30d": 98,
     "starsGrowthPercent": 0.3,
     "starsHistory": [
       2,
@@ -12521,21 +13289,25 @@
       {
         "date": "2026-12-27",
         "stars": 33924
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33930
       }
     ],
-    "forks": 5125,
-    "lastCommit": "1 hour ago",
-    "lastCommitHours": 1,
+    "forks": 5133,
+    "lastCommit": "18 hours ago",
+    "lastCommitHours": 18,
     "repoAge": "10 months",
     "repoAgeMonths": 10,
     "version": "v0.9.1",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:17.441Z"
+    "syncedAt": "2026-12-28T12:52:38.792Z"
   },
   "linger": {
-    "stars": 7255,
-    "starsGrowth30d": 224,
-    "starsGrowthPercent": 3.2,
+    "stars": 7342,
+    "starsGrowth30d": 311,
+    "starsGrowthPercent": 4.4,
     "starsHistory": [
       0.2,
       0.5,
@@ -12582,21 +13354,25 @@
       {
         "date": "2026-12-27",
         "stars": 7255
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 7342
       }
     ],
     "forks": 639,
-    "lastCommit": "2 hours ago",
-    "lastCommitHours": 2,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "2 months",
     "repoAgeMonths": 2,
     "version": "desktop-v0.2.9",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T11:00:17.987Z"
+    "syncedAt": "2026-12-28T12:52:39.256Z"
   },
   "openbot": {
-    "stars": 16896,
-    "starsGrowth30d": 342,
-    "starsGrowthPercent": 2.1,
+    "stars": 16934,
+    "starsGrowth30d": 380,
+    "starsGrowthPercent": 2.3,
     "starsHistory": [
       0.3,
       0.8,
@@ -12643,21 +13419,25 @@
       {
         "date": "2026-12-27",
         "stars": 16896
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 16934
       }
     ],
-    "forks": 2164,
+    "forks": 2170,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
     "repoAge": "4 months",
     "repoAgeMonths": 4,
-    "version": "v1.4.2",
+    "version": "v1.4.3",
     "license": "MIT",
-    "syncedAt": "2026-12-27T11:00:18.484Z"
+    "syncedAt": "2026-12-28T12:52:39.756Z"
   },
   "openbot-desktop": {
-    "stars": 19680,
-    "starsGrowth30d": 1414,
-    "starsGrowthPercent": 7.7,
+    "stars": 19929,
+    "starsGrowth30d": 1663,
+    "starsGrowthPercent": 9.1,
     "starsHistory": [
       0.5,
       1.5,
@@ -12670,7 +13450,7 @@
       15.5,
       17,
       18.1,
-      19.7
+      19.9
     ],
     "dailySnapshots": [
       {
@@ -12704,21 +13484,25 @@
       {
         "date": "2026-12-27",
         "stars": 19680
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 19929
       }
     ],
-    "forks": 1965,
+    "forks": 1980,
     "lastCommit": "1 hour ago",
     "lastCommitHours": 1,
-    "repoAge": "4 months",
-    "repoAgeMonths": 4,
-    "version": "v0.96.7",
+    "repoAge": "5 months",
+    "repoAgeMonths": 5,
+    "version": "v0.96.9",
     "license": "PolyForm-Noncommercial",
-    "syncedAt": "2026-12-27T11:00:19.191Z"
+    "syncedAt": "2026-12-28T12:52:40.274Z"
   },
   "opendesign": {
-    "stars": 113682,
-    "starsGrowth30d": 100,
-    "starsGrowthPercent": 0.1,
+    "stars": 113793,
+    "starsGrowth30d": 211,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       58,
       64,
@@ -12731,7 +13515,7 @@
       103,
       108,
       113.2,
-      113.7
+      113.8
     ],
     "dailySnapshots": [
       {
@@ -12741,21 +13525,25 @@
       {
         "date": "2026-12-27",
         "stars": 113682
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 113793
       }
     ],
-    "forks": 12703,
-    "lastCommit": "6 hours ago",
-    "lastCommitHours": 6,
+    "forks": 12715,
+    "lastCommit": "1 hour ago",
+    "lastCommitHours": 1,
     "repoAge": "8 months",
     "repoAgeMonths": 8,
     "version": "open-design-v0.27.4",
     "license": "Apache-2.0",
-    "syncedAt": "2026-12-27T10:59:37.975Z"
+    "syncedAt": "2026-12-28T12:52:02.467Z"
   },
   "voicebox": {
-    "stars": 63840,
-    "starsGrowth30d": 78,
-    "starsGrowthPercent": 0.1,
+    "stars": 63938,
+    "starsGrowth30d": 176,
+    "starsGrowthPercent": 0.3,
     "starsHistory": [
       29,
       32,
@@ -12768,7 +13556,7 @@
       57,
       60,
       63.5,
-      63.8
+      63.9
     ],
     "dailySnapshots": [
       {
@@ -12778,21 +13566,25 @@
       {
         "date": "2026-12-27",
         "stars": 63840
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 63938
       }
     ],
-    "forks": 8112,
-    "lastCommit": "11 days ago",
-    "lastCommitHours": 269,
+    "forks": 8134,
+    "lastCommit": "12 days ago",
+    "lastCommitHours": 295,
     "repoAge": "11 months",
     "repoAgeMonths": 11,
     "version": "v0.7.3",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:38.415Z"
+    "syncedAt": "2026-12-28T12:52:02.877Z"
   },
   "meetily": {
-    "stars": 33768,
-    "starsGrowth30d": 32,
-    "starsGrowthPercent": 0.1,
+    "stars": 33803,
+    "starsGrowth30d": 67,
+    "starsGrowthPercent": 0.2,
     "starsHistory": [
       16,
       18,
@@ -12815,21 +13607,25 @@
       {
         "date": "2026-12-27",
         "stars": 33768
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 33803
       }
     ],
-    "forks": 3727,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 45,
+    "forks": 3735,
+    "lastCommit": "3 days ago",
+    "lastCommitHours": 71,
     "repoAge": "2 years",
     "repoAgeMonths": 24,
     "version": "v0.5.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:38.867Z"
+    "syncedAt": "2026-12-28T12:52:03.387Z"
   },
   "openwhispr": {
-    "stars": 14236,
-    "starsGrowth30d": 48,
-    "starsGrowthPercent": 0.3,
+    "stars": 14298,
+    "starsGrowth30d": 110,
+    "starsGrowthPercent": 0.8,
     "starsHistory": [
       6,
       6.8,
@@ -12842,7 +13638,7 @@
       12.4,
       13.2,
       14,
-      14.2
+      14.3
     ],
     "dailySnapshots": [
       {
@@ -12852,21 +13648,25 @@
       {
         "date": "2026-12-27",
         "stars": 14236
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 14298
       }
     ],
-    "forks": 1894,
-    "lastCommit": "2 days ago",
-    "lastCommitHours": 40,
+    "forks": 1905,
+    "lastCommit": "4 hours ago",
+    "lastCommitHours": 4,
     "repoAge": "2 years",
     "repoAgeMonths": 18,
     "version": "v1.12.8",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:39.289Z"
+    "syncedAt": "2026-12-28T12:52:03.808Z"
   },
   "opentag": {
-    "stars": 1350,
-    "starsGrowth30d": 1,
-    "starsGrowthPercent": 0.1,
+    "stars": 1355,
+    "starsGrowth30d": 6,
+    "starsGrowthPercent": 0.4,
     "starsHistory": [
       0.4,
       0.5,
@@ -12889,15 +13689,19 @@
       {
         "date": "2026-12-27",
         "stars": 1350
+      },
+      {
+        "date": "2026-12-28",
+        "stars": 1355
       }
     ],
-    "forks": 151,
-    "lastCommit": "5 days ago",
-    "lastCommitHours": 110,
+    "forks": 152,
+    "lastCommit": "6 days ago",
+    "lastCommitHours": 136,
     "repoAge": "6 months",
     "repoAgeMonths": 6,
     "version": "v0.4.1",
     "license": "MIT",
-    "syncedAt": "2026-12-27T10:59:39.742Z"
+    "syncedAt": "2026-12-28T12:52:04.251Z"
   }
 }
