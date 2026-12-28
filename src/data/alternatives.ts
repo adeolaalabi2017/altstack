@@ -385,6 +385,70 @@ export const PROPRIETARY_TOOLS: ProprietaryTool[] = [
     featured: false,
     updatedAt: "December 26, 2026",
   },
+  {
+    slug: "gemini",
+    name: "Gemini",
+    tagline: "Google's closed frontier chat assistant and multimodal model API",
+    description:
+      "Google's flagship AI assistant and model family, woven into Search, Workspace, and Android with cloud-only hosting.",
+    editorialIntro: [
+      "Gemini is Google's flagship assistant and model family, embedded across Search, Workspace, and Android. The Gemini app and API are closed and cloud-hosted — and while Google separately publishes some open-weight Gemma models, the Gemini product itself isn't self-hostable.",
+      "Open-source chat workspaces close the gap on product ground: multi-model chat, retrieval over your own files, and bring-your-own-key pricing. Run them against Gemini's API if you like its answers, or swap in local open-weight models and keep every prompt on your own machine.",
+    ],
+    websiteUrl: "https://gemini.google.com",
+    accentColor: "#1a73e8",
+    iconKey: "gemini",
+    featured: true,
+    updatedAt: "December 28, 2026",
+  },
+  {
+    slug: "manus",
+    name: "Manus",
+    tagline: "Closed cloud AI agent that plans and executes multi-step tasks",
+    description:
+      "A general autonomous agent that browses, writes code, and delivers finished work inside its hosted cloud sandbox.",
+    editorialIntro: [
+      "Manus made autonomous agents a mainstream product: hand it a task and it plans, browses, and executes end-to-end in its own cloud sandbox. The agent loop isn't inspectable, and every task runs on Manus's servers.",
+      "Open-source agent frameworks and computer-use stacks replicate the same plan-browse-execute pattern on your own infrastructure: inspectable loops, your own sandbox, and your choice of model — no per-task cloud metering.",
+    ],
+    websiteUrl: "https://manus.im",
+    accentColor: "#6d28d9",
+    iconKey: "manus",
+    featured: false,
+    updatedAt: "December 28, 2026",
+  },
+  {
+    slug: "windsurf",
+    name: "Windsurf",
+    tagline: "Proprietary AI-native code editor by the Codeium team",
+    description:
+      "A closed-source AI code editor combining agentic flows, inline edits, and codebase-wide context behind a subscription.",
+    editorialIntro: [
+      "Windsurf (formerly Codeium) bundles editor, agent, and codebase indexing into one polished closed product, metered through subscription credits.",
+      "Open-source editors and coding agents cover the same loop — inline edits, agentic multi-file changes, whole-repo retrieval — while letting you pick the model, keep your API keys, and read every line of the source.",
+    ],
+    websiteUrl: "https://windsurf.com",
+    accentColor: "#0d9488",
+    iconKey: "windsurf",
+    featured: false,
+    updatedAt: "December 28, 2026",
+  },
+  {
+    slug: "dots",
+    name: "Dots",
+    tagline: "OpenAI's closed personal AI agent for your tasks and messages",
+    description:
+      "A proprietary personal agent that plans your day, handles messages, and acts across apps entirely in OpenAI's cloud.",
+    editorialIntro: [
+      "Dots is OpenAI's push into personal agents: a closed assistant that sits over your tasks, calendar, and messages and acts for you — with everything it learns about you kept on OpenAI's servers.",
+      "The open-source scene answers with self-hostable personal agents — persistent memory, messenger integrations, desktop workspaces — that keep your context on hardware you own. The picks below range from a 272k-star heavyweight to a single-person weekend project.",
+    ],
+    websiteUrl: "https://openai.com",
+    accentColor: "#059669",
+    iconKey: "dots",
+    featured: false,
+    updatedAt: "December 28, 2026",
+  },
 ];
 
 export function getProprietaryBySlug(slug: string): ProprietaryTool | undefined {

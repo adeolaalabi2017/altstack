@@ -127,6 +127,18 @@ export default function AboutPage() {
             you can evaluate replacements in seconds without accounts, logins,
             or gated content.
           </p>
+          <p>
+            Beyond the directory, we publish editorial deep dives —{" "}
+            <Link href="/blog/open-source-personal-ai-agents-dots-duet-muse/" className="underline decoration-primary/60 underline-offset-4 hover:text-primary">
+              ten open-source personal AI agents compared
+            </Link>{" "}
+            is the latest — and dedicated alternative guides like{" "}
+            <Link href="/alternatives/khoj/" className="underline decoration-primary/60 underline-offset-4 hover:text-primary">
+              open-source Khoj alternatives
+            </Link>
+            , where a single proprietary or self-hosted target deserves a
+            closer look than a listing row can give it.
+          </p>
         </div>
 
         <div className="pt-2 flex flex-wrap gap-3">

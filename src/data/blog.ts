@@ -92,7 +92,7 @@ export const BLOG_POSTS: BlogPost[] = [
           height: 675,
         },
         paragraphs: [
-          "Q4 2026 was the quarter personal AI agents became a real product category. OpenAI shipped Dots, Anthropic came back with Claude Duet, Meta launched Muse, xAI added Grok Bot. All closed. All cloud-hosted. Your tasks, your files, and — more importantly — everything the agent learns about you, sit on someone else's servers.",
+          "Q4 2026 was the quarter personal AI agents became a real product category. OpenAI shipped [Dots](/alternatives/dots/), Anthropic came back with Claude Duet, Meta launched Muse, xAI added Grok Bot. All closed. All cloud-hosted. Your tasks, your files, and — more importantly — everything the agent learns about you, sit on someone else's servers.",
           "The open-source world didn't sit that one out. There's a self-hostable counterpart to each of these products, some of them enormous, some of them a single Rust binary. We pulled together ten worth a look, checked their sites are live, and linked each to its own AltStack page.",
         ],
         table: {
@@ -172,7 +172,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "**Your life already happens in WhatsApp or Telegram:** OpenClaw meets you there — no new inbox to check.",
           "**Desktop people:** Eigent (work organized as an agent team) or Linger (small, stubbornly local).",
           "**You have a home server and opinions about it:** ZeroClaw.",
-          "**What you actually want is an assistant over your own notes:** Khoj.",
+          "**What you actually want is an assistant over your own notes:** [Khoj](/khoj) — and if you're comparing second brains, we keep a dedicated [open-source Khoj alternatives](/alternatives/khoj/) page.",
           "**The material is sensitive:** Jan is the zero-telemetry default.",
         ],
         callout: {
