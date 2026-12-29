@@ -28,6 +28,8 @@ const BASE_TOOLS: Tool[] = [
   {
     slug: "firecrawl",
     name: "Firecrawl",
+    metaTitle: "Firecrawl — Turn Any Website into LLM-Ready Markdown",
+    metaDescription: "Firecrawl crawls any website, JavaScript-heavy pages included, and turns it into clean Markdown or structured JSON for LLM use. Compare it with Crawl4AI and Jina Reader on AltStack.",
     tagline:
       "Turn entire websites into LLM-ready Markdown or structured JSON.",
     description:
@@ -37,6 +39,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Firecrawl crawls all accessible subpages of a website without requiring a sitemap and transforms dynamic JavaScript-rendered HTML into clean Markdown, structured JSON, or screenshots ready for LLM context windows.",
       "It handles proxies, anti-bot delays, rate limits, and PDF/DOCX extraction out of the box, exposing a simple REST API plus official TypeScript, Python, and MCP server integrations.",
+      "Using Firecrawl for AI agents is a matter of pointing it at a seed URL: it walks every reachable subpage without needing a sitemap, normalizes JavaScript-heavy pages into LLM-ready Markdown, and feeds the result straight into a vector store or graph engine. In the directory you can compare Firecrawl side by side with Crawl4AI and Jina Reader to pick the right ingestion layer.",
     ],
     highlights: [
       "Full-site crawling with Markdown, HTML, links, and screenshot output",
@@ -305,6 +308,8 @@ const BASE_TOOLS: Tool[] = [
   {
     slug: "goose",
     name: "Goose",
+    metaTitle: "Goose — Block's Open-Source AI Agent for Real Dev Work",
+    metaDescription: "Goose is Block's open-source AI agent that runs as a CLI or desktop app on your laptop, growing from file editing to GitHub and database work via MCP servers.",
     tagline: "Extensible open-source AI agent by Block for engineering tasks.",
     description:
       "Local-first CLI and desktop AI agent built natively around MCP extensions and multi-step execution.",
@@ -313,6 +318,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Goose is an extensible agentic framework created by Block that runs natively on your laptop as either a CLI or sleek desktop app.",
       "Every capability in Goose—from file editing and shell commands to GitHub, Linear, and database queries—is powered by standard Model Context Protocol servers.",
+      "Because every Goose skill is a standard MCP server, a Goose AI agent grows job by job: start with file editing and shell access, then add GitHub, Linear, and database connectors as the workload demands — no proprietary plugin marketplace and no vendor account in between.",
     ],
     highlights: [
       "Available as both a desktop GUI and scriptable CLI agent",
@@ -489,6 +495,8 @@ const BASE_TOOLS: Tool[] = [
   {
     slug: "litellm",
     name: "LiteLLM",
+    metaTitle: "LiteLLM — One OpenAI Format for 100+ LLM APIs, Self-Hosted",
+    metaDescription: "LiteLLM gives your team one stable OpenAI-format endpoint with routing, retries, budgets, and spend tracking across OpenAI, Anthropic, Bedrock, and self-hosted models.",
     tagline: "Call 100+ LLM APIs in the OpenAI format with unified proxy & spend tracking.",
     description:
       "Open-source AI gateway and Python SDK for routing, fallbacks, caching, and virtual API keys across 100+ providers.",
@@ -497,6 +505,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "LiteLLM removes vendor lock-in at the infrastructure layer. Applications talk to one standard OpenAI endpoint while LiteLLM handles provider translation, retries, load balancing, and automatic fallbacks.",
       "Its proxy server gives platform teams virtual API keys, per-team budgets, Redis caching, and OpenTelemetry trace forwarding to Langfuse or Phoenix.",
+      "Running a LiteLLM proxy is the standard way to give a whole team one stable OpenAI-format endpoint: editors, coding agents, and eval harnesses all point at one address, while LiteLLM routes each model alias to OpenAI, Anthropic, Bedrock, or self-hosted vLLM behind the scenes and mirrors every call into your observability stack.",
     ],
     highlights: [
       "Unified OpenAI-compatible interface for 100+ cloud and self-hosted LLMs",
@@ -535,6 +544,8 @@ const BASE_TOOLS: Tool[] = [
   {
     slug: "dify",
     name: "Dify",
+    metaTitle: "Dify — Build and Self-Host AI Agent Workflows Visually",
+    metaDescription: "Dify is a visual LLM app platform: design agent workflows and knowledge bases on one canvas, then ship them as web apps or REST APIs — self-hosted under Elastic-2.0.",
     tagline: "Production-ready visual LLM app development & agentic workflow platform.",
     description:
       "All-in-one open-source platform for visual AI workflows, RAG pipelines, agent tools, and model ops.",
@@ -543,6 +554,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Dify bridges the gap between rapid prototyping and production deployment. Product teams design multi-step LLM workflows, connect knowledge bases, and ship web apps or REST APIs from one canvas.",
       "It supports hundreds of proprietary and self-hosted models alongside built-in annotation logs, prompt versioning, and dataset chunk inspection.",
+      "Dify is often the first pick when a team wants visual AI agent workflows without writing glue code: the canvas covers prompts, retrieval, and tool calls, and the finished app deploys as a hosted web app or REST API. If its Elastic-2.0 terms or resource footprint don't fit, AltStack lists lighter workflow builders like Flowise and Langflow for comparison.",
     ],
     highlights: [
       "Visual workflow canvas with conditional branching, loops, and code nodes",

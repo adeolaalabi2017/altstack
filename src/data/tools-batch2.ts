@@ -51,6 +51,8 @@ export const BATCH2_TOOLS: Tool[] = [
   {
     slug: "qwen-code",
     name: "Qwen Code",
+    metaTitle: "Qwen Code — Free Terminal Coding Agent on Qwen Models",
+    metaDescription: "Qwen Code is an open-source terminal coding agent tuned for Qwen-Coder models, and it runs fully offline against Ollama, vLLM, or any OpenAI-compatible server.",
     tagline:
       "Terminal coding agent optimized for Qwen-Coder and multi-provider APIs.",
     description:
@@ -60,6 +62,7 @@ export const BATCH2_TOOLS: Tool[] = [
     overview: [
       "Qwen Code turns any terminal into an autonomous engineering environment capable of analyzing massive codebases, running shell checks, and orchestrating multi-step refactors across files.",
       "Because it supports OpenAI-compatible local servers like Ollama, vLLM, and SGLang alongside cloud APIs, teams can run the entire agent harness completely offline or on private VPC GPUs.",
+      "For a fully offline Qwen coding-agent setup, Qwen Code speaks the OpenAI-compatible protocol, so the same terminal harness can drive Qwen's own models in the cloud, local Ollama weights on a laptop, or vLLM GPUs in a private VPC — the switch is one environment variable, not a different tool.",
     ],
     highlights: [
       "Multi-protocol provider layer supporting local Ollama/vLLM and cloud APIs",
@@ -333,6 +336,8 @@ export const BATCH2_TOOLS: Tool[] = [
   {
     slug: "lightrag",
     name: "LightRAG",
+    metaTitle: "LightRAG — Fast Open-Source GraphRAG for Your Documents",
+    metaDescription: "LightRAG pairs vector chunks with an auto-built entity graph and updates incrementally instead of reindexing everything — a practical GraphRAG option for small teams and personal vaults.",
     tagline:
       "Fast, lightweight GraphRAG with dual-level retrieval and incremental indexing.",
     description:
@@ -342,6 +347,7 @@ export const BATCH2_TOOLS: Tool[] = [
     overview: [
       "LightRAG pairs vector chunks with an automatically extracted entity-relationship graph so agents can answer both pinpointed fact queries and sweeping cross-document synthesis questions.",
       "Unlike early GraphRAG pipelines that required rebuilding the entire index on every change, LightRAG updates graph nodes incrementally and ships a FastAPI + React Web UI out of the box.",
+      "What makes LightRAG a practical GraphRAG choice is cost and freshness: the entity graph is light enough to rebuild on a single machine, and incremental indexing means new documents extend the graph without re-embedding the whole corpus. That puts LightRAG within reach of personal research vaults and small-team knowledge bases, not just GPU clusters.",
     ],
     highlights: [
       "Dual-level retrieval combining local entity lookup and global thematic context",
@@ -803,6 +809,8 @@ export const BATCH2_TOOLS: Tool[] = [
   {
     slug: "orpheus-tts",
     name: "Orpheus TTS",
+    metaTitle: "Orpheus TTS — Expressive Local Text-to-Speech on Your GPU",
+    metaDescription: "Orpheus TTS is an open-weights, Llama-based text-to-speech engine with human-like intonation, served through vLLM or llama.cpp for fully local, low-latency speech.",
     tagline:
       "Expressive Llama-3B streaming text-to-speech with human laughs and intonation.",
     description:
@@ -812,6 +820,7 @@ export const BATCH2_TOOLS: Tool[] = [
     overview: [
       "Orpheus TTS treats speech generation natively as next-token prediction over audio codecs, producing human-like prosody, breathing, and emotional inflection missing from older concatenative TTS engines.",
       "Because it uses standard Llama architecture, teams can serve quantized checkpoints directly on vLLM or llama.cpp with ~100ms time-to-first-audio.",
+      "A local Orpheus TTS setup needs nothing exotic: the engine uses standard Llama architecture, so a quantized checkpoint served through vLLM or llama.cpp keeps time-to-first-audio around 100 ms — expressive enough for interactive voice agents while staying entirely on your own hardware.",
     ],
     highlights: [
       "Inline expressive tags for laughter, sighs, hesitation, and emphasis",

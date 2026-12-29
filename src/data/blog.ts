@@ -235,7 +235,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Platforms to run agents like a team, not a chat window",
         paragraphs: [
           "Two additions target teams who want agents wired into daily workflows rather than isolated chat tabs.",
-          "[Agenta](/agenta/) is the open-source agent platform you build by chatting — agents get skills, schedules, triggers, shared workspaces, per-agent analytics, and deployment to Slack, Teams, Discord, WhatsApp, Telegram, or a website widget, self-hosted or in the cloud. [OpenTag](/opentag/) takes the channel-native route: an open-source AI coworker and agent gateway that lives inside Slack.",
+          "[Agenta](/agenta/) is the open-source agent platform you build by chatting — agents get skills, schedules, triggers, shared workspaces, per-agent analytics, and deployment to Slack, Teams, Discord, WhatsApp, Telegram, or a website widget, self-hosted or in the cloud. [OpenTag](/opentag/) takes the channel-native route: an open-source AI coworker and agent gateway that lives inside Slack. And if you want a full visual LLM-app platform rather than an agent workspace, the long-standing pick in the directory is [Dify](/dify/) — with [Flowise](/flowise/) and [Langflow](/langflow/) as the lighter-weight options.",
         ],
       },
       {
@@ -452,7 +452,7 @@ models:
         id: "all-in-one-ragflow-and-graphs",
         heading: "When to use RAGFlow or GraphRAG instead of DIY",
         paragraphs: [
-          "Building ingestion queues, chunk previewers, citation bounding-box highlights, and hybrid reranking from scratch easily absorbs an engineering quarter. [RAGFlow](/ragflow/) packages all of those pieces behind a multi-user workbench with visual chunk inspection so domain experts can actually open a failed PDF citation and inspect where OCR misread a cell.",
+          "Scraping the source corpus is the step before all of this — [Firecrawl](/firecrawl/) turns whole documentation sites into the Markdown these engines index. Building ingestion queues, chunk previewers, citation bounding-box highlights, and hybrid reranking from scratch then easily absorbs an engineering quarter. [RAGFlow](/ragflow/) packages all of those pieces behind a multi-user workbench with visual chunk inspection so domain experts can actually open a failed PDF citation and inspect where OCR misread a cell.",
           "For multi-hop questions across disconnected policies—or long-lived agent memory where facts supersede older facts—plain chunk similarity misses links between entities. [LightRAG](/lightrag/) pairs a lightweight entity graph with vector lookup for cross-document questions at a fraction of Microsoft GraphRAG's indexing token bill, while [Graphiti](/graphiti/) tracks temporal validity timestamps so agents stop quoting expired docs.",
         ],
         code: {
