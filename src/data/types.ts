@@ -66,6 +66,11 @@ export interface ProprietaryTool {
   tagline: string;
   description: string;
   editorialIntro: string[];
+  /** Optional why-switch comparison table rendered on the detail page. */
+  comparison?: {
+    headers: string[];
+    rows: string[][];
+  };
   websiteUrl: string;
   accentColor: string;
   iconKey: string;

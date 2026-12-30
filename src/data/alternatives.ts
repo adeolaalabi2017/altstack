@@ -122,8 +122,18 @@ export const PROPRIETARY_TOOLS: ProprietaryTool[] = [
     editorialIntro: [
       "Agents that click, fill forms, and inspect dynamic SPAs require reliable headless browser automation with anti-bot resilience and Markdown extraction.",
       "Open-source browser automation and crawling stacks run locally or inside private containers with zero per-session markup.",
+          "Why switch? The open-source stack gives you the same agent-grade browsing — [browser-use](/browser-use/) for scripted vision+DOM flows, [Stagehand](/stagehand/) for code-first Playwright control, [Skyvern](/skyvern/) for prompt-driven form filling — on infrastructure you own, with zero per-session markup and no page data leaving your network.",
     ],
-    websiteUrl: "https://www.browserbase.com",
+        comparison: {
+      headers: ["", "Browserbase (proprietary)", "Open-source stack"],
+      rows: [
+        ["What it is", "Managed headless Chromium fleet with session replay and stealth scraping APIs", "Browser-use, Stagehand, or Skyvern driving your own Chromium/Playwright"],
+        ["Where it runs", "Browserbase's cloud", "Your own containers, VPS, or CI runners"],
+        ["Pricing", "Per-session cloud markup on top of compute", "Free software; you pay only for your own infrastructure"],
+        ["Data exposure", "Pages, logins, and credentials transit a third-party cloud", "Stays inside your network"],
+      ],
+    },
+websiteUrl: "https://www.browserbase.com",
     accentColor: "#f03e3e",
     iconKey: "browserbase",
     featured: false,
@@ -154,8 +164,18 @@ export const PROPRIETARY_TOOLS: ProprietaryTool[] = [
     editorialIntro: [
       "Production AI apps fail silently through hallucinations, prompt drift, and runaway agent loops—making full trace visibility mandatory.",
       "Open-source LLM observability platforms provide OpenTelemetry ingestion, prompt management, and LLM-as-a-judge evaluations you can host next to your database.",
+          "Why switch? [Langfuse](/langfuse/) (MIT), [Arize Phoenix](/arize-phoenix/) (Elastic-2.0), and [Opik](/opik/) (Apache-2.0) all cover traces, evals, and prompt management while you keep full ownership of trace data and hosting costs.",
     ],
-    websiteUrl: "https://www.langchain.com/langsmith",
+        comparison: {
+      headers: ["", "LangSmith", "Langfuse", "Arize Phoenix", "Opik"],
+      rows: [
+        ["License", "Proprietary SaaS", "MIT", "Elastic-2.0", "Apache-2.0"],
+        ["Self-hosting", "Hosted service", "Full Docker self-host", "Self-hostable server", "Self-hostable"],
+        ["Traces + evals", "Core strength", "Traces, evals, prompt management", "OpenTelemetry-native traces, eval notebooks", "Traces, evals, monitoring"],
+        ["Best fit", "Deep LangChain integration", "Full data ownership on your stack", "OpenTelemetry pipelines", "Lightweight Comet-native setup"],
+      ],
+    },
+websiteUrl: "https://www.langchain.com/langsmith",
     accentColor: "#1c3c3c",
     iconKey: "langsmith",
     featured: false,

@@ -411,6 +411,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "vLLM is the production standard for teams self-hosting open-weight models at scale. Its PagedAttention kernel virtually eliminates KV-cache waste, unlocking up to 24x higher throughput than naive PyTorch serving.",
       "Spin up a drop-in OpenAI-compatible endpoint across single GPUs or multi-node H100 clusters with built-in Prometheus metrics and structured output decoding.",
+          "Comparing serving engines? [SGLang](/sglang/) is the closest alternative to vLLM: it trades some model breadth for RadixAttention prefix caching, which shines on agentic and multi-turn workloads that reuse long shared prompts. Many teams keep both images on hand and route by workload.",
     ],
     highlights: [
       "PagedAttention & continuous batching for high-concurrency GPU serving",
@@ -506,6 +507,7 @@ const BASE_TOOLS: Tool[] = [
       "LiteLLM removes vendor lock-in at the infrastructure layer. Applications talk to one standard OpenAI endpoint while LiteLLM handles provider translation, retries, load balancing, and automatic fallbacks.",
       "Its proxy server gives platform teams virtual API keys, per-team budgets, Redis caching, and OpenTelemetry trace forwarding to Langfuse or Phoenix.",
       "Running a LiteLLM proxy is the standard way to give a whole team one stable OpenAI-format endpoint: editors, coding agents, and eval harnesses all point at one address, while LiteLLM routes each model alias to OpenAI, Anthropic, Bedrock, or self-hosted vLLM behind the scenes and mirrors every call into your observability stack.",
+          "Evaluating AI gateways? [Portkey AI Gateway](/portkey-gateway/) is the closest alternative: TypeScript-native and edge-deployable, where LiteLLM is Python-first with the widest OpenAI-format coverage. The dataset comparison covers licenses, self-hosting, and routing features for both.",
     ],
     highlights: [
       "Unified OpenAI-compatible interface for 100+ cloud and self-hosted LLMs",
@@ -693,6 +695,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Activepieces combines traditional SaaS workflow automation with AI-native agent steps, making it easy to automate support triage, lead enrichment, and internal ops.",
       "Because it is MIT-licensed and written in TypeScript, engineering teams can build custom pieces rapidly and embed the builder inside their own products.",
+          "Need durable, retry-safe runs for agent jobs in TypeScript rather than visual flows? Compare Activepieces with [Trigger.dev](/trigger-dev/), which targets long-running AI workloads specifically.",
     ],
     highlights: [
       "True MIT license with zero fair-code commercial restrictions",
@@ -923,6 +926,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Langfuse is the leading open-source alternative to LangSmith. It captures nested LLM spans, tool calls, retrieval scores, and user feedback across Vercel AI SDK, OpenAI, LangChain, LiteLLM, and OpenTelemetry.",
       "Its prompt management and dataset evaluation suites let product teams catch regressions before shipping prompt changes to production.",
+          "Weighing hosted observability? See the open-source [LangSmith alternatives](/alternatives/langsmith/) in the directory, with Langfuse among the MIT-licensed options.",
     ],
     highlights: [
       "Nested trace waterfall UI for multi-agent tool calls and latency breakdown",
@@ -1891,6 +1895,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Browser Use bridges the gap between LLMs and live web applications. Rather than brittle CSS selectors, it annotates interactive DOM elements alongside screenshots so any vision-capable model can click, fill forms, and complete multi-step web tasks.",
       "Run agents locally against your own Chromium profile or inside isolated Docker sandboxes.",
+          "Replacing a managed browser cloud? See the open-source [Browserbase alternatives](/alternatives/browserbase/) in the directory, including Stagehand and Skyvern alongside Browser Use itself.",
     ],
     highlights: [
       "Automatic DOM + visual element tagging for reliable agent clicking",
@@ -2167,6 +2172,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "SGLang accelerates LLM serving—especially for agentic workloads that share long system prompts, few-shot examples, or multi-turn conversation prefixes.",
       "Its RadixAttention tree automatically caches and reuses KV states across requests, slashing Time-to-First-Token on H100 and B200 clusters.",
+          "SGLang vs vLLM is the most common engine matchup: both serve OpenAI-compatible endpoints at high throughput, but [vLLM](/vllm/) leads on broad model coverage and community plugins, while SGLang leans on RadixAttention prefix caching to win repeated-prefix workloads like multi-turn agents and shared system prompts. Run both behind one gateway and route per workload.",
     ],
     highlights: [
       "RadixAttention automatic KV-cache prefix sharing across requests",
@@ -2213,6 +2219,7 @@ const BASE_TOOLS: Tool[] = [
     overview: [
       "Portkey's open-source AI Gateway gives TypeScript and Node/Edge teams a tiny, sub-millisecond proxy in front of every LLM provider.",
       "Configure declarative routing configs for retries, canary splits, fallback models, and PII redaction without modifying application code.",
+          "Portkey vs LiteLLM comes down to shape: [LiteLLM](/litellm/) exposes one OpenAI-format proxy that your apps point at, while Portkey's AI gateway is a TypeScript-native library and edge-deployable control plane with routing, fallbacks, guardrails, and caching built in — teams often pick Portkey for TypeScript/edge stacks and LiteLLM for Python-first platforms.",
     ],
     highlights: [
       "Ultra-lightweight (~122KB) gateway deployable on Node, Bun, or Cloudflare Workers",

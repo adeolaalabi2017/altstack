@@ -13,6 +13,7 @@ import {
   Star,
 } from "lucide-react";
 import { BrandIcon } from "@/components/brand-icon";
+import { renderRichText } from "@/components/rich-text";
 import { ToolPreview } from "@/components/tool-preview";
 import { PROPRIETARY_TOOLS, getProprietaryBySlug } from "@/data/alternatives";
 import { findCategoryByPath } from "@/data/categories";
@@ -154,8 +155,40 @@ export default async function AlternativeDetailPage({
             )}
 
             {alt.editorialIntro.map((para, idx) => (
-              <p key={idx}>{para}</p>
+              <p key={idx}>{renderRichText(para)}</p>
             ))}
+
+            {alt.comparison && (
+              <div className="overflow-x-auto rounded-lg border border-border bg-card">
+                <table className="w-full border-collapse text-left text-xs sm:text-sm">
+                  <thead>
+                    <tr className="border-b border-border bg-muted/50">
+                      {alt.comparison.headers.map((h) => (
+                        <th key={h} className="px-3 py-2 font-medium text-foreground">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {alt.comparison.rows.map((row, i) => (
+                      <tr key={i} className="border-b border-border/60 last:border-0">
+                        {row.map((cell, j) => (
+                          <td
+                            key={j}
+                            className={`px-3 py-2 align-top ${
+                              j === 0 ? "font-medium text-foreground" : "text-secondary-foreground"
+                            }`}
+                          >
+                            {renderRichText(cell)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
 
             {relatedCategories.length > 0 && (
               <p>

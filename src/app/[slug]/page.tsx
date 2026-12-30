@@ -17,6 +17,7 @@ import {
   Tag,
 } from "lucide-react";
 import { BrandIcon } from "@/components/brand-icon";
+import { renderRichText } from "@/components/rich-text";
 import { ToolPreview } from "@/components/tool-preview";
 import { StarsSparkline } from "@/components/stars-sparkline";
 import { CopyLinkBar } from "@/components/copy-link-bar";
@@ -239,7 +240,7 @@ export default async function ToolDetailPage({
               What is {tool.name}?
             </h2>
             {tool.overview.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
+              <p key={i}>{renderRichText(paragraph)}</p>
             ))}
 
             <h3 className="pt-2 text-base font-[550] tracking-tight text-foreground">
